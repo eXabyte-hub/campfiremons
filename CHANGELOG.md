@@ -7,8 +7,10 @@ Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/rel
 Already playing? Just press Play: the pack updates itself.
 
 - **Ultra Warp Ride rewards now come with high IVs, like the fossils.** Each IV is a random 20 to 31, the same as a
-  Max IV or Perfect Fossil, instead of three to six perfect ones depending on the portal's rank. The ride's shiny,
-  hidden ability and Ultra Beast odds are unchanged.
+  Max IV or Perfect Fossil, instead of three to six perfect ones depending on the portal's rank.
+- **Fewer Ultra Beasts from the Warp Ride.** The chance a reward is an Ultra Beast is about a third of what it was
+  (5, 10 and 20 % by portal rank, from 15, 25 and 50 %): roughly 1 ride in 10 instead of 1 in 4. Ultra Space
+  wormholes are unchanged.
 
 ## v0.1.57
 
