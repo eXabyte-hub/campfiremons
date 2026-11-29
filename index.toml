@@ -2855,7 +2855,7 @@ hash = "1d7c8b413ddad40bbe4fce892befe270f53aac9a02d0018fda4e93ea7b3b2f2b"
 
 [[files]]
 file = "kubejs/data/cobblesafari/license.txt"
-hash = "5e3519641427af908e68686e22851cbab2e2c804cbaeaf2dd199908bd208e287"
+hash = "100b93ca72aca7eb97f3d32df23832b95e03eee5713efb94749ea5a78cf4b385"
 
 [[files]]
 file = "kubejs/data/cobblesafari/loot_table/blocks/buzzwole_plant.json"
@@ -2872,6 +2872,10 @@ hash = "56844de3424edcee6f0291341e701beeba5e58acc79d7ab5fbf3f073aeaf039c"
 [[files]]
 file = "kubejs/data/cobblesafari/loot_table/underground_ominous_oasis.json"
 hash = "a8b958cf4a56963da6c4e8484f01ff6c524f59df3790f1c5a479d84621e10da3"
+
+[[files]]
+file = "kubejs/data/cobblesafari/ultra_warp_ride/difficulty.json"
+hash = "1f3750cb48481925e25f831fd2bd9d8a7c3a198a7c63a3358910236ced982ffe"
 
 [[files]]
 file = "kubejs/data/cobblesafari/underground_treasure/fossilshiny.json"
@@ -4767,7 +4771,7 @@ hash = "b46202226ae101014d7a0f465368dac747bc400763ed4732de87f6f565d1b683"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/ultra_beast_ivs.js"
-hash = "5316fc3283b91aae4eb8bd5a2a5ff44723d35475619a8360053ac946bb1a78ed"
+hash = "7f0d81735e704564dd7cb16e89db9b9bb38ec43bb2c1a40c38fdb19e2006595f"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/ultra_space.js"
@@ -4780,6 +4784,10 @@ hash = "81857025ecdea783e6fa3bcc04db88d19b745def3d0c3537f1851560ddc9996e"
 [[files]]
 file = "kubejs/server_scripts/campfiremons/warden_digging.js"
 hash = "d1df73e85d77a2e76d01f40fdf22bad19d34cf9db08adeb3204528ed8dba780f"
+
+[[files]]
+file = "kubejs/server_scripts/campfiremons/warp_ride_ivs.js"
+hash = "02e6d359755775e24a2749abcf1e7e626a357538eca0915231c0c4d46c8be23f"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/cobblemon_hooks.js"
