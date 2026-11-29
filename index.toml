@@ -4783,7 +4783,7 @@ hash = "2395ecddbc2710f39b7048ee37a0ae85ce65f7a4a49c87f835edb001377a1d5b"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/ultra_wormholes.js"
-hash = "81857025ecdea783e6fa3bcc04db88d19b745def3d0c3537f1851560ddc9996e"
+hash = "815ae68897b3823246fc25c873b01894f2e29e2edaf759007a335af449e4c7ab"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/warden_digging.js"

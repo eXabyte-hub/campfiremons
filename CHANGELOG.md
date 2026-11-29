@@ -2,6 +2,13 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.61
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Ultra Space wormholes open a short way off,** 8 to 14 blocks from you and a little above the ground, instead of
+  right where you're standing.
+
 ## v0.1.60
 
 Already playing? Just press Play: the pack updates itself.
