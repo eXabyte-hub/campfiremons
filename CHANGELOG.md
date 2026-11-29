@@ -2,6 +2,15 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.60
+
+Already playing? Just press Play: the pack updates itself.
+
+- **New: the Weather Report.** Craft one from Paper, a Clock and a Lightning Rod, then right-click it any time for
+  the weather, exactly when it changes next (and whether a thunderstorm is coming), the time of day with dawn and dusk,
+  and tonight's moon. Handy for the legendaries that only come out in storms, at dawn or dusk, or on a full moon.
+  It isn't used up.
+
 ## v0.1.59
 
 Already playing? Just press Play: the pack updates itself.
