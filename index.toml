@@ -1823,7 +1823,7 @@ hash = "a139774697662745aead41c1991f4fb1343f87f71522f81ff9a80d9222e1020f"
 
 [[files]]
 file = "kubejs/data/campfiremons/spawn_pool_world/legendaries.json"
-hash = "dc782cd09260b9b6995a65d7e3ffd910da7be126dafdfe497e34f8ab17eb0fab"
+hash = "af8247e5b443a243223f6d675716874dd6e1a61e9739014d4b6b3fbc97a19591"
 
 [[files]]
 file = "kubejs/data/campfiremons/spawn_rules/no_wild_ultra_beasts.json"
