@@ -2,6 +2,13 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.62
+
+Already playing? Just press Play: the pack updates itself. This one adds a mod, so restart your game after updating.
+
+- **Pokédolls.** Pokeblocks adds collectible Pokémon plush dolls (shiny, animated and gigantic ones too) and Pokémon
+  decorations. Look for them in the chests of vanilla structures: villages, temples, shipwrecks, dungeons and more.
+
 ## v0.1.61
 
 Already playing? Just press Play: the pack updates itself.

@@ -95,11 +95,11 @@ Ask whoever runs the server for the address and to be added to the whitelist, th
 
 <!-- modlist:start -->
 <details>
-<summary>All 243 mods, plus resource packs and shaders (click to open)</summary>
+<summary>All 244 mods, plus resource packs and shaders (click to open)</summary>
 
 Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are only on players' computers, "server only" ones only on the server.
 
-### Mods (243)
+### Mods (244)
 
 | Name | Notes | From |
 | --- | --- | --- |
@@ -279,6 +279,7 @@ Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are 
 | [Particular ✨ Reforged](https://modrinth.com/project/pYFUU6cq) | client only | Modrinth |
 | [Ping Wheel](https://modrinth.com/project/QQXAdCzh) |  | Modrinth |
 | [PokeBadges [Cobblemon & Pixelmon Addon]](https://modrinth.com/project/XoK0D7K2) |  | Modrinth |
+| [Pokeblocks unofficial](https://modrinth.com/project/5cI0aELz) |  | Modrinth |
 | [Polymorph](https://modrinth.com/project/tagwiZkJ) |  | Modrinth |
 | [Presence Footsteps](https://modrinth.com/project/rcTfTZr3) | client only | Modrinth |
 | [Prickle](https://modrinth.com/project/aaRl8GiW) |  | Modrinth |

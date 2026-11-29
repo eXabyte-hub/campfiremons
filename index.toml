@@ -5708,6 +5708,11 @@ hash = "466105c6b968cc86d9db8031a434f65080c418600d23facb950db15ed9638767"
 metafile = true
 
 [[files]]
+file = "mods/pokeblocks-unofficial.pw.toml"
+hash = "135555feb7e2973c7acb2ccc23bca899624de8f547cf6267711ddb019bb14b0a"
+metafile = true
+
+[[files]]
 file = "mods/polymorph.pw.toml"
 hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
