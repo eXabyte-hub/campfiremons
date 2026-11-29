@@ -851,6 +851,7 @@
 	]
 	quest.14F86FB31E011ACE.quest_subtitle: "Key fights"
 	quest.14F86FB31E011ACE.title: "Before Clair"
+	quest.1540D0C2EC054A1F.quest_desc: ["&r&rLegendary Monuments: find all of Virizion's footprints around the world. It appears when you find the last one."]
 	quest.1540D0C2EC054A1F.quest_subtitle: "Catchable from Stage 5"
 	quest.1540D0C2EC054A1F.title: "Virizion"
 	quest.15917847BB550E92.title: "Sail Fossil"
@@ -873,6 +874,7 @@
 	quest.181C0F5E33B07E20.title: "Quick Ball"
 	quest.1889DB85ACC7FD23.title: "Root Fossil"
 	quest.18DB453C494F2EB4.title: "Pickaxe Heater"
+	quest.1982A3BEEC237348.quest_desc: ["&r&rLegendary Monuments: fill a PokéTreat Box with berries to make a &eRaikou Treat&r (recipe in EMI) and use it at the Burned Tower."]
 	quest.1982A3BEEC237348.quest_subtitle: "Catchable from Stage 5"
 	quest.1982A3BEEC237348.title: "Raikou"
 	quest.19AF52EB0E952510.quest_subtitle: "All four pieces"
@@ -885,6 +887,7 @@
 	quest.1A8960967D337FF4.title: "Aqua Dashers"
 	quest.1B1D250FFB0BCA2D.quest_subtitle: "Stage 2"
 	quest.1B1D250FFB0BCA2D.title: "Gyaradosite"
+	quest.1C47BD98F67D6585.quest_desc: ["&r&rLegendary Monuments: craft a &eGS Ball&r (4 Yellow Apricorns, Netherite Scrap) and use it on an Ilex Shrine in the woods."]
 	quest.1C47BD98F67D6585.quest_subtitle: "Catchable from Stage 7"
 	quest.1C47BD98F67D6585.title: "Celebi"
 	quest.1D38F58F30EB20C6.title: "Park Ball"
@@ -942,11 +945,12 @@
 	quest.21FDD3645BEC06AC.quest_subtitle: "Stage 6 reached"
 	quest.21FDD3645BEC06AC.title: "Soul Badge"
 	quest.2268AC8BDEF3EC2E.title: "Flame Pendant"
-	quest.22FA13A0BFF89918.quest_desc: ["&r&rTurns up wild, rarely: rides in on the rain over hills and mountains."]
+	quest.22FA13A0BFF89918.quest_desc: ["&r&rTurns up wild, rarely: rides in on the rain over hills and mountains. A &eWeather Report&r says when."]
 	quest.22FA13A0BFF89918.quest_subtitle: "Catchable from Stage 5"
 	quest.22FA13A0BFF89918.title: "Tornadus"
 	quest.239474265330219B.quest_subtitle: "Held relics"
 	quest.239474265330219B.title: "In Hand"
+	quest.23A51E02FCEB752A.quest_desc: ["&r&rLegendary Monuments: craft an &eUrn of Frost&r (bricks, gunpowder, an Ice Stone, Netherite Scrap), charge it by beating Ice-type Pokémon, then right-click it. Add a Dyna Fruit to the urn for Galarian Articuno."]
 	quest.23A51E02FCEB752A.quest_subtitle: "Catchable from Stage 5"
 	quest.23A51E02FCEB752A.title: "Articuno"
 	quest.23E7F3115BAAFD9E.quest_subtitle: "Any texture, any shape"
@@ -995,6 +999,7 @@
 	quest.2CD3570F22C8265A.title: "Moon Ball"
 	quest.2CEBE717346BD96A.quest_subtitle: "Stage 6"
 	quest.2CEBE717346BD96A.title: "Stellar Tera Shard"
+	quest.2D1227C088C42E02.quest_desc: ["&r&rLegendary Monuments: earn Kubfu at the dojo towers in a traditional village."]
 	quest.2D1227C088C42E02.quest_subtitle: "Catchable from Stage 5"
 	quest.2D1227C088C42E02.title: "Kubfu"
 	quest.2DFEB04EBCAF5A6B.quest_desc: [
@@ -1013,8 +1018,10 @@
 	]
 	quest.30AE46A577517A11.quest_subtitle: "Get a Pokémon to Lv80"
 	quest.30AE46A577517A11.title: "Peak Form"
+	quest.30CAC05235D7073E.quest_desc: ["&r&rUse a Scroll of Darkness or a Scroll of Waters on Kubfu (Legendary Monuments' dojo towers)."]
 	quest.30CAC05235D7073E.quest_subtitle: "Catchable from Stage 5"
 	quest.30CAC05235D7073E.title: "Urshifu"
+	quest.30EA8B4B76D3A2D6.quest_desc: ["&r&rLegendary Monuments: combine the Arctic, Zap and Molten Stones (earned from Articuno, Zapdos and Moltres) into a &eVortex Stone&r and take it to Lugia's temple."]
 	quest.30EA8B4B76D3A2D6.quest_subtitle: "Catchable from Stage 7"
 	quest.30EA8B4B76D3A2D6.title: "Lugia"
 	quest.315C34B82B5E6AFA.quest_desc: [
@@ -1055,6 +1062,7 @@
 	]
 	quest.34D7A6CED618B0DF.quest_subtitle: "Key fights"
 	quest.34D7A6CED618B0DF.title: "Before Koga"
+	quest.34E29F04C0A70EC5.quest_desc: ["&r&rLegendary Monuments: find an &eOld Sea Map&r (chests on Liberty Island and in Thalic ruins) and use it on the Final Island."]
 	quest.34E29F04C0A70EC5.quest_subtitle: "Catchable from Stage 7"
 	quest.34E29F04C0A70EC5.title: "Mew"
 	quest.3573749C577AC606.quest_desc: ["&r&rBuild a &eGenesect Drive&r in a Create Mechanical Crafter and use it to summon Genesect."]
@@ -1097,15 +1105,18 @@
 	quest.38F13386C5E3EAA6.title: "Addons"
 	quest.38FAB6602640F737.quest_subtitle: "Catchable from Stage 6"
 	quest.38FAB6602640F737.title: "Iron Treads"
+	quest.390348B9C763E388.quest_desc: ["&r&rLegendary Monuments: help Calyrex at the Crown Shrine find its steed (an Iceroot or Shaderoot Carrot calls one) to earn it."]
 	quest.390348B9C763E388.quest_subtitle: "Catchable from Stage 7"
 	quest.390348B9C763E388.title: "Calyrex"
 	quest.39080E4AA58B858A.title: "Charm Of Shrinking"
+	quest.39EC24228977FD8B.quest_desc: ["&r&rLegendary Monuments: fill a PokéTreat Box with berries to make a &eSuicune Treat&r (recipe in EMI) and use it at the Burned Tower."]
 	quest.39EC24228977FD8B.quest_subtitle: "Catchable from Stage 5"
 	quest.39EC24228977FD8B.title: "Suicune"
 	quest.3A28A1F03C831F5A.quest_subtitle: "Stage 3"
 	quest.3A28A1F03C831F5A.title: "Electrium-Z"
 	quest.3A60171A148B3181.quest_subtitle: "Catchable from Stage 6"
 	quest.3A60171A148B3181.title: "Kartana"
+	quest.3A66B65E98B7783B.quest_desc: ["&r&rLegendary Monuments: at the Hoopa Pyramid. Hoopa Unbound guards it and can't be caught; beating it is the way to its Prison Bottle."]
 	quest.3A66B65E98B7783B.quest_subtitle: "Catchable from Stage 7"
 	quest.3A66B65E98B7783B.title: "Hoopa"
 	quest.3B21923081971950.quest_subtitle: "Stage 2"
@@ -1120,10 +1131,13 @@
 	]
 	quest.3C85D0F002E65112.quest_subtitle: "Key fights"
 	quest.3C85D0F002E65112.title: "Before Misty"
+	quest.3CE0B023E60765C4.quest_desc: ["&r&rLegendary Monuments: feed a Meltan 64 Meltan Candy, then it can evolve."]
 	quest.3CE0B023E60765C4.quest_subtitle: "Catchable from Stage 7"
 	quest.3CE0B023E60765C4.title: "Melmetal"
+	quest.3F01BF1B600FCDDC.quest_desc: ["&r&rLegendary Monuments: in the Snowpoint Temple, a &eSteel Golem Key&r (a Steel Gem and Steel Golem Ingots, made with Golem Scrap smelted from Ancient Rubble) opens Registeel's room."]
 	quest.3F01BF1B600FCDDC.quest_subtitle: "Catchable from Stage 5"
 	quest.3F01BF1B600FCDDC.title: "Registeel"
+	quest.3F55D0C7458F95F4.quest_desc: ["&r&rLegendary Monuments: find all of Cobalion's footprints around the world. It appears when you find the last one."]
 	quest.3F55D0C7458F95F4.quest_subtitle: "Catchable from Stage 5"
 	quest.3F55D0C7458F95F4.title: "Cobalion"
 	quest.3FCD2C0BAA19AB69.quest_subtitle: "For chests and backpacks"
@@ -1134,9 +1148,10 @@
 	quest.40E3D019764B67AD.quest_subtitle: "Catchable from Stage 6"
 	quest.40E3D019764B67AD.title: "Iron Leaves"
 	quest.414582D2A84B0CDC.title: "Up-Grade"
+	quest.41703DE236EB6084.quest_desc: ["&r&rLegendary Monuments: craft a Dream Catcher (Dream String, from beating Pokémon at night) and sleep: nightmares leave &eNightmare Essence&r. Five make a Newmoon Whistle that summons Darkrai."]
 	quest.41703DE236EB6084.quest_subtitle: "Catchable from Stage 7"
 	quest.41703DE236EB6084.title: "Darkrai"
-	quest.418A079DC34CDAE8.quest_desc: ["&r&rTurns up wild, rarely: forests at night."]
+	quest.418A079DC34CDAE8.quest_desc: ["&r&rTurns up wild, rarely: forests at night. A &eWeather Report&r says when."]
 	quest.418A079DC34CDAE8.quest_subtitle: "Catchable from Stage 5"
 	quest.418A079DC34CDAE8.title: "Munkidori"
 	quest.4296A085077F89CB.quest_subtitle: "Catchable from Stage 6"
@@ -1153,6 +1168,7 @@
 	quest.4390C56DC00454A9.title: "Dark Tera Shard"
 	quest.446AB77EE10DC9B4.quest_subtitle: "All four pieces"
 	quest.446AB77EE10DC9B4.title: "Shiny Espeon Armor"
+	quest.447FC7E8FADA0B2D.quest_desc: ["&r&rLegendary Monuments: restore the &eDisc of the First Song&r from nine fragments (found in its chests) and play it at the amphitheater's jukebox."]
 	quest.447FC7E8FADA0B2D.quest_subtitle: "Catchable from Stage 7"
 	quest.447FC7E8FADA0B2D.title: "Meloetta"
 	quest.457B46D8E62CF8AA.quest_desc: [
@@ -1175,6 +1191,7 @@
 	]
 	quest.46A4E2E03B6786A9.quest_subtitle: "Win a raid"
 	quest.46A4E2E03B6786A9.title: "Raid Den"
+	quest.4719E18AF359C531.quest_desc: ["&r&rLegendary Monuments: craft a &eCosmic Catalyst&r and fill it with Cosmic Dust found around the world. Cosmog appears when it's full."]
 	quest.4719E18AF359C531.quest_subtitle: "Catchable from Stage 7"
 	quest.4719E18AF359C531.title: "Cosmog"
 	quest.47709A1FA573F88B.quest_subtitle: "Catchable from Stage 6"
@@ -1205,7 +1222,7 @@
 	quest.4A5D3D07B804E4A8.title: "Restoration Tank"
 	quest.4BB0A7AB70BBF5ED.quest_subtitle: "All four pieces"
 	quest.4BB0A7AB70BBF5ED.title: "Shiny Eevee Armor"
-	quest.4BE7C4D2D783A90B.quest_desc: ["&r&rTurns up wild, rarely: flower fields at dawn and dusk."]
+	quest.4BE7C4D2D783A90B.quest_desc: ["&r&rTurns up wild, rarely: flower fields at dawn and dusk. A &eWeather Report&r says when."]
 	quest.4BE7C4D2D783A90B.quest_subtitle: "Catchable from Stage 5"
 	quest.4BE7C4D2D783A90B.title: "Fezandipiti"
 	quest.4C029B208A6F165B.quest_desc: [
@@ -1223,6 +1240,7 @@
 	quest.4D913C51495E3D94.quest_subtitle: "Focus EV gains"
 	quest.4D913C51495E3D94.title: "Power Items"
 	quest.4DAF8D44049195AA.title: "Magmarizer"
+	quest.4E5E3DE387B7F2CE.quest_desc: ["&r&rLegendary Monuments: combine Uxie's Claw, Azelf's Fang and Mesprit's Plume (earned from the lake trio) into a &eRed Chain&r and use it at the Spear Pillar."]
 	quest.4E5E3DE387B7F2CE.quest_subtitle: "Catchable from Stage 7"
 	quest.4E5E3DE387B7F2CE.title: "Palkia"
 	quest.4EB0F7C0EFC36E86.quest_desc: [
@@ -1259,7 +1277,7 @@
 	quest.51DFACB6D6E9BDE3.title: "Roseate Ball"
 	quest.52E5B20F16830E9A.quest_subtitle: "Belts"
 	quest.52E5B20F16830E9A.title: "Belt"
-	quest.52EA335159068F7E.quest_desc: ["&r&rTurns up wild, rarely: jungle thunderstorms."]
+	quest.52EA335159068F7E.quest_desc: ["&r&rTurns up wild, rarely: jungle thunderstorms. A &eWeather Report&r says when."]
 	quest.52EA335159068F7E.quest_subtitle: "Catchable from Stage 5"
 	quest.52EA335159068F7E.title: "Tapu Koko"
 	quest.531C693D90F8EE33.quest_desc: [
@@ -1280,6 +1298,7 @@
 	]
 	quest.5404ADE871497700.quest_subtitle: "Get a Pokémon to Lv20"
 	quest.5404ADE871497700.title: "On the Road"
+	quest.542D1526808842A0.quest_desc: ["&r&rLegendary Monuments: combine the Space, Time and Antimatter Globes with the Celestica Flute (Turnback Cave) into the &eAzure Flute&r. It takes you to the Hall of Origin."]
 	quest.542D1526808842A0.quest_subtitle: "Catchable from Stage 7"
 	quest.542D1526808842A0.title: "Arceus"
 	quest.5450B90C200754EE.title: "Crystal Heart"
@@ -1303,12 +1322,12 @@
 	quest.57FCC1320A0E2515.title: "Ancient Heavy Ball"
 	quest.583E05D320D801D3.quest_subtitle: "Catchable from Stage 6"
 	quest.583E05D320D801D3.title: "Sandy Shocks"
-	quest.589EE794FB686D88.quest_desc: ["&r&rTurns up wild, rarely: badlands, deserts and volcanoes in the midday sun."]
+	quest.589EE794FB686D88.quest_desc: ["&r&rTurns up wild, rarely: badlands, deserts and volcanoes in the midday sun. A &eWeather Report&r says when."]
 	quest.589EE794FB686D88.quest_subtitle: "Catchable from Stage 7"
 	quest.589EE794FB686D88.title: "Groudon"
 	quest.59A85AB40C4ABE42.quest_subtitle: "Catchable from Stage 6"
 	quest.59A85AB40C4ABE42.title: "Xurkitree"
-	quest.5A2DD932B086BF58.quest_desc: ["&r&rTurns up wild, rarely: thunderstorms on the plains at night."]
+	quest.5A2DD932B086BF58.quest_desc: ["&r&rTurns up wild, rarely: thunderstorms on the plains at night. A &eWeather Report&r says when."]
 	quest.5A2DD932B086BF58.quest_subtitle: "Catchable from Stage 7"
 	quest.5A2DD932B086BF58.title: "Zeraora"
 	quest.5A6690D6C6CD6A94.title: "Dragon Scale"
@@ -1353,6 +1372,7 @@
 	quest.5FC7514FC49B77D2.quest_subtitle: "Catchable from Stage 6"
 	quest.5FC7514FC49B77D2.title: "Ultra Beasts"
 	quest.5FC9732AEBF8EE91.title: "Electirizer"
+	quest.6015F3618D3F2E87.quest_desc: ["&r&rLegendary Monuments: it sleeps in a cocoon somewhere in the world; find the cocoon to wake it."]
 	quest.6015F3618D3F2E87.quest_subtitle: "Catchable from Stage 7"
 	quest.6015F3618D3F2E87.title: "Yveltal"
 	quest.60D795DB1BD39484.quest_desc: [
@@ -1387,20 +1407,23 @@
 	quest.61A1015ED4285043.quest_subtitle: "How progress works"
 	quest.61A1015ED4285043.title: "Stages and the Level Cap"
 	quest.621F56455F7E2D33.title: "Charm Of Sinking"
+	quest.6229697F942F276B.quest_desc: ["&r&rLegendary Monuments: find its cocoon and wake it with Galar Particles (mined from Galar Particle ore)."]
 	quest.6229697F942F276B.quest_subtitle: "Catchable from Stage 7"
 	quest.6229697F942F276B.title: "Eternatus"
-	quest.6254A1F4C95FC49B.quest_desc: ["&r&rTurns up wild, rarely: deep ocean in thunderstorms."]
+	quest.6254A1F4C95FC49B.quest_desc: ["&r&rTurns up wild, rarely: deep ocean in thunderstorms. A &eWeather Report&r says when."]
 	quest.6254A1F4C95FC49B.quest_subtitle: "Catchable from Stage 7"
 	quest.6254A1F4C95FC49B.title: "Kyogre"
 	quest.62758D35E9195EBF.title: "Ancient Great Ball"
 	quest.62D8E02CBC225BE9.title: "Novelty Drinking Hat"
 	quest.631E2A48ADD395C4.quest_subtitle: "All four pieces"
 	quest.631E2A48ADD395C4.title: "Shiny Leafeon Armor"
+	quest.635BFF96223C0E9C.quest_desc: ["&r&rLegendary Monuments: combine the Red, Blue and Yellow Feathers (earned from Entei, Suicune and Raikou) into a &eRainbow Feather&r and take it to the Bell Tower."]
 	quest.635BFF96223C0E9C.quest_subtitle: "Catchable from Stage 7"
 	quest.635BFF96223C0E9C.title: "Ho-Oh"
 	quest.63E52300CF195EAE.title: "Bunny Hoppers"
 	quest.66847E040CB3926A.quest_subtitle: "Register 300 Pokémon"
 	quest.66847E040CB3926A.title: "Living Pokédex"
+	quest.67D8149905BEA81E.quest_desc: ["&r&rLegendary Monuments: craft a Dream Catcher (Dream String, from beating Pokémon at night) and sleep: pleasant dreams leave &eLunar Feathers&r. Five make a Fullmoon Whistle that summons Cresselia."]
 	quest.67D8149905BEA81E.quest_subtitle: "Catchable from Stage 5"
 	quest.67D8149905BEA81E.title: "Cresselia"
 	quest.68093A10839B530B.quest_desc: [
@@ -1482,6 +1505,7 @@
 	]
 	quest.6EFA1D7CDA08F0A4.quest_subtitle: "Reach Stage 2"
 	quest.6EFA1D7CDA08F0A4.title: "Beat Misty"
+	quest.701D8B1A96EFABD9.quest_desc: ["&r&rLegendary Monuments: awaken it at the Tree of Life."]
 	quest.701D8B1A96EFABD9.quest_subtitle: "Catchable from Stage 7"
 	quest.701D8B1A96EFABD9.title: "Xerneas"
 	quest.712EE15BF3D09D3C.quest_subtitle: "Evolve 10 Pokémon"
@@ -1499,8 +1523,10 @@
 	]
 	quest.7503E4BAC744E5CF.quest_subtitle: "Register 50 Pokémon"
 	quest.7503E4BAC744E5CF.title: "Researcher"
+	quest.7518030210B59E57.quest_desc: ["&r&rLegendary Monuments: grow an &eIceroot Carrot&r (seeds from Calyrex's and Regice's chests; plant on farmland in a snowy biome) and use it at the steed pedestal."]
 	quest.7518030210B59E57.quest_subtitle: "Catchable from Stage 5"
 	quest.7518030210B59E57.title: "Glastrier"
+	quest.75ED96DA1B84E807.quest_desc: ["&r&rLegendary Monuments: write a &eLove Letter&r (paper and the Essences of Love, Friendship and Altruism) and use it. It's likelier shiny if someone else wrote it."]
 	quest.75ED96DA1B84E807.quest_subtitle: "Catchable from Stage 5"
 	quest.75ED96DA1B84E807.title: "Enamorus"
 	quest.75EDB5921F43D233.quest_desc: [
@@ -1527,18 +1553,22 @@
 	quest.77BDF8BC23C0AC35.title: "Find the Tera Orb"
 	quest.77D47695EDE9AF23.quest_subtitle: "Stage 6"
 	quest.77D47695EDE9AF23.title: "Dragon Tera Shard"
+	quest.77F15D813AD99E91.quest_desc: ["&r&rLegendary Monuments: at the Throne Room of Knightly Heroes, the Hero Shield and a Totem of Undying summon Zamazenta (a Rusted Shield is where it starts)."]
 	quest.77F15D813AD99E91.quest_subtitle: "Catchable from Stage 7"
 	quest.77F15D813AD99E91.title: "Zamazenta"
 	quest.78F672A4F2FE1810.quest_subtitle: "Power generation"
 	quest.78F672A4F2FE1810.title: "Energy"
+	quest.7965D3158A44A247.quest_desc: ["&r&rLegendary Monuments: in the Snowpoint Temple, the &eTitan Key&r, made from the five Regi Tablets, opens Regigigas's room."]
 	quest.7965D3158A44A247.quest_subtitle: "Catchable from Stage 5"
 	quest.7965D3158A44A247.title: "Regigigas"
 	quest.79C2DF1051BB7747.title: "King's Rock"
 	quest.79FEE0981BA8CE51.title: "Lucky Scarf"
 	quest.7A06BAD7E5A9E083.quest_subtitle: "Catchable from Stage 6"
 	quest.7A06BAD7E5A9E083.title: "Raging Bolt"
+	quest.7AD179663D54CDEB.quest_desc: ["&r&rLegendary Monuments: cook a &eCurry of Justice&r in a Cooking Pot from the Swords of Justice's favourite snacks, then right-click it."]
 	quest.7AD179663D54CDEB.quest_subtitle: "Catchable from Stage 7"
 	quest.7AD179663D54CDEB.title: "Keldeo"
+	quest.7B4538A660D129BF.quest_desc: ["&r&rLegendary Monuments: find all of Terrakion's footprints around the world. It appears when you find the last one."]
 	quest.7B4538A660D129BF.quest_subtitle: "Catchable from Stage 5"
 	quest.7B4538A660D129BF.title: "Terrakion"
 	quest.7BFE2B886541122D.quest_desc: [
@@ -1555,6 +1585,7 @@
 	quest.7C06E648111EF74B.quest_subtitle: "All four pieces"
 	quest.7C06E648111EF74B.title: "Shiny Haxorus Armor"
 	quest.7C3E5AA13B5BC164.title: "Friend Ball"
+	quest.7C46FA2C45BCE9D3.quest_desc: ["&r&rEvolve Cosmog at level 43."]
 	quest.7C46FA2C45BCE9D3.quest_subtitle: "Catchable from Stage 7"
 	quest.7C46FA2C45BCE9D3.title: "Cosmoem"
 	quest.7C5227B407C50D33.quest_subtitle: "Fine-tune EVs"
@@ -1600,9 +1631,10 @@
 	]
 	quest.7F9958556C02DF15.quest_subtitle: "Stage 1 reached"
 	quest.7F9958556C02DF15.title: "Boulder Badge"
-	quest.7FCC99D4C7FB6631.quest_desc: ["&r&rTurns up wild, rarely: forests and hills at dusk."]
+	quest.7FCC99D4C7FB6631.quest_desc: ["&r&rTurns up wild, rarely: forests and hills at dusk. A &eWeather Report&r says when."]
 	quest.7FCC99D4C7FB6631.quest_subtitle: "Catchable from Stage 5"
 	quest.7FCC99D4C7FB6631.title: "Okidogi"
+	quest.01D3CBCD808496EF.quest_desc: ["&r&rLegendary Monuments: in the Snowpoint Temple, an &eIce Golem Key&r (an Ice Gem and Ice Golem Ingots, made with Golem Scrap smelted from Ancient Rubble) opens Regice's room."]
 	quest.01D3CBCD808496EF.quest_subtitle: "Catchable from Stage 5"
 	quest.01D3CBCD808496EF.title: "Regice"
 	quest.023FA5C37D3492A4.quest_subtitle: "All four pieces"
@@ -1646,8 +1678,10 @@
 	quest.06EA25DF31EBD8C4.quest_desc: ["&r&rA ★7 Raid Den boss (Stage 8 dens)."]
 	quest.06EA25DF31EBD8C4.quest_subtitle: "Catchable from Stage 7"
 	quest.06EA25DF31EBD8C4.title: "Mewtwo"
+	quest.078DEFD017DEBFB6.quest_desc: ["&r&rLegendary Monuments: nine Light Stone Shards (chests in its ruins and temples) make a &eLight Stone&r; use it with a Fire Gem to bring back Reshiram."]
 	quest.078DEFD017DEBFB6.quest_subtitle: "Catchable from Stage 7"
 	quest.078DEFD017DEBFB6.title: "Reshiram"
+	quest.07B02D704E8C94E2.quest_desc: ["&r&rEvolve Cosmoem at level 53 in the day."]
 	quest.07B02D704E8C94E2.quest_subtitle: "Catchable from Stage 7"
 	quest.07B02D704E8C94E2.title: "Solgaleo"
 	quest.09AD47EBBC3C11DD.quest_desc: [
@@ -1670,14 +1704,17 @@
 	quest.0DF228075ED6A609.title: "Ice Stone"
 	quest.0DFD82CEF4056880.quest_subtitle: "Stage 2"
 	quest.0DFD82CEF4056880.title: "Garchompite"
+	quest.0E00962D8182DEF9.quest_desc: ["&r&rLegendary Monuments: craft an &eUrn of Embers&r (bricks, gunpowder, a Fire Stone, Netherite Scrap), charge it by beating Fire-type Pokémon, then right-click it. Add a Dyna Fruit to the urn for Galarian Moltres."]
 	quest.0E00962D8182DEF9.quest_subtitle: "Catchable from Stage 5"
 	quest.0E00962D8182DEF9.title: "Moltres"
 	quest.0E53F4CAC7BEFC33.title: "Lure Ball"
+	quest.0EB6F0CD19329F73.quest_desc: ["&r&rLegendary Monuments: in the Snowpoint Temple, a &eDragon Golem Key&r (a Dragon Gem and Dragon Golem Ingots, made with Golem Scrap) opens the Regieleki and Regidrago room."]
 	quest.0EB6F0CD19329F73.quest_subtitle: "Catchable from Stage 5"
 	quest.0EB6F0CD19329F73.title: "Regidrago"
 	quest.0F7E0FEB55CDB15E.title: "Villager Hat"
 	quest.104AD098BCC7AF82.quest_subtitle: "Stage 2"
 	quest.104AD098BCC7AF82.title: "Gengarite"
+	quest.1128867DE39BBFDF.quest_desc: ["&r&rLegendary Monuments: combine Uxie's Claw, Azelf's Fang and Mesprit's Plume (earned from the lake trio) into a &eRed Chain&r and use it at the Spear Pillar."]
 	quest.1128867DE39BBFDF.quest_subtitle: "Catchable from Stage 7"
 	quest.1128867DE39BBFDF.title: "Dialga"
 	quest.1151832E95391CFA.quest_subtitle: "Stage 7"
@@ -1707,6 +1744,7 @@
 	]
 	quest.1B1204444158B0BC.quest_subtitle: "Pick a Red Apricorn"
 	quest.1B1204444158B0BC.title: "Apricorn Picking"
+	quest.1B3B335146FC3EC0.quest_desc: ["&r&rLegendary Monuments: fill a PokéTreat Box with berries to make an &eEntei Treat&r (recipe in EMI) and use it at the Burned Tower."]
 	quest.1B3B335146FC3EC0.quest_subtitle: "Catchable from Stage 5"
 	quest.1B3B335146FC3EC0.title: "Entei"
 	quest.1D3B09F80AA4CE9F.quest_subtitle: "Craft one"
@@ -1720,6 +1758,7 @@
 	]
 	quest.1E57DC8E238DA8EC.quest_subtitle: "Suit up"
 	quest.1E57DC8E238DA8EC.title: "Armor"
+	quest.1E94547AD252BAB1.quest_desc: ["&r&rLegendary Monuments: in the Snowpoint Temple, an &eElectric Golem Key&r (an Electric Gem and Electric Golem Ingots, made with Golem Scrap) opens the Regieleki and Regidrago room."]
 	quest.1E94547AD252BAB1.quest_subtitle: "Catchable from Stage 5"
 	quest.1E94547AD252BAB1.title: "Regieleki"
 	quest.1E999C2D6790B140.quest_subtitle: "All four pieces"
@@ -1735,7 +1774,7 @@
 	quest.204CCC6F1867B96C.title: "Trade Partners"
 	quest.206964BDCFDBA42E.quest_subtitle: "Catchable from Stage 6"
 	quest.206964BDCFDBA42E.title: "Pheromosa"
-	quest.2083B625E0DDF2C3.quest_desc: ["&r&rTurns up wild, rarely: beaches at dawn."]
+	quest.2083B625E0DDF2C3.quest_desc: ["&r&rTurns up wild, rarely: beaches at dawn. A &eWeather Report&r says when."]
 	quest.2083B625E0DDF2C3.quest_subtitle: "Catchable from Stage 5"
 	quest.2083B625E0DDF2C3.title: "Tapu Lele"
 	quest.21366BA4C97B3FA0.quest_subtitle: "Pipes and tanks"
@@ -1754,6 +1793,7 @@
 	quest.26E5012F75B9D0A1.title: "Jolteon Armor"
 	quest.270FE6F77644D38F.quest_subtitle: "Stage 2"
 	quest.270FE6F77644D38F.title: "Lucarionite"
+	quest.27707CA7CFA260A8.quest_desc: ["&r&rLegendary Monuments: complete the trial at Lake Valor for a &eProof of Conquest (A)&r, then right-click it."]
 	quest.27707CA7CFA260A8.quest_subtitle: "Catchable from Stage 5"
 	quest.27707CA7CFA260A8.title: "Azelf"
 	quest.27D327B4F31D948D.quest_desc: [
@@ -1771,11 +1811,12 @@
 	quest.2AD00011004159D0.title: "Shiny Rayquaza Armor"
 	quest.2B4D8C7FB2F0D9F4.quest_subtitle: "Catchable from Stage 6"
 	quest.2B4D8C7FB2F0D9F4.title: "Iron Boulder"
-	quest.2B8BD97DD72B0B3B.quest_desc: ["&r&rTurns up wild, rarely: flower fields on clear days."]
+	quest.2B8BD97DD72B0B3B.quest_desc: ["&r&rTurns up wild, rarely: flower fields on clear days. A &eWeather Report&r says when."]
 	quest.2B8BD97DD72B0B3B.quest_subtitle: "Catchable from Stage 7"
 	quest.2B8BD97DD72B0B3B.title: "Shaymin"
 	quest.2C6F4ABE4F7D0090.quest_subtitle: "Stage 6"
 	quest.2C6F4ABE4F7D0090.title: "Grass Tera Shard"
+	quest.2CC02B8A1B3CBADE.quest_desc: ["&r&rLegendary Monuments: craft a &eMeltan Box&r (redstone and lapis blocks, iron, a Golem Ingot, a Netherite Ingot) and use it."]
 	quest.2CC02B8A1B3CBADE.quest_subtitle: "Catchable from Stage 7"
 	quest.2CC02B8A1B3CBADE.title: "Meltan"
 	quest.2CC4F8847A606CA1.title: "Ancient Feather Ball"
@@ -1798,6 +1839,7 @@
 	quest.34D7B132CFE38600.quest_subtitle: "Fish up 25 Pokémon"
 	quest.34D7B132CFE38600.title: "Master Angler"
 	quest.350FC547755A3BE8.title: "Timer Ball"
+	quest.36CA4D90CDE2E7E5.quest_desc: ["&r&rLegendary Monuments: craft an &eUrn of Storms&r (bricks, gunpowder, a Thunder Stone, Netherite Scrap), charge it by beating Electric-type Pokémon, then right-click it. Add a Dyna Fruit to the urn for Galarian Zapdos."]
 	quest.36CA4D90CDE2E7E5.quest_subtitle: "Catchable from Stage 5"
 	quest.36CA4D90CDE2E7E5.title: "Zapdos"
 	quest.371C3EEB2A50EFAE.quest_subtitle: "All four pieces"
@@ -1808,7 +1850,7 @@
 	quest.372AF170CD6925A0.title: "Metagross Armor"
 	quest.37882F4A78E18891.quest_subtitle: "Stage 2"
 	quest.37882F4A78E18891.title: "Mewtwonite X"
-	quest.37A2205C85FA7927.quest_desc: ["&r&rTurns up wild, rarely: warm seas at night."]
+	quest.37A2205C85FA7927.quest_desc: ["&r&rTurns up wild, rarely: warm seas at night. A &eWeather Report&r says when."]
 	quest.37A2205C85FA7927.quest_subtitle: "Catchable from Stage 5"
 	quest.37A2205C85FA7927.title: "Tapu Fini"
 	quest.37BA365F941A7FB9.title: "Rooted Boots"
@@ -1823,6 +1865,7 @@
 	quest.3B340C94340C4DAC.quest_subtitle: "The chisel"
 	quest.3B340C94340C4DAC.title: "Rechiseled"
 	quest.3BFAEB03E3A04522.title: "Safari Ball"
+	quest.3C1655D842A2FD03.quest_desc: ["&r&rLegendary Monuments: grow a &eShaderoot Carrot&r (seeds from Calyrex's and Thalic chests; plant on Thalic Farmland) and use it at the steed pedestal."]
 	quest.3C1655D842A2FD03.quest_subtitle: "Catchable from Stage 5"
 	quest.3C1655D842A2FD03.title: "Spectrier"
 	quest.3C56F3316A435AF0.quest_desc: ["&r&rTurns up wild, rarely: the Nether."]
@@ -1834,7 +1877,7 @@
 	]
 	quest.3C654F1CCFEFE2CD.quest_subtitle: "Usable from Stage 1"
 	quest.3C654F1CCFEFE2CD.title: "Great Balls"
-	quest.3C8DA7A6B12BD6EE.quest_desc: ["&r&rTurns up wild, rarely: clear days on open land."]
+	quest.3C8DA7A6B12BD6EE.quest_desc: ["&r&rTurns up wild, rarely: clear days on open land. A &eWeather Report&r says when."]
 	quest.3C8DA7A6B12BD6EE.quest_subtitle: "Catchable from Stage 5"
 	quest.3C8DA7A6B12BD6EE.title: "Landorus"
 	quest.3CAAD67960130D79.quest_desc: [
@@ -1848,6 +1891,7 @@
 	quest.3EB45FE7AB59718F.title: "Evolution Expert"
 	quest.3F378811E1EFF031.quest_subtitle: "Catchable from Stage 6"
 	quest.3F378811E1EFF031.title: "Walking Wake"
+	quest.3F8930A874AFDEEB.quest_desc: ["&r&rLegendary Monuments: craft a &eMagma Stone&r (7 Magma Blocks, 2 Netherite Scrap) and use it in Heatran's cave in the Nether."]
 	quest.3F8930A874AFDEEB.quest_subtitle: "Catchable from Stage 5"
 	quest.3F8930A874AFDEEB.title: "Heatran"
 	quest.401C64A8717317A1.quest_subtitle: "All four pieces"
@@ -1860,9 +1904,10 @@
 	quest.401D3DC41DBDDCD0.title: "Battle Tower"
 	quest.402A54D072DBAC47.quest_subtitle: "Stage 6"
 	quest.402A54D072DBAC47.title: "Fire Tera Shard"
+	quest.417876AE69874A80.quest_desc: ["&r&rLegendary Monuments: in the Snowpoint Temple, a &eRock Golem Key&r (a Rock Gem and Rock Golem Ingots, made with Golem Scrap smelted from Ancient Rubble) opens Regirock's room."]
 	quest.417876AE69874A80.quest_subtitle: "Catchable from Stage 5"
 	quest.417876AE69874A80.title: "Regirock"
-	quest.41B0BF5141F33EDF.quest_desc: ["&r&rTurns up wild, rarely: clear full-moon nights."]
+	quest.41B0BF5141F33EDF.quest_desc: ["&r&rTurns up wild, rarely: clear full-moon nights. A &eWeather Report&r says when."]
 	quest.41B0BF5141F33EDF.quest_subtitle: "Catchable from Stage 7"
 	quest.41B0BF5141F33EDF.title: "Jirachi"
 	quest.41CA4B26E03A68D3.quest_desc: [
@@ -1876,10 +1921,12 @@
 	quest.426960C89C767329.title: "Max Soup"
 	quest.4291EEB31E14130F.quest_subtitle: "The engineer’s kit"
 	quest.4291EEB31E14130F.title: "Tools"
+	quest.42A92851D2ACE262.quest_desc: ["&r&rLegendary Monuments: complete the trial at Lake Acuity for a &eProof of Conquest (U)&r, then right-click it."]
 	quest.42A92851D2ACE262.quest_subtitle: "Catchable from Stage 5"
 	quest.42A92851D2ACE262.title: "Uxie"
 	quest.431AA05C065CB389.quest_subtitle: "Storage on your back"
 	quest.431AA05C065CB389.title: "Backpacks"
+	quest.439EE4B02BD9B8D2.quest_desc: ["&r&rLegendary Monuments: complete the trial at Lake Verity for a &eProof of Conquest (M)&r, then right-click it."]
 	quest.439EE4B02BD9B8D2.quest_subtitle: "Catchable from Stage 5"
 	quest.439EE4B02BD9B8D2.title: "Mesprit"
 	quest.490FAA38640053DE.title: "Superstitious Hat"
@@ -1893,7 +1940,7 @@
 	]
 	quest.4BE0256C558362B7.quest_subtitle: "Find one"
 	quest.4BE0256C558362B7.title: "Dusk Stone"
-	quest.4C4CE5BF5A258705.quest_desc: ["&r&rTurns up wild, rarely: jungle by day."]
+	quest.4C4CE5BF5A258705.quest_desc: ["&r&rTurns up wild, rarely: jungle by day. A &eWeather Report&r says when."]
 	quest.4C4CE5BF5A258705.quest_subtitle: "Catchable from Stage 5"
 	quest.4C4CE5BF5A258705.title: "Tapu Bulu"
 	quest.4DB0702500799233.quest_subtitle: "All four pieces"
@@ -1908,8 +1955,10 @@
 	]
 	quest.4F654947ACB6C726.quest_subtitle: "Open from the start"
 	quest.4F654947ACB6C726.title: "★ Raids"
+	quest.4FC17B6938780316.quest_desc: ["&r&rLegendary Monuments: reach the Distortion World (Turnback Cave is the way in) and find Giratina's island."]
 	quest.4FC17B6938780316.quest_subtitle: "Catchable from Stage 7"
 	quest.4FC17B6938780316.title: "Giratina"
+	quest.502B15EE33801094.quest_desc: ["&r&rLegendary Monuments: find the Icerend Shrine (an Icerend Seal points the way) and the Ominous Stakes around it."]
 	quest.502B15EE33801094.quest_subtitle: "Catchable from Stage 5"
 	quest.502B15EE33801094.title: "Chien-Pao"
 	quest.50FF4B696DBD13FA.quest_desc: [
@@ -1935,10 +1984,12 @@
 	quest.546BDEB665CD180E.title: "Metal Coat"
 	quest.54FA0ECC5F85E7DC.quest_subtitle: "Stage 6"
 	quest.54FA0ECC5F85E7DC.title: "Normal Tera Shard"
+	quest.56E30189996DD746.quest_desc: ["&r&rLegendary Monuments: fill a PokéTreat Box with berries to make a &eLatias Treat&r (recipe in EMI) and use it on the Southern Island."]
 	quest.56E30189996DD746.quest_subtitle: "Catchable from Stage 5"
 	quest.56E30189996DD746.title: "Latias"
 	quest.56E6DF2E41DEB7FC.quest_subtitle: "Catchable from Stage 6"
 	quest.56E6DF2E41DEB7FC.title: "Blacephalon"
+	quest.56F2898E0D965B6F.quest_desc: ["&r&rLegendary Monuments: nine Dark Stone Shards (chests in its ruins and temples) make a &eDark Stone&r; use it with an Electric Gem to bring back Zekrom."]
 	quest.56F2898E0D965B6F.quest_subtitle: "Catchable from Stage 7"
 	quest.56F2898E0D965B6F.title: "Zekrom"
 	quest.580A56912434AE75.title: "Love Ball"
@@ -1987,14 +2038,17 @@
 	quest.6100EFA4F4860E8B.title: "Raid Dens"
 	quest.6125359B960EC3C4.quest_subtitle: "Catchable from Stage 6"
 	quest.6125359B960EC3C4.title: "Stakataka"
+	quest.619065B5BD88C434.quest_desc: ["&r&rLegendary Monuments: mix Shadow Ichor, a Shadowy Cowl and an Old Fighter's Towel in a cauldron (the cowl and towel turn up in Galar's temple chests)."]
 	quest.619065B5BD88C434.quest_subtitle: "Catchable from Stage 7"
 	quest.619065B5BD88C434.title: "Marshadow"
+	quest.620B9ADA922D2417.quest_desc: ["&r&rLegendary Monuments: find a &eLiberty Pass&r (chests in Thalic ruins) and take it to Liberty Island."]
 	quest.620B9ADA922D2417.quest_subtitle: "Catchable from Stage 7"
 	quest.620B9ADA922D2417.title: "Victini"
 	quest.6357D792449B5284.quest_subtitle: "Win 25 raids"
 	quest.6357D792449B5284.title: "Raid Expert"
 	quest.636596C1E00F447F.quest_subtitle: "Win 10 raids"
 	quest.636596C1E00F447F.title: "Raid Veteran"
+	quest.639C7589152EFD4D.quest_desc: ["&r&rLegendary Monuments: find the Groundblight Shrine (a Groundblight Seal points the way) and the Ominous Stakes around it."]
 	quest.639C7589152EFD4D.quest_subtitle: "Catchable from Stage 5"
 	quest.639C7589152EFD4D.title: "Ting-Lu"
 	quest.63E407B1720B555E.title: "Azure Ball"
@@ -2004,6 +2058,7 @@
 	quest.64B22D10B4DE71D8.title: "Something Bit!"
 	quest.652A74FAFCF7382D.quest_subtitle: "Change the nature’s stat"
 	quest.652A74FAFCF7382D.title: "Mints"
+	quest.653D06038E79A753.quest_desc: ["&r&rLegendary Monuments: find the Firescourge Shrine (a Firescourge Seal points the way) and the Ominous Stakes around it."]
 	quest.653D06038E79A753.quest_subtitle: "Catchable from Stage 5"
 	quest.653D06038E79A753.title: "Chi-Yu"
 	quest.6594343B6FE8AEE5.quest_desc: ["&r&rMix a &ePoisoned Mochi&r (Potato Mochi, a Poisonous Potato and a Fermented Spider Eye, heated) and use it to summon Pecharunt."]
@@ -2035,6 +2090,7 @@
 	quest.683015A55A0B136B.title: "Charizard Armor"
 	quest.68454191934C0437.quest_subtitle: "Catchable from Stage 6"
 	quest.68454191934C0437.title: "Iron Bundle"
+	quest.69ADF90FC9B7EB2A.quest_desc: ["&r&rLegendary Monuments: bring the &eTruth Bottle&r and the &eIdeals Bottle&r together to Kyurem's cave."]
 	quest.69ADF90FC9B7EB2A.quest_subtitle: "Catchable from Stage 7"
 	quest.69ADF90FC9B7EB2A.title: "Kyurem"
 	quest.69C6D79BD0D52792.quest_subtitle: "Stage 3"
@@ -2042,7 +2098,7 @@
 	quest.6A00086F4DFE983E.title: "Snorkel"
 	quest.6A0222AC6F07C1E6.quest_subtitle: "Catchable from Stage 6"
 	quest.6A0222AC6F07C1E6.title: "Great Tusk"
-	quest.6A0F68D0A6390428.quest_desc: ["&r&rTurns up wild, rarely: thunderstorms."]
+	quest.6A0F68D0A6390428.quest_desc: ["&r&rTurns up wild, rarely: thunderstorms. A &eWeather Report&r says when."]
 	quest.6A0F68D0A6390428.quest_subtitle: "Catchable from Stage 5"
 	quest.6A0F68D0A6390428.title: "Thundurus"
 	quest.6A10E610B5E70ACB.quest_subtitle: "Exosuit and tools"
@@ -2094,10 +2150,13 @@
 	quest.7127B07131757B42.title: "Antidote Vessel"
 	quest.71496DA5C5C20219.quest_subtitle: "Win 5 raids"
 	quest.71496DA5C5C20219.title: "Raid Regular"
+	quest.7180CC2A1AC1A249.quest_desc: ["&r&rLegendary Monuments: fill a PokéTreat Box with berries to make a &eLatios Treat&r (recipe in EMI) and use it on the Southern Island."]
 	quest.7180CC2A1AC1A249.quest_subtitle: "Catchable from Stage 5"
 	quest.7180CC2A1AC1A249.title: "Latios"
+	quest.71A3455E4D4A92EC.quest_desc: ["&r&rEvolve Cosmoem at level 53 at night."]
 	quest.71A3455E4D4A92EC.quest_subtitle: "Catchable from Stage 7"
 	quest.71A3455E4D4A92EC.title: "Lunala"
+	quest.72B52EC8010926E5.quest_desc: ["&r&rLegendary Monuments: find the Grasswither Shrine (a Grasswither Seal points the way) and the Ominous Stakes around it."]
 	quest.72B52EC8010926E5.quest_subtitle: "Catchable from Stage 5"
 	quest.72B52EC8010926E5.title: "Wo-Chien"
 	quest.72E21929F3E23141.quest_desc: [
@@ -2110,7 +2169,7 @@
 	quest.7471ABF6353B5E4E.title: "Cross Necklace"
 	quest.74EB07196896D7A6.quest_subtitle: "All four pieces"
 	quest.74EB07196896D7A6.title: "Umbreon Armor"
-	quest.76B9191A8FBC25C9.quest_desc: ["&r&rTurns up wild, rarely: forests on rainy nights."]
+	quest.76B9191A8FBC25C9.quest_desc: ["&r&rTurns up wild, rarely: forests on rainy nights. A &eWeather Report&r says when."]
 	quest.76B9191A8FBC25C9.quest_subtitle: "Catchable from Stage 5"
 	quest.76B9191A8FBC25C9.title: "Ogerpon"
 	quest.77A32519300AF862.quest_desc: [
@@ -2141,6 +2200,7 @@
 	quest.7D67374271F9A846.title: "Dream Ball"
 	quest.7DA292ABE86A80BD.quest_subtitle: "All four pieces"
 	quest.7DA292ABE86A80BD.title: "Shiny Vaporeon Armor"
+	quest.7E76E5ED3680028B.quest_desc: ["&r&rLegendary Monuments: at the Throne Room of Knightly Heroes, the Hero Sword and a Totem of Undying summon Zacian (a Rusted Sword is where it starts)."]
 	quest.7E76E5ED3680028B.quest_subtitle: "Catchable from Stage 7"
 	quest.7E76E5ED3680028B.title: "Zacian"
 	quest.7FA016939BEBF7B3.title: "Dome Fossil"

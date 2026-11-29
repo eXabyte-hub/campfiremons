@@ -10,6 +10,9 @@ Already playing? Just press Play: the pack updates itself.
   the weather, exactly when it changes next (and whether a thunderstorm is coming), the time of day with dawn and dusk,
   and tonight's moon. Handy for the legendaries that only come out in storms, at dawn or dusk, or on a full moon.
   It isn't used up.
+- **Every legendary's quest now says how to get it.** Open one in the Legendary tab of the quest book: wild spawns
+  (with the weather or time they need), Raid Dens, summon items, and the Legendary Monuments shrines, items and
+  places for the rest.
 
 ## v0.1.59
 
