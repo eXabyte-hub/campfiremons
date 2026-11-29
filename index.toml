@@ -606,7 +606,7 @@ hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "21212b48b9a689bd8e27d1b384f6db43cbd80f095f05523549f2a2af360bb14d"
+hash = "81c3eee3d8182332af3c87c3354c65be0eb660c0196c8e79fc5fdc7b762c999c"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -712,6 +712,10 @@ hash = "b40eaa776bd701e4e1538b3783bcf9e1754cfd467180689afaac86f4fc6df5fa"
 [[files]]
 file = "kubejs/assets/campfiremons/textures/item/jade_orb.png"
 hash = "fb2f694977042ca324194eed9135c67c2e394ce0dcbb2c25c3020ee7c2c7cedc"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/item/weather_report.png"
+hash = "35b67eae4a668d1c375d361aab47dcd5c830fae04f309b575a5a2222c97b83b2"
 
 [[files]]
 file = "kubejs/assets/campfiremons/textures/quests/archaeology.png"
@@ -4790,6 +4794,10 @@ file = "kubejs/server_scripts/campfiremons/warp_ride_ivs.js"
 hash = "02e6d359755775e24a2749abcf1e7e626a357538eca0915231c0c4d46c8be23f"
 
 [[files]]
+file = "kubejs/server_scripts/campfiremons/weather_report.js"
+hash = "63b2e3f7a8b133be9ca92dbe9a61aa47b5c18abbbb3395c155bc2ea35ad08d8a"
+
+[[files]]
 file = "kubejs/startup_scripts/campfiremons/cobblemon_hooks.js"
 hash = "387366e9403ab0f44e61448a07c15e954c83f8d10da7245ec8e1f5b1b3a2532a"
 
@@ -4812,6 +4820,10 @@ hash = "7d7154fddf864e4f31801dce1a0d798467b8534763aa2a875c18ce8a352f7d80"
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/tier_locks.js"
 hash = "73016b289c595db6b1be96322cf04b8e16e122a2f5abaf1f5a5e5c602f264c38"
+
+[[files]]
+file = "kubejs/startup_scripts/campfiremons/weather_report.js"
+hash = "8f1e70874eb407bea5023959c2169d4094c27050afd0eb7da2ba655a931218a7"
 
 [[files]]
 file = "licenses/campfiremons-1.0.0-MIT.txt"
