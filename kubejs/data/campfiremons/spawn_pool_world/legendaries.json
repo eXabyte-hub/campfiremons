@@ -14,7 +14,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 12.0,
+      "percentage": 2.4,
       "condition": {
         "biomes": [
           "#cobblemon:is_mountain",
@@ -36,7 +36,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 15.0,
+      "percentage": 3.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_mountain",
@@ -58,7 +58,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 6.0,
+      "percentage": 1.2,
       "condition": {
         "biomes": [
           "#cobblemon:is_plains",
@@ -81,7 +81,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 15.0,
+      "percentage": 3.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_jungle",
@@ -101,7 +101,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 12.0,
+      "percentage": 2.4,
       "condition": {
         "biomes": [
           "#cobblemon:is_beach",
@@ -121,7 +121,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 6.0,
+      "percentage": 1.2,
       "condition": {
         "biomes": [
           "#cobblemon:is_jungle"
@@ -141,7 +141,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 10.0,
+      "percentage": 2.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_warm_ocean",
@@ -161,7 +161,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 12.0,
+      "percentage": 2.4,
       "condition": {
         "biomes": [
           "#cobblemon:is_forest",
@@ -181,7 +181,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 8.0,
+      "percentage": 1.6,
       "condition": {
         "biomes": [
           "#cobblemon:is_jungle",
@@ -201,7 +201,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 10.0,
+      "percentage": 2.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_floral",
@@ -221,7 +221,7 @@
       "bucket": "ultra-rare",
       "level": "55-62",
       "weight": 1.0,
-      "percentage": 15.0,
+      "percentage": 3.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_forest"
@@ -241,7 +241,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 8.0,
+      "percentage": 1.6,
       "condition": {
         "biomes": [
           "#cobblemon:is_mountain",
@@ -265,7 +265,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 4.0,
+      "percentage": 0.8,
       "condition": {
         "biomes": [
           "#cobblemon:is_end"
@@ -283,7 +283,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 6.0,
+      "percentage": 1.2,
       "condition": {
         "biomes": [
           "#cobblemon:is_warm_ocean"
@@ -301,7 +301,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 10.0,
+      "percentage": 2.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_warm_ocean",
@@ -320,7 +320,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 8.0,
+      "percentage": 1.6,
       "condition": {
         "biomes": [
           "#cobblemon:is_floral"
@@ -341,7 +341,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 15.0,
+      "percentage": 3.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_overworld"
@@ -365,7 +365,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 4.0,
+      "percentage": 0.8,
       "condition": {
         "biomes": [
           "#minecraft:is_nether"
@@ -383,7 +383,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 15.0,
+      "percentage": 3.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_plains",
@@ -404,7 +404,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 5.0,
+      "percentage": 1.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_jungle"
@@ -422,7 +422,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 15.0,
+      "percentage": 3.0,
       "condition": {
         "biomes": [
           "#cobblemon:is_deep_ocean"
@@ -441,7 +441,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 6.0,
+      "percentage": 1.2,
       "condition": {
         "biomes": [
           "#cobblemon:is_badlands",
@@ -464,7 +464,7 @@
       "bucket": "ultra-rare",
       "level": "68-75",
       "weight": 1.0,
-      "percentage": 3.0,
+      "percentage": 0.6,
       "condition": {
         "biomes": [
           "minecraft:end_highlands",

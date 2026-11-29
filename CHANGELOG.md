@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.59
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Wild legendaries are much rarer.** The 23 legendaries that spawn in the wild (Kyogre, Groudon, Rayquaza, the
+  Tapus, Tornadus, Thundurus, Landorus, Jirachi and the rest) now turn up about a fifth as often. Where and when
+  they appear is unchanged, and the Jade Orb still summons Rayquaza.
+
 ## v0.1.58
 
 Already playing? Just press Play: the pack updates itself.

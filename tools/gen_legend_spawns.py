@@ -6,7 +6,8 @@ no other mod spawns them). 23 of them get a rare wild spawn here, each tied to i
 The rest: Raid Dens ★6/★7 bosses (kubejs/data/campfiremons/raid/boss/), summon items (legendary_summons.js), and
 Silvally by evolving Type: Null.
 
-Every spawn is in the ultra-rare bucket with a fixed `percentage` of that bucket's picks, so a legendary stays rare
+Every spawn is in the ultra-rare bucket with a fixed `percentage` of that bucket's picks (the table's number times
+RARITY), so a legendary stays rare
 even where it's the only ultra-rare that fits (Cobblemon's FlatSelector picks percentage spawns first, then the rest
 by weight). They spawn as ordinary wild Pokémon, so the tier locks still apply: throwing a ball at one, or starting
 a battle with it, before your stage unlocks its tier is refused (tier_locks.js).
@@ -17,6 +18,10 @@ import json
 from pathlib import Path
 
 OUT = Path("kubejs/data/campfiremons/spawn_pool_world/legendaries.json")
+
+# All the percentages below are scaled by this when written [asked for on 2026-11-29: "much rarer"; v0.1.57-58 used
+# them as they are]. The table keeps their relative rarity: a 15 here is now 3 % of ultra-rare picks.
+RARITY = 0.2
 
 SUB = "55-62"      # Stage 5 sub-legends; the level cap at Stage 5 is 63 to 68
 TOP = "68-75"      # Stage 7 mythicals and box legends; the cap at Stage 7 is 79 to 81
@@ -92,7 +97,7 @@ def main():
             "bucket": "ultra-rare",
             "level": level,
             "weight": 1.0,
-            "percentage": float(pct),
+            "percentage": round(pct * RARITY, 2),
             "condition": condition,
         })
     OUT.parent.mkdir(parents=True, exist_ok=True)

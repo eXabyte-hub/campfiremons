@@ -164,7 +164,7 @@ Label names verified against the Cobblemon 1.8.4 species data. Tier stages, labe
     Forces of Nature in rain/storms/sun, the Tapus on tropical islands and warm seas, the Loyal Three and Ogerpon in
     forests and flower fields, Jirachi on clear full-moon nights, Deoxys in the End, Manaphy/Phione in warm seas, Shaymin
     in flower fields, Diancie by deep amethyst geodes, Volcanion in the Nether, Zeraora in night thunderstorms, Zarude in
-    jungles. All in the ultra-rare bucket with a fixed `percentage` of that bucket (4-15 %), so they stay rare even where
+    jungles. All in the ultra-rare bucket with a fixed `percentage` of that bucket (0.6-3 % since v0.1.59 [asked for on 2026-11-29: "much rarer"], a fifth of v0.1.57's 3-15 %: `RARITY` in the script), so they stay rare even where
     they're the only ultra-rare that fits (Cobblemon's FlatSelector picks percentage spawns first). Wild, so the tier
     locks apply. Spawn rates aren't measured yet.
   - Raid Dens bosses in the two tiers that had none: ★6 (Stage 7 dens) Zygarde, Terapagos, Koraidon, Miraidon; ★7
