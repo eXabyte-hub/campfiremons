@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.58
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Ultra Warp Ride rewards now come with high IVs, like the fossils.** Each IV is a random 20 to 31, the same as a
+  Max IV or Perfect Fossil, instead of three to six perfect ones depending on the portal's rank. The ride's shiny,
+  hidden ability and Ultra Beast odds are unchanged.
+
 ## v0.1.57
 
 Already playing? Just press Play: the pack updates itself.
