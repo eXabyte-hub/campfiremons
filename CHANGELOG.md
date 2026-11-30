@@ -2,6 +2,13 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.63
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Three shots per raid den.** Each den now allows three raids, won or lost, then closes until it resets (every
+  2 hours, when its tier and boss also change). Before, a lost raid could be retried as many times as you liked.
+
 ## v0.1.62
 
 Already playing? Just press Play: the pack updates itself. This one adds a mod, so restart your game after updating.
