@@ -1,12 +1,12 @@
 name = "Campfiremons"
 author = "eXabyte-hub"
-version = "0.1.63"
+version = "0.1.64"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "756be405203d545983e0edaa852d83bb3dae0dde4fca240a32433f63e76cab83"
+hash = "6cfcaf07b352d61d078730b788bbb0abab1e65a9acacd3b976939d123a1cfd72"
 
 [versions]
 minecraft = "1.21.1"

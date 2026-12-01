@@ -2,6 +2,13 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.64
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Fixed: being kicked or stuck in mid-air when a wild Pokémon spawned near you.** A bug in v0.1.63's check that keeps
+  wild Pokémon off the Battle Stadium's island could break the server's update of your character.
+
 ## v0.1.63
 
 Already playing? Just press Play: the pack updates itself.

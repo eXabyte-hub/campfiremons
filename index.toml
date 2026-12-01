@@ -4815,7 +4815,7 @@ hash = "63b2e3f7a8b133be9ca92dbe9a61aa47b5c18abbbb3395c155bc2ea35ad08d8a"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/battle_stadium.js"
-hash = "285c28293ad88c1312bf13cd57c05f5e7e71d35c87bd42240e0f0dbafc31ebc4"
+hash = "d60e9e39d36d2cc4e064536108e1d762f0b06bc813a06d1ed4da72206734861b"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/cobblemon_hooks.js"

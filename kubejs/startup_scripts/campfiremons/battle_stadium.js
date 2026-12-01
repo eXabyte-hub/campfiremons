@@ -37,9 +37,16 @@ global.inBattleStadium = (dimension, x, y, z) => {
 
 const $StadiumCobblemonEvents = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
 
-// The one-argument subscribe (a Consumer, normal priority): with a Priority, Rhino can't choose Consumer or Function1
+// The one-argument subscribe (a Consumer, normal priority): with a Priority, Rhino can't choose Consumer or Function1.
+// This runs inside Cobblemon's spawner, in a player's tick: anything it throws lands there, and Neruina kicks the player
+// (it did, on 2026-12-01, when this called level.dimension(): KubeJS shadows that method with its own `dimension`
+// property, the level's id). So it reads the property, and it never lets anything out.
 $StadiumCobblemonEvents.ENTITY_SPAWN.subscribe(event => {
-  let pos = event.getSpawnablePosition()
-  let p = pos.getPosition()
-  if (global.inBattleStadium(pos.getWorld().dimension().location(), p.x, p.y, p.z)) event.cancel()
+  try {
+    let pos = event.getSpawnablePosition()
+    let p = pos.getPosition()
+    if (global.inBattleStadium(pos.getWorld().dimension, p.x, p.y, p.z)) event.cancel()
+  } catch (e) {
+    console.error('[campfiremons] battle stadium spawn check failed: ' + e)
+  }
 })
