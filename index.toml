@@ -25,6 +25,10 @@ file = "config/cobblemon_ultrabeast/main.json"
 hash = "2f1290a3d32f7a2376184aeebc9800cff800188a6aa43f48e7db17826d747ddc"
 
 [[files]]
+file = "config/cobblemonraiddens/common.json5"
+hash = "24b64fb97f378ddcd4414bd6d43ff86fb1f55280032dcd5ba88019114edd170d"
+
+[[files]]
 file = "config/cobbreeding/main.json"
 hash = "7a6fd250843826bcb25bdc731911a06f857a941f8de3c49bc27e048310d94aea"
 
@@ -1868,6 +1872,10 @@ hash = "f571f89f743f252e88e67ac68fabbb03dd43500a05daaba160394ef0d067b942"
 [[files]]
 file = "kubejs/data/campfiremons/species_additions/starly.json"
 hash = "d6696e1ab08581fb0139be9ff03eb8eb28b0c78433885ee3b35aaab31e53e339"
+
+[[files]]
+file = "kubejs/data/campfiremons/structure/battle_stadium.nbt"
+hash = "aeed4638dc2c21c1fa1a14396b866ba18759a99861d59e39410f7c4c39d30a0e"
 
 [[files]]
 file = "kubejs/data/campfiremons/tags/worldgen/structure/gym/blackthorn.json"
@@ -4698,6 +4706,10 @@ file = "kubejs/data/terralith/worldgen/structure_set/rubble.json"
 hash = "dda8edd0f4284a1f33d3a138190543fc771f648f91e534686191b4cfb01722e8"
 
 [[files]]
+file = "kubejs/server_scripts/campfiremons/battle_stadium.js"
+hash = "098dd8bf06c518ecfa0a16933e1ac281e55f6ec4c7a4930cb3321a78bbb269fe"
+
+[[files]]
 file = "kubejs/server_scripts/campfiremons/ccs_built_in_pokemon.js"
 hash = "dca77e16fd44ccea2f1a52fb0a7a802775b9281198e3e4dfb3d418d5e62335ba"
 
@@ -4796,6 +4808,10 @@ hash = "02e6d359755775e24a2749abcf1e7e626a357538eca0915231c0c4d46c8be23f"
 [[files]]
 file = "kubejs/server_scripts/campfiremons/weather_report.js"
 hash = "63b2e3f7a8b133be9ca92dbe9a61aa47b5c18abbbb3395c155bc2ea35ad08d8a"
+
+[[files]]
+file = "kubejs/startup_scripts/campfiremons/battle_stadium.js"
+hash = "83bc14ff6399725688ac226febfe640264ccb11836436cd79e4029dca23f881a"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/cobblemon_hooks.js"
