@@ -1875,7 +1875,7 @@ hash = "d6696e1ab08581fb0139be9ff03eb8eb28b0c78433885ee3b35aaab31e53e339"
 
 [[files]]
 file = "kubejs/data/campfiremons/structure/battle_stadium.nbt"
-hash = "aeed4638dc2c21c1fa1a14396b866ba18759a99861d59e39410f7c4c39d30a0e"
+hash = "c8dc8942748479f5e40c08cc381de15d1aa127c8fcbf7f5437868d5585a8c0e8"
 
 [[files]]
 file = "kubejs/data/campfiremons/tags/worldgen/structure/gym/blackthorn.json"
@@ -4707,7 +4707,7 @@ hash = "dda8edd0f4284a1f33d3a138190543fc771f648f91e534686191b4cfb01722e8"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/battle_stadium.js"
-hash = "098dd8bf06c518ecfa0a16933e1ac281e55f6ec4c7a4930cb3321a78bbb269fe"
+hash = "6b407e5ee233752eace3e10e70e57b7697951e1e099ce3ecbc6adc0ef1a93452"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/ccs_built_in_pokemon.js"
@@ -4811,7 +4811,7 @@ hash = "63b2e3f7a8b133be9ca92dbe9a61aa47b5c18abbbb3395c155bc2ea35ad08d8a"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/battle_stadium.js"
-hash = "83bc14ff6399725688ac226febfe640264ccb11836436cd79e4029dca23f881a"
+hash = "757bcce916ba096539b73a3ce6fb31b0cc8441d3cfbbba2a638793ca71a2c239"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/cobblemon_hooks.js"
