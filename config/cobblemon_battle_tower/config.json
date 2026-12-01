@@ -1,0 +1,39 @@
+{
+  "runCooldownSeconds": 0,
+  "battleInitiationCooldownSeconds": 1,
+  "maxLegendaries": 0,
+  "allowNpcDynamax": true,
+  "allowNpcTera": true,
+  "allowNpcMega": true,
+  "bannedPokemon": [],
+  "bossModeBannedPokemon": [],
+  "allowRandomTeamMode": true,
+  "enableNpcBattleCobbledollarsPayout": true,
+  "npcBattleCobbledollarsPayoutMultiplier": 0.2,
+  "battleArenas": [
+    {
+      "id": "stadium_main",
+      "dimension": "minecraft:overworld",
+      "x": -700,
+      "y": 68,
+      "z": -1104,
+      "facing": "south"
+    },
+    {
+      "id": "stadium_west",
+      "dimension": "minecraft:overworld",
+      "x": -717,
+      "y": 68,
+      "z": -1104,
+      "facing": "south"
+    },
+    {
+      "id": "stadium_east",
+      "dimension": "minecraft:overworld",
+      "x": -683,
+      "y": 68,
+      "z": -1104,
+      "facing": "south"
+    }
+  ]
+}

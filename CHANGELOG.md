@@ -8,13 +8,13 @@ Already playing? Just press Play: the pack updates itself.
 
 - **Three shots per raid den.** Each den now allows three raids, won or lost, then closes until it resets (every
   2 hours, when its tier and boss also change). Before, a lost raid could be retried as many times as you liked.
-- **The Battle Stadium.** An open-air stadium on its own island, in Poké Ball colours, with three courts, so up to
-  three Battle Tower groups can battle at once. There's no roof, so Dynamaxed and Gigantamaxed Pokémon have room,
-  and Power Spots by the main court let you Dynamax on every court. Battle Tower battles now take you there and bring
-  you back to the terminal afterwards. Walk in through the tunnels to watch: there are healers, PCs and a terminal by
-  the north entrance. Up from the pier on the north shore there's a little village: a Pokémon Centre (healing
-  machines and PCs), a Poké Mart with a Cobble Merchant selling the usual shop, cottages, a well and a farm. No wild
-  Pokémon, monsters or wandering trainers spawn on the island.
+- **The Battle Stadium.** An open-air stadium on its own island out at sea (around x −700, z −1100), in Poké Ball
+  colours, with three courts, so up to three Battle Tower groups can battle at once. There's no roof, so Dynamaxed and
+  Gigantamaxed Pokémon have room, and Power Spots by the main court let you Dynamax on every court. Battle Tower
+  battles now take you there and bring you back to the terminal afterwards. Walk in through the tunnels to watch:
+  there are healers, PCs and a terminal by the north entrance. Up from the pier on the north shore there's a little
+  village: a Pokémon Centre (healing machines and PCs), a Poké Mart with a Cobble Merchant selling the usual shop,
+  cottages, a well and a farm. No wild Pokémon, monsters or wandering trainers spawn on the island.
 
 ## v0.1.62
 

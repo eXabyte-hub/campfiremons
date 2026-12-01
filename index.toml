@@ -21,6 +21,10 @@ file = "config/cobblemon_battle_tower/bp_shop_items.json"
 hash = "34aa30f9fa4a733e07b52135857091b0db72b7de448f9aa625ef81ed67651d6d"
 
 [[files]]
+file = "config/cobblemon_battle_tower/config.json"
+hash = "d365f91eadfeac3674239118ac0d30f609a9e9bcf51fb1abc8d35893c9bdce47"
+
+[[files]]
 file = "config/cobblemon_ultrabeast/main.json"
 hash = "2f1290a3d32f7a2376184aeebc9800cff800188a6aa43f48e7db17826d747ddc"
 
@@ -4811,7 +4815,7 @@ hash = "63b2e3f7a8b133be9ca92dbe9a61aa47b5c18abbbb3395c155bc2ea35ad08d8a"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/battle_stadium.js"
-hash = "757bcce916ba096539b73a3ce6fb31b0cc8441d3cfbbba2a638793ca71a2c239"
+hash = "285c28293ad88c1312bf13cd57c05f5e7e71d35c87bd42240e0f0dbafc31ebc4"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/cobblemon_hooks.js"

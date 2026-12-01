@@ -9,7 +9,7 @@
 // can set global.inBattleStadium and global.battleStadiums for the server script.
 
 // The corner each stadium was placed at (the /place template position), in the overworld.
-const STADIUM_CORNERS = []
+const STADIUM_CORNERS = [[-772, 61, -1200]]   // the live server's, its middle out in the ocean at x -700, z -1099 (chosen 2026-12-01)
 
 // The template's shape (tools/gen_battle_stadium.py, which checks these match): its size, the stadium's middle (CX, CZ)
 // and the island round it, an oval with semi-axes in the ratio FA:FB (26:28) out to the furthest the shore reaches
