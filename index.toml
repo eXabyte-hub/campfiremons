@@ -1702,6 +1702,10 @@ file = "kubejs/data/campfiremons/loot_modifiers/finds/z_ring.json"
 hash = "66887528c95b8dd4d9595940c9a33d00e02d1db8cf95232b84c003089564e686"
 
 [[files]]
+file = "kubejs/data/campfiremons/loot_modifiers/pokedolls.json"
+hash = "0fd6fab4ae3e36bffabd571d9ec92fb2856a24822e590a2a9293cf4756209743"
+
+[[files]]
 file = "kubejs/data/campfiremons/loot_table/cobbleworkers/teleporter.json"
 hash = "21ad02bf28653024e570f7fb1f4edfa2eef5aad719b62796e58846bfae4dbb1e"
 
@@ -1768,6 +1772,10 @@ hash = "c8bf9f6d9184f07dc692c94d295eb195cd39c16b37923c6a40798efcf320788a"
 [[files]]
 file = "kubejs/data/campfiremons/loot_table/gym_map/vermilion.json"
 hash = "244ee7f1cf64e9cd5d2aa53cabd53271d73502a44f69b44375dbc6277e6b508e"
+
+[[files]]
+file = "kubejs/data/campfiremons/loot_table/pokedolls.json"
+hash = "cbaeaaca51bdb562d0ed47104d078226202e453bdf62d0fa14a800b8aa31fd88"
 
 [[files]]
 file = "kubejs/data/campfiremons/loot_table/rewards/stage_1.json"
@@ -4547,7 +4555,7 @@ hash = "020072e09ceee9aa85710307891dc49ce192f58b5477b563b46c780337c5060e"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "bd51db29fe13e5d94a4c43c3864a96c06c061e126e470305686f6164f0ad3537"
+hash = "9f19258f56f81fd34466cb19d82c0f3ff59eeed2661876da91bfd1e6f7ec9172"
 
 [[files]]
 file = "kubejs/data/rctmod/license.txt"

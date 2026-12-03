@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.65
+
+Already playing? Just press Play: the pack updates itself.
+
+- **More Pokédolls.** They now turn up in modded structure chests too (YUNG's dungeons, strongholds and fortresses,
+  When Dungeons Arise, Cobblemon ruins and more), not just vanilla ones: about one chest in three. Vanilla chests
+  get an extra chance on top of the one they had.
+
 ## v0.1.64
 
 Already playing? Just press Play: the pack updates itself.

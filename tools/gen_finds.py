@@ -10,6 +10,7 @@ Writes (all under kubejs/data/, overwriting previous output):
   campfiremons/loot_modifiers/finds/<id>.json       NeoForge add_table modifiers, gated per player
   neoforge/loot_modifiers/global_loot_modifiers.json
   campfiremons/loot_table/rewards/stage_N.json      direct stage rewards (gym badges, the Master Ball)
+  campfiremons/loot_modifiers/pokedolls.json        Pokédolls in these chests too (table: tools/gen_pokedoll_loot.py)
 
 Per-player rolls rely on Lootr: each player's chest loot is generated with that player as the loot context.
 """
@@ -93,6 +94,12 @@ CHESTS = (
         "premier", "pumpkin", "quick", "rainbow", "roseate", "safari", "slate", "timer", "ultra", "verdant")]
 )
 WHERE = "structure chests: dungeons, temples, shipwrecks, ruins, strongholds and more"
+
+# Pokédolls (asked for on 2026-12-03): Pokeblocks only rolls its items (30%) in ~38 vanilla chest tables, and this pack
+# swaps most vanilla structures for modded ones, so dolls were rare. This rolls campfiremons:pokedolls (Pokeblocks'
+# own items and odds, tools/gen_pokedoll_loot.py) in every chest table above except Cobbleloots' loot balls, with this
+# chance; vanilla chests keep Pokeblocks' own roll too.
+POKEDOLL_CHANCE = 0.3
 
 # once=True: stops appearing for you after it's been in your inventory (match = what counts as "found")
 FINDS = [
@@ -214,8 +221,21 @@ def main():
         })
         modifiers.append(f"campfiremons:finds/{f['id']}")
 
+    doll_chests = [t for t in CHESTS if not t.startswith("cobbleloots:")]
+    write("campfiremons/loot_modifiers/pokedolls.json", {
+        "type": "neoforge:add_table",
+        "conditions": [
+            {"condition": "minecraft:any_of",
+             "terms": [{"condition": "neoforge:loot_table_id", "loot_table_id": t} for t in doll_chests]},
+            {"condition": "minecraft:random_chance", "chance": POKEDOLL_CHANCE},
+        ],
+        "table": "campfiremons:pokedolls",
+    })
+    modifiers.append("campfiremons:pokedolls")
+
     write("neoforge/loot_modifiers/global_loot_modifiers.json", {"replace": False, "entries": modifiers})
-    print(f"{len(FINDS)} finds across {len(CHESTS)} chest tables; {sum(f['once'] for f in FINDS)} find-once items")
+    print(f"{len(FINDS)} finds across {len(CHESTS)} chest tables; {sum(f['once'] for f in FINDS)} find-once items; "
+          f"Pokédolls in {len(doll_chests)} chest tables at {POKEDOLL_CHANCE:.0%}")
 
 
 if __name__ == "__main__":
