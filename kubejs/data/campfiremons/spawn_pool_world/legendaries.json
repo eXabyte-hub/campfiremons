@@ -428,7 +428,8 @@
           "#cobblemon:is_deep_ocean"
         ],
         "isThundering": true
-      }
+      },
+      "width": 4
     },
     {
       "id": "campfiremons-groudon",

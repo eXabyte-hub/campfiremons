@@ -23,6 +23,16 @@ OUT = Path("kubejs/data/campfiremons/spawn_pool_world/legendaries.json")
 # them as they are]. The table keeps their relative rarity: a 15 here is now 3 % of ultra-rare picks.
 RARITY = 0.2
 
+# Room to spawn [found 2026-12-03: Kyogre never spawned]. Cobblemon only spawns a Pokémon where a box its hitbox's width
+# plus a block either side is clear, and it only looks inside the spawning zone it's filling, which is 8 blocks across
+# (main.json spawningZoneDiameter); anything outside the zone counts as stone. The Complete Cobblemon Collection add-on
+# makes Kyogre 10 wide (its model's size), so it needed 12 clear blocks in an 8-block zone and could never spawn. A spawn's
+# own `width` replaces the hitbox's for this check (SpawnDetail.width, -1 means from the hitbox), so it's set here for
+# the legendaries too wide to fit: 4 needs 6 across, which open sea always has. The Pokémon still spawns at its full size.
+# Groudon (6) and Rayquaza (5) fit, just: only at the middle of a zone that's clear all over, so they're rarer than their
+# share says; left as they are for now.
+FIT_WIDTH = {"kyogre": 4}
+
 SUB = "55-62"      # Stage 5 sub-legends; the level cap at Stage 5 is 63 to 68
 TOP = "68-75"      # Stage 7 mythicals and box legends; the cap at Stage 7 is 79 to 81
 
@@ -100,6 +110,8 @@ def main():
             "percentage": round(pct * RARITY, 2),
             "condition": condition,
         })
+        if species in FIT_WIDTH:
+            spawns[-1]["width"] = FIT_WIDTH[species]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"enabled": True, "neededInstalledMods": [], "neededUninstalledMods": [],
                                "spawns": spawns}, indent=2) + "\n")

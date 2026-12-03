@@ -2,6 +2,13 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.66
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Fixed: Kyogre never spawned.** It's meant to turn up, rarely, on the surface of deep oceans in a thunderstorm, but
+  it's too big for the space Cobblemon checks before spawning a Pokémon, so it never could. Now it can.
+
 ## v0.1.65
 
 Already playing? Just press Play: the pack updates itself.

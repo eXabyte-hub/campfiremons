@@ -166,7 +166,10 @@ Label names verified against the Cobblemon 1.8.4 species data. Tier stages, labe
     in flower fields, Diancie by deep amethyst geodes, Volcanion in the Nether, Zeraora in night thunderstorms, Zarude in
     jungles. All in the ultra-rare bucket with a fixed `percentage` of that bucket (0.6-3 % since v0.1.59 [asked for on 2026-11-29: "much rarer"], a fifth of v0.1.57's 3-15 %: `RARITY` in the script), so they stay rare even where
     they're the only ultra-rare that fits (Cobblemon's FlatSelector picks percentage spawns first). Wild, so the tier
-    locks apply. Spawn rates aren't measured yet.
+    locks apply. Spawn rates aren't measured yet. Room to spawn [found 2026-12-03, fixed v0.1.66]: Cobblemon checks a
+    box the hitbox's width plus 2 across inside the 8-block spawning zone, and CCC makes Kyogre 10 wide, so it never
+    spawned; its spawn sets `width` 4 (`FIT_WIDTH` in the script). Groudon (6) and Rayquaza (5) fit only at a zone's middle
+    with the whole zone clear, so they're rarer than their share says; left as they are.
   - The Weather Report [asked for on 2026-11-29, v0.1.60]: `campfiremons:weather_report` (shapeless: paper, clock, lightning rod; texture `tools/art/gen_weather_report.py`), right-clicked, tells the player the overworld weather, its next change from the level's own rain and thunder countdowns (`getRainTime`/`getThunderTime`/`getClearWeatherTime`: exact until the next flip, then random; a storm is both at once, so a coming storm is 'yes', 'maybe' or not said from the gap between the two and vanilla's duration ranges), what falls in the biome underfoot, the time with Cobblemon's spawn time ranges (dawn, day, dusk, night) and tonight's moon phase. `server_scripts/campfiremons/weather_report.js`
   - Raid Dens bosses in the two tiers that had none: ★6 (Stage 7 dens) Zygarde, Terapagos, Koraidon, Miraidon; ★7
     (Stage 8) Mewtwo, Necrozma (`kubejs/data/campfiremons/raid/boss/`). The den star locks match their tiers.
