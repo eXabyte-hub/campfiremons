@@ -4843,7 +4843,7 @@ hash = "faaecffce3979302b9e747a84db2ab81d04abb92877d8aab5f59f2a46d6968f0"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/storm_calling.js"
-hash = "5653a778f33b13b6dc91f19759abeb1e06ceb00cfafc379fcb49146cadb68d0a"
+hash = "8def912cfd819785e5e6b79f80cdf3787dc79e74a9f1a7ab14ddf41eec87e36e"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/streak_messages.js"

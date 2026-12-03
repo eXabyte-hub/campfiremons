@@ -2,6 +2,13 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.68
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Fixed: calling a thunderstorm did nothing.** While it's raining, a trident with Channeling thrown at a lightning
+  rod out in the rain now turns the rain into a thunderstorm, as v0.1.67 meant it to.
+
 ## v0.1.67
 
 Already playing? Just press Play: the pack updates itself.

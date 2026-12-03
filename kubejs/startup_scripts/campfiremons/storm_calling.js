@@ -9,7 +9,10 @@
 //
 // A startup script so the NeoForge hook is made once per game, not again on every /reload. ProjectileImpactEvent fires
 // in the projectile's tick, on both sides: so it checks for the server, and it never lets anything out (anything thrown
-// here lands in that tick, see battle_stadium.js). KubeJS shadows Entity.level() with a `level` property, so it reads that.
+// here lands in that tick, see battle_stadium.js). KubeJS shadows Entity.level() with a `level` property, so it reads that,
+// and it replaces Entity.getType() with its own, which gives the type's id as text ('minecraft:trident'), not the
+// EntityType. v0.1.67 looked that text up in the entity registry, which answers 'minecraft:pig' for anything it doesn't
+// know, so no trident ever counted and nothing happened [found 2026-12-03]. stormTypeId copes with either.
 
 const $StormImpactEvent = Java.loadClass('net.neoforged.neoforge.event.entity.ProjectileImpactEvent')
 const $StormRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
@@ -23,6 +26,14 @@ function stormId(registry, value) {
   return String(registry.getKey(value))
 }
 
+// An entity's type id: KubeJS's getType() already gives it ('minecraft:trident'); vanilla's EntityType prints as
+// 'entity.minecraft.trident', with no colon, so it's looked up instead.
+function stormTypeId(entity) {
+  let type = entity.getType()
+  let text = String(type)
+  return text.indexOf(':') >= 0 ? text : stormId($StormRegistries.ENTITY_TYPE, type)
+}
+
 function stormHasChanneling(stack) {
   if (!stack || stack.isEmpty()) return false
   return stack.getEnchantments().keySet().stream().anyMatch(holder => String(holder.getRegisteredName()) == 'minecraft:channeling')
@@ -31,7 +42,7 @@ function stormHasChanneling(stack) {
 // The player who threw it, or null.
 function stormThrower(trident) {
   let owner = trident.getOwner()
-  return owner && stormId($StormRegistries.ENTITY_TYPE, owner.getType()) == 'minecraft:player' ? owner : null
+  return owner && stormTypeId(owner) == 'minecraft:player' ? owner : null
 }
 
 function stormHint(player, message) {
@@ -41,7 +52,7 @@ function stormHint(player, message) {
 NativeEvents.onEvent($StormImpactEvent, event => {
   try {
     let trident = event.getProjectile()
-    if (stormId($StormRegistries.ENTITY_TYPE, trident.getType()) != 'minecraft:trident') return
+    if (stormTypeId(trident) != 'minecraft:trident') return
     let level = trident.level
     if (level.isClientSide() || String(level.dimension) != 'minecraft:overworld') return
     let hit = event.getRayTraceResult()
