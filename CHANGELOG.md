@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.67
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Call a thunderstorm.** While it's raining, throw a trident with Channeling at a lightning rod that's out in the
+  rain: the rain turns into a thunderstorm, for as long as the rain was going to last (at least 5 minutes). Kyogre,
+  Thundurus, Tapu Koko and Zeraora only come out in thunderstorms.
+
 ## v0.1.66
 
 Already playing? Just press Play: the pack updates itself.

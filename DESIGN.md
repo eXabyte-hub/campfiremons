@@ -171,6 +171,11 @@ Label names verified against the Cobblemon 1.8.4 species data. Tier stages, labe
     spawned; its spawn sets `width` 4 (`FIT_WIDTH` in the script). Groudon (6) and Rayquaza (5) fit only at a zone's middle
     with the whole zone clear, so they're rarer than their share says; left as they are.
   - The Weather Report [asked for on 2026-11-29, v0.1.60]: `campfiremons:weather_report` (shapeless: paper, clock, lightning rod; texture `tools/art/gen_weather_report.py`), right-clicked, tells the player the overworld weather, its next change from the level's own rain and thunder countdowns (`getRainTime`/`getThunderTime`/`getClearWeatherTime`: exact until the next flip, then random; a storm is both at once, so a coming storm is 'yes', 'maybe' or not said from the gap between the two and vanilla's duration ranges), what falls in the biome underfoot, the time with Cobblemon's spawn time ranges (dawn, day, dusk, night) and tonight's moon phase. `server_scripts/campfiremons/weather_report.js`
+  - Calling a thunderstorm [asked for on 2026-12-03, v0.1.67]: while it rains, a Channeling trident hitting a lightning
+    rod out in the rain turns the rain into a thunderstorm for as long as the rain had left (5 min at least), with a
+    visual-only strike on the rod and a chat line naming who called it (`startup_scripts/campfiremons/storm_calling.js`,
+    NeoForge's ProjectileImpactEvent). Only from rain [decided 2026-12-03], so at most once per rain and never from a
+    clear sky: no cooldown needed. Once it thunders, vanilla Channeling strikes the rod as usual.
   - Raid Dens bosses in the two tiers that had none: ★6 (Stage 7 dens) Zygarde, Terapagos, Koraidon, Miraidon; ★7
     (Stage 8) Mewtwo, Necrozma (`kubejs/data/campfiremons/raid/boss/`). The den star locks match their tiers.
   - Summon items (`legendary_items.js` registers, `legendary_summons.js` uses and crafts): Soul-Heart -> Magearna and
