@@ -1,0 +1,186 @@
+{
+    "name": "Elite 4 Phoebe",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "skeledirge",
+            "level": 78,
+            "nature": "modest",
+            "ability": "unaware",
+            "moveset": [
+                "torchsong",
+                "earthpower",
+                "shadowball",
+                "slackoff"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spd": 4
+            },
+            "heldItem": "throat_spray",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "marshadow",
+            "level": 79,
+            "nature": "jolly",
+            "ability": "technician",
+            "moveset": [
+                "bulkup",
+                "closecombat",
+                "shadowsneak",
+                "knockoff"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "steel"
+            }
+        },
+        {
+            "species": "fluttermane",
+            "level": 80,
+            "nature": "timid",
+            "ability": "protosynthesis",
+            "moveset": [
+                "calmmind",
+                "moonblast",
+                "mysticalfire",
+                "shadowball"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:booster_energy",
+            "gimmicks": {
+                "tera": "fairy"
+            }
+        },
+        {
+            "species": "darkrai",
+            "level": 79,
+            "nature": "timid",
+            "ability": "baddreams",
+            "moveset": [
+                "hypnosis",
+                "darkpulse",
+                "sludgebomb",
+                "icebeam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "life_orb",
+            "gimmicks": {
+                "tera": "dark"
+            }
+        },
+        {
+            "species": "basculegion",
+            "level": 79,
+            "nature": "adamant",
+            "ability": "adaptability",
+            "moveset": [
+                "wavecrash",
+                "psychicfangs",
+                "flipturn",
+                "lastrespects"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        },
+        {
+            "species": "gengar",
+            "level": 80,
+            "nature": "timid",
+            "ability": "cursedbody",
+            "moveset": [
+                "destinybond",
+                "focusblast",
+                "shadowball",
+                "sludgewave"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:gengarite",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        }
+    ]
+}

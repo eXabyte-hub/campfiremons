@@ -1,0 +1,186 @@
+{
+    "name": "Apocalypse Valerie",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "tapufini",
+            "level": 64,
+            "nature": "timid",
+            "ability": "mistysurge",
+            "moveset": [
+                "calmmind",
+                "defog",
+                "drainingkiss",
+                "surf"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "magearna",
+            "level": 64,
+            "nature": "modest",
+            "ability": "soulheart",
+            "moveset": [
+                "shiftgear",
+                "flashcannon",
+                "drainingkiss",
+                "storedpower"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spd": 4
+            },
+            "heldItem": "weakness_policy",
+            "gimmicks": {
+                "tera": "dragon"
+            }
+        },
+        {
+            "species": "fluttermane",
+            "level": 65,
+            "nature": "modest",
+            "ability": "protosynthesis",
+            "moveset": [
+                "calmmind",
+                "moonblast",
+                "shadowball",
+                "powergem"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:booster_energy",
+            "gimmicks": {
+                "tera": "rock"
+            }
+        },
+        {
+            "species": "meganium",
+            "level": 64,
+            "nature": "jolly",
+            "ability": "overgrow",
+            "moveset": [
+                "swordsdance",
+                "bodyslam",
+                "seedbomb",
+                "earthquake"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "sitrus_berry",
+            "gimmicks": {
+                "tera": "grass"
+            }
+        },
+        {
+            "species": "altaria",
+            "level": 64,
+            "nature": "careful",
+            "ability": "cloudnine",
+            "moveset": [
+                "roost",
+                "cottonguard",
+                "earthquake",
+                "facade"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 4,
+                "spd": 252
+            },
+            "heldItem": "mega_showdown:altarianite",
+            "gimmicks": {
+                "tera": "dragon"
+            }
+        },
+        {
+            "species": "azelf",
+            "level": 64,
+            "nature": "timid",
+            "ability": "levitate",
+            "moveset": [
+                "mysticalpower",
+                "dazzlinggleam",
+                "flamethrower",
+                "thunderbolt"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_specs",
+            "gimmicks": {
+                "tera": "fire"
+            }
+        }
+    ]
+}

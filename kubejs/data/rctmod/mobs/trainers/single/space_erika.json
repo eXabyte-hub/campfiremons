@@ -1,0 +1,32 @@
+{
+    "battleCooldownTicks": 10,
+    "biomeTagBlacklist": [
+        "is_void",
+        "is_underground",
+        "is_nether",
+        "is_end"
+    ],
+    "biomeTagWhitelist": [
+        "is_floral",
+        "is_savanna"
+    ],
+    "maxTrainerDefeats": 1,
+    "maxTrainerWins": 3,
+    "optional": false,
+    "requiredDefeats": [
+        [
+            "space_brock"
+        ]
+    ],
+    "series": [
+        "space"
+    ],
+    "signatureItem": "cobblemon:miracle_seed",
+    "spawnWeightFactor": 0.25,
+    "type": "space",
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ]
+}

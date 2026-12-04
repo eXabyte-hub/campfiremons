@@ -1,0 +1,189 @@
+{
+    "name": "Apocalypse Milo",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "rillaboom",
+            "level": 49,
+            "nature": "adamant",
+            "ability": "grassysurge",
+            "moveset": [
+                "fakeout",
+                "grassyglide",
+                "bulkup",
+                "drainpunch"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "spe": 4
+            },
+            "heldItem": "terrain_extender",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "ogerpon",
+            "level": 51,
+            "nature": "jolly",
+            "ability": "defiant",
+            "moveset": [
+                "hornleech",
+                "ivycudgel",
+                "followme",
+                "spikyshield"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:cornerstone_mask",
+            "gimmicks": {
+                "tera": "rock"
+            }
+        },
+        {
+            "species": "serperior",
+            "level": 50,
+            "nature": "timid",
+            "ability": "contrary",
+            "moveset": [
+                "leafstorm",
+                "leafstorm",
+                "leafstorm",
+                "leafstorm"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "grass"
+            }
+        },
+        {
+            "species": "scovillain",
+            "level": 50,
+            "nature": "calm",
+            "ability": "moody",
+            "moveset": [
+                "protect",
+                "helpinghand",
+                "flamethrower",
+                "gigadrain"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 4,
+                "spd": 252
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "electrode",
+            "level": 51,
+            "nature": "hasty",
+            "ability": "static",
+            "moveset": [
+                "explosion",
+                "voltswitch",
+                "energyball",
+                "discharge"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 4,
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "choice_specs",
+            "gimmicks": {
+                "tera": "electric"
+            },
+            "aspects": [
+                "hisuian"
+            ]
+        },
+        {
+            "species": "sceptile",
+            "level": 51,
+            "nature": "timid",
+            "ability": "overgrow",
+            "moveset": [
+                "leafstorm",
+                "energyball",
+                "dragonpulse",
+                "focusblast"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:sceptilite",
+            "gimmicks": {
+                "tera": "grass"
+            }
+        }
+    ]
+}

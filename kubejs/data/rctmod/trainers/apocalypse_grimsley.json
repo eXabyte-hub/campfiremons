@@ -1,0 +1,186 @@
+{
+  "name": "Apocalypse Grimsley",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "canTera": true
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "team": [
+    {
+      "species": "grimmsnarl",
+      "level": 59,
+      "nature": "adamant",
+      "ability": "prankster",
+      "moveset": [
+        "reflect",
+        "lightscreen",
+        "taunt",
+        "spiritbreak"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "spd": 4
+      },
+      "heldItem": "light_clay",
+      "gimmicks": {
+        "tera": "fairy"
+      }
+    },
+    {
+      "species": "krookodile",
+      "level": 60,
+      "nature": "jolly",
+      "ability": "moxie",
+      "moveset": [
+        "bulkup",
+        "earthquake",
+        "powertrip",
+        "closecombat"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "atk": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "heldItem": "weakness_policy",
+      "gimmicks": {
+        "tera": "ground"
+      }
+    },
+    {
+      "species": "zoroark",
+      "level": 58,
+      "nature": "hasty",
+      "ability": "illusion",
+      "moveset": [
+        "knockoff",
+        "flamethrower",
+        "nightdaze",
+        "sludgebomb"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "atk": 4,
+        "spa": 252,
+        "spe": 252
+      },
+      "heldItem": "life_orb",
+      "gimmicks": {
+        "tera": "fire"
+      }
+    },
+    {
+      "species": "luxray",
+      "level": 59,
+      "nature": "jolly",
+      "ability": "guts",
+      "moveset": [
+        "protect",
+        "facade",
+        "trailblaze",
+        "supercellslam"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "atk": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "heldItem": "flame_orb",
+      "gimmicks": {
+        "tera": "normal"
+      }
+    },
+    {
+      "species": "weavile",
+      "level": 60,
+      "nature": "jolly",
+      "ability": "pickpocket",
+      "moveset": [
+        "swordsdance",
+        "knockoff",
+        "lowkick",
+        "tripleaxel"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "atk": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "heldItem": "focus_sash",
+      "gimmicks": {
+        "tera": "ice"
+      }
+    },
+    {
+      "species": "gyarados",
+      "level": 58,
+      "nature": "adamant",
+      "ability": "intimidate",
+      "moveset": [
+        "dragondance",
+        "crunch",
+        "waterfall",
+        "ironhead"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "atk": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "heldItem": "mega_showdown:gyaradosite",
+      "gimmicks": {
+        "tera": "water"
+      }
+    }
+  ]
+}

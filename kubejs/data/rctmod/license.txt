@@ -1,4 +1,5 @@
-The files under mobs/ are modified copies of Radical Cobblemon Trainers' trainer data
+The files under mobs/ (except space_* and apocalypse_*, see license-astro-mons.txt) are modified copies of
+Radical Cobblemon Trainers' trainer data
 (https://gitlab.com/srcmc/rct/mod), Copyright (c) HDainester, used and shared under its licence
 (the jar we ship declares GNU LGPL 3; the project's current licence is the Mod Community License, MCOML).
 Changes: spawnWeightFactor of the non-optional Radical Red rivals and Team Rocket raised from 0.25 to 0.375; everything

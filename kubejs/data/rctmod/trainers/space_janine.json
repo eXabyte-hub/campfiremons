@@ -1,0 +1,182 @@
+{
+    "name": "Elite 4 Janine",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "glimmora",
+            "level": 83,
+            "nature": "naive",
+            "ability": "toxicdebris",
+            "moveset": [
+                "mortalspin",
+                "stealthrock",
+                "sludgewave",
+                "powergem"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 4,
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        },
+        {
+            "species": "scolipede",
+            "level": 83,
+            "nature": "naive",
+            "ability": "speedboost",
+            "moveset": [
+                "earthquake",
+                "megahorn",
+                "poisonjab",
+                "swordsdance"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {},
+            "heldItem": "silver_powder",
+            "gimmicks": {
+                "tera": "ground"
+            }
+        },
+        {
+            "species": "naganadel",
+            "level": 84,
+            "nature": "modest",
+            "ability": "beastboost",
+            "moveset": [
+                "venoshock",
+                "dragonpulse",
+                "sludgewave",
+                "flamethrower"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "fire"
+            }
+        },
+        {
+            "species": "ironmoth",
+            "level": 83,
+            "nature": "timid",
+            "ability": "quarkdrive",
+            "moveset": [
+                "uturn",
+                "bugbuzz",
+                "fierydance",
+                "venoshock"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:booster_energy",
+            "gimmicks": {
+                "tera": "fire"
+            }
+        },
+        {
+            "species": "eternatus",
+            "level": 84,
+            "nature": "modest",
+            "ability": "pressure",
+            "moveset": [
+                "agility",
+                "flamethrower",
+                "dynamaxcannon",
+                "cosmicpower"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spe": 4
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "venusaur",
+            "level": 85,
+            "nature": "modest",
+            "ability": "overgrow",
+            "moveset": [
+                "protect",
+                "leechseed",
+                "gigadrain",
+                "earthpower"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "def": 4,
+                "spa": 252
+            },
+            "heldItem": "mega_showdown:venusaurite",
+            "gimmicks": {
+                "tera": "grass"
+            }
+        }
+    ]
+}

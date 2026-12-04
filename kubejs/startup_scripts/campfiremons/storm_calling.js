@@ -18,9 +18,12 @@ const $StormImpactEvent = Java.loadClass('net.neoforged.neoforge.event.entity.Pr
 const $StormRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 const $StormEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 const $StormComponent = Java.loadClass('net.minecraft.network.chat.Component')
-const $StormFormatting = Java.loadClass('net.minecraft.ChatFormatting')
 
 const STORM_MIN_TICKS = 6000   // 5 minutes
+// Chat colours (ChatFormatting's GRAY and YELLOW). MutableComponent.withStyle(ChatFormatting) is overloaded with
+// withStyle(ChatFormatting...), and Rhino can't choose, so v0.1.68 failed on its chat line after starting the storm
+// [found 2026-12-03]; withColor(int) has one form.
+const STORM_GRAY = 0xAAAAAA, STORM_YELLOW = 0xFFFF55
 
 function stormId(registry, value) {
   return String(registry.getKey(value))
@@ -46,7 +49,7 @@ function stormThrower(trident) {
 }
 
 function stormHint(player, message) {
-  if (player) player.displayClientMessage($StormComponent.literal(message).withStyle($StormFormatting.GRAY), true)
+  if (player) player.displayClientMessage($StormComponent.literal(message).withColor(STORM_GRAY), true)
 }
 
 NativeEvents.onEvent($StormImpactEvent, event => {
@@ -75,7 +78,7 @@ NativeEvents.onEvent($StormImpactEvent, event => {
 
     let who = player ? player.getGameProfile().getName() : 'Someone'
     level.getServer().getPlayerList().broadcastSystemMessage(
-      $StormComponent.literal(`⚡ ${who} called down a thunderstorm.`).withStyle($StormFormatting.YELLOW), false)
+      $StormComponent.literal(`⚡ ${who} called down a thunderstorm.`).withColor(STORM_YELLOW), false)
   } catch (e) {
     console.error('[campfiremons] storm calling failed: ' + e)
   }

@@ -1,0 +1,32 @@
+{
+    "battleCooldownTicks": 10,
+    "biomeTagBlacklist": [
+        "is_void",
+        "is_underground",
+        "is_nether",
+        "is_end"
+    ],
+    "biomeTagWhitelist": [
+        "is_magical",
+        "is_floral"
+    ],
+    "maxTrainerDefeats": 1,
+    "maxTrainerWins": 3,
+    "optional": false,
+    "requiredDefeats": [
+        [
+            "apocalypse_morty"
+        ]
+    ],
+    "series": [
+        "apocalypse"
+    ],
+    "signatureItem": "cobblemon:sharp_beak",
+    "spawnWeightFactor": 0.25,
+    "type": "flying",
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ]
+}

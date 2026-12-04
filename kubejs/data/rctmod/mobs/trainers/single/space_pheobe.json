@@ -1,0 +1,32 @@
+{
+    "battleCooldownTicks": 10,
+    "biomeTagBlacklist": [
+        "is_void",
+        "is_underground",
+        "is_end"
+    ],
+    "biomeTagWhitelist": [
+        "is_spooky",
+        "is_nether_desert",
+        "is_dense"
+    ],
+    "maxTrainerDefeats": 1,
+    "maxTrainerWins": 3,
+    "optional": false,
+    "requiredDefeats": [
+        [
+            "space_steven"
+        ]
+    ],
+    "series": [
+        "space"
+    ],
+    "signatureItem": "cobblemon:sharp_beak",
+    "spawnWeightFactor": 0.25,
+    "type": "space",
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ]
+}

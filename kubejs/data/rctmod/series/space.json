@@ -1,0 +1,10 @@
+{
+    "description": "An epic journey taking place in the Space region. Are you up to the challenge?",
+    "difficulty": 10,
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ],
+    "title": "Space"
+}

@@ -1,0 +1,186 @@
+{
+    "name": "Apocalypse Maylene",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "greattusk",
+            "level": 69,
+            "nature": "adamant",
+            "ability": "protosynthesis",
+            "moveset": [
+                "stealthrock",
+                "headlongrush",
+                "closecombat",
+                "rapidspin"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "spd": 4
+            },
+            "heldItem": "mega_showdown:booster_energy",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "electivire",
+            "level": 69,
+            "nature": "adamant",
+            "ability": "vitalspirit",
+            "moveset": [
+                "supercellslam",
+                "firepunch",
+                "icepunch",
+                "earthquake"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "electric"
+            }
+        },
+        {
+            "species": "blaziken",
+            "level": 70,
+            "nature": "lonely",
+            "ability": "speedboost",
+            "moveset": [
+                "swordsdance",
+                "acrobatics",
+                "closecombat",
+                "blazekick"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spa": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        },
+        {
+            "species": "annihilape",
+            "level": 69,
+            "nature": "adamant",
+            "ability": "defiant",
+            "moveset": [
+                "bulkup",
+                "ragefist",
+                "drainpunch",
+                "substitute"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 248,
+                "atk": 252,
+                "spd": 8
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        },
+        {
+            "species": "urshifu",
+            "level": 70,
+            "nature": "jolly",
+            "ability": "unseenfist",
+            "moveset": [
+                "swordsdance",
+                "closecombat",
+                "wickedblow",
+                "suckerpunch"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "black_glasses",
+            "gimmicks": {
+                "tera": "dark"
+            }
+        },
+        {
+            "species": "lucario",
+            "level": 71,
+            "nature": "hasty",
+            "ability": "innerfocus",
+            "moveset": [
+                "closecombat",
+                "aurasphere",
+                "flashcannon",
+                "meteormash"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spa": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:lucarionite",
+            "gimmicks": {
+                "tera": "fighting"
+            }
+        }
+    ]
+}

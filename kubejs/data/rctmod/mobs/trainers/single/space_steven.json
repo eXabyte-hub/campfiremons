@@ -1,0 +1,33 @@
+{
+    "battleCooldownTicks": 10,
+    "biomeTagBlacklist": [
+        "is_void",
+        "is_underground",
+        "is_end"
+    ],
+    "biomeTagWhitelist": [
+        "is_basalt",
+        "is_desert",
+        "is_hills",
+        "is_volcanic"
+    ],
+    "maxTrainerDefeats": 1,
+    "maxTrainerWins": 3,
+    "optional": false,
+    "requiredDefeats": [
+        [
+            "space_winona"
+        ]
+    ],
+    "series": [
+        "space"
+    ],
+    "signatureItem": "metal_coat",
+    "spawnWeightFactor": 0.25,
+    "type": "space",
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ]
+}

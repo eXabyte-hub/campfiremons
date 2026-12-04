@@ -1,0 +1,186 @@
+{
+    "name": "Cheren",
+    "ai": {
+        "type": "rb"
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "porygon2",
+            "level": 41,
+            "nature": "modest",
+            "ability": "download",
+            "moveset": [
+                "thunderwave",
+                "triattack",
+                "icebeam",
+                "chargebeam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spd": 4
+            },
+            "heldItem": "eviolite",
+            "gimmicks": {
+                "tera": "electric"
+            }
+        },
+        {
+            "species": "cinccino",
+            "gender": "MALE",
+            "level": 40,
+            "nature": "jolly",
+            "ability": "skilllink",
+            "moveset": [
+                "tailslap",
+                "bulletseed",
+                "tripleaxel",
+                "rockblast"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "kings_rock",
+            "gimmicks": {
+                "tera": "normal"
+            }
+        },
+        {
+            "species": "ditto",
+            "level": 42,
+            "nature": "timid",
+            "ability": "imposter",
+            "moveset": [
+                "transform",
+                "transform",
+                "transform",
+                "transform"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "stellar"
+            }
+        },
+        {
+            "species": "zoroark",
+            "level": 42,
+            "nature": "timid",
+            "ability": "illusion",
+            "moveset": [
+                "nastyplot",
+                "shadowball",
+                "hypervoice",
+                "uturn"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "ghost"
+            },
+            "aspects": [
+                "hisuian"
+            ]
+        },
+        {
+            "species": "slaking",
+            "level": 43,
+            "nature": "jolly",
+            "ability": "truant",
+            "moveset": [
+                "gigaimpact",
+                "earthquake",
+                "facade",
+                "throatchop"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_band",
+            "gimmicks": {
+                "tera": "normal"
+            }
+        },
+        {
+            "species": "kangaskhan",
+            "level": 44,
+            "nature": "jolly",
+            "ability": "scrappy",
+            "moveset": [
+                "poweruppunch",
+                "facade",
+                "earthquake",
+                "suckerpunch"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:kangaskhanite",
+            "gimmicks": {
+                "tera": "normal"
+            }
+        }
+    ]
+}

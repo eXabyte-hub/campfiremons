@@ -1,0 +1,186 @@
+{
+    "name": "Apocalypse Wattson",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "miraidon",
+            "level": 90,
+            "nature": "timid",
+            "ability": "hadronengine",
+            "moveset": [
+                "voltswitch",
+                "electrodrift",
+                "dracometeor",
+                "dazzlinggleam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_specs",
+            "gimmicks": {
+                "tera": "fairy"
+            }
+        },
+        {
+            "species": "raichu",
+            "level": 89,
+            "nature": "hasty",
+            "ability": "lightningrod",
+            "moveset": [
+                "fakeout",
+                "nuzzle",
+                "endeavor",
+                "thunderbolt"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 4,
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        },
+        {
+            "species": "ironhands",
+            "level": 89,
+            "nature": "adamant",
+            "ability": "quarkdrive",
+            "moveset": [
+                "swordsdance",
+                "supercellslam",
+                "drainpunch",
+                "fakeout"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "spd": 4
+            },
+            "heldItem": "sitrus_berry",
+            "gimmicks": {
+                "tera": "fairy"
+            }
+        },
+        {
+            "species": "genesect",
+            "level": 89,
+            "nature": "timid",
+            "ability": "download",
+            "moveset": [
+                "electroweb",
+                "technoblast",
+                "bugbuzz",
+                "flashcannon"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:chill_drive",
+            "gimmicks": {
+                "tera": "ice"
+            }
+        },
+        {
+            "species": "thundurus",
+            "level": 89,
+            "nature": "timid",
+            "ability": "prankster",
+            "moveset": [
+                "electricterrain",
+                "thunderwave",
+                "wildboltstorm",
+                "grassknot"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "heavy_duty_boots",
+            "gimmicks": {
+                "tera": "dark"
+            }
+        },
+        {
+            "species": "manectric",
+            "level": 89,
+            "nature": "timid",
+            "ability": "lightningrod",
+            "moveset": [
+                "voltswitch",
+                "thunderbolt",
+                "snarl",
+                "overheat"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:manectite",
+            "gimmicks": {
+                "tera": "electric"
+            }
+        }
+    ]
+}

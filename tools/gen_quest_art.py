@@ -128,6 +128,14 @@ BANNERS = {
     "jobs_machines": ('Machines', "#c8f0a0", "#4f9a2f"),
     "jobs_treasure": ('Treasure & Mining', "#c8f0a0", "#4f9a2f"),
     "jobs_helpers": ('Helpers', "#c8f0a0", "#4f9a2f"),
+    # Run & Bun (tools/quest_book/add_run_and_bun.py) and CobbleCuisine (add_cobblecuisine.py), 2026-12-04
+    "run_and_bun": ('Run & Bun', "#ffd08a", "#c4572e"),
+    "space_series": ('Space', "#a8c4ff", "#3b3fd1"),
+    "apocalypse_series": ('Apocalypse', "#ff9f8f", "#8a1d14"),
+    "cobblecuisine": ('CobbleCuisine', "#ffe08a", "#c46a12"),
+    "cuisine_setup": ('Getting Cooking', "#ffe08a", "#c46a12"),
+    "cuisine_meals": ('Meals', "#ffe08a", "#c46a12"),
+    "cuisine_pokemon": ('For Your Pokémon', "#ffe08a", "#c46a12"),
 }
 
 

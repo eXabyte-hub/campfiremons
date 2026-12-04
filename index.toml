@@ -5,6 +5,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "122f411100a8cf89139ac0021d0ea08d181d86115e0286a04bddc8189a49d437"
 
 [[files]]
+file = "config/cobblecuisine.json"
+hash = "5a8492ab2724527f7cda16781d605ebdb3029b7a73fac783b7e16b21785dcac3"
+
+[[files]]
 file = "config/cobbled_counter.json"
 hash = "786013c9e9d44949a6553869f73b5919bfdd1b78b1b224e240e0bf8542d4d05c"
 
@@ -513,6 +517,10 @@ file = "config/ftbquests/quests/chapters/building.snbt"
 hash = "586c64941f384cebbd4cef72221ba37ce33d792e23ea61353de2150cf18a61de"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/cobblecuisine.snbt"
+hash = "22a3cb636a2c0c9f4febd1d60a2a2945fbc836c408abbb7460f54ac8d146f82f"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
 hash = "e9c08dd6b298d7d3f22610832de740f6cd85bff2c1477ac97c293757ae627f03"
 
@@ -551,6 +559,10 @@ hash = "082c4134eaed069f789957e3ccf2432f1c70ddf787c81a00edbb14683838174e"
 [[files]]
 file = "config/ftbquests/quests/chapters/relics.snbt"
 hash = "23f7899f58d0293ed8de09c75ae6fd40f08b1bee9c15b531815d557ecd7734d4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/run_and_bun.snbt"
+hash = "61259cc90670cfe7b742d726135b9d7515827a3c0ad1e416fffe53127723167a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage_0.snbt"
@@ -614,7 +626,7 @@ hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "81c3eee3d8182332af3c87c3354c65be0eb660c0196c8e79fc5fdc7b762c999c"
+hash = "74a975519df4b66bb40cd576eeb94d91ab70bb303cd5742b0eaded8d3d45db84"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -726,6 +738,10 @@ file = "kubejs/assets/campfiremons/textures/item/weather_report.png"
 hash = "35b67eae4a668d1c375d361aab47dcd5c830fae04f309b575a5a2222c97b83b2"
 
 [[files]]
+file = "kubejs/assets/campfiremons/textures/quests/apocalypse_series.png"
+hash = "88e11035c05caa79f8368b706a7f3ac41baf127adb2114da7138775c4e6a2ad2"
+
+[[files]]
 file = "kubejs/assets/campfiremons/textures/quests/archaeology.png"
 hash = "1733367057e3a8e51ea2256d1bf00d48ecca0a5252a8e3ffd120dc8fd0c7f0d2"
 
@@ -802,6 +818,10 @@ file = "kubejs/assets/campfiremons/textures/quests/building.png"
 hash = "b92e2eff4dcebd159d18904d02178060c1c0d5758b749aeee0108115ce4e3d17"
 
 [[files]]
+file = "kubejs/assets/campfiremons/textures/quests/cobblecuisine.png"
+hash = "978ec8d1232f07912df50068f274813de55010368d64f17800761225f2eeabe7"
+
+[[files]]
 file = "kubejs/assets/campfiremons/textures/quests/create.png"
 hash = "830d45875d6612ab6920ae4bc2f3f8631e22648ccad2bcc7243e85e67e34e520"
 
@@ -836,6 +856,18 @@ hash = "1ea2d4011cd332ea57a85f21bbdeaa0963bc9c253fd3b898709b64f8d3e3dbbb"
 [[files]]
 file = "kubejs/assets/campfiremons/textures/quests/create_trains.png"
 hash = "48962230695203e18fc9a266adea4389bee9dec0652bb5a103185d1a84f2461f"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/cuisine_meals.png"
+hash = "0f4cdc65e5e54d63460dfe71dd73393bd51eabd1480d216ed16ab213da24ac8c"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/cuisine_pokemon.png"
+hash = "8c27a568b0387fa50c9be0103836427e8e1038bce4123174cddd05edf20686a6"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/cuisine_setup.png"
+hash = "77e11f9e4f9e2956f5b2c24a3a35cf930a04f7a9f703c2b10c4be178d7f6b2fa"
 
 [[files]]
 file = "kubejs/assets/campfiremons/textures/quests/dmg_4.png"
@@ -1026,6 +1058,10 @@ file = "kubejs/assets/campfiremons/textures/quests/relics.png"
 hash = "c6890ab5dac6ae293a2e62c3afd7b85cfc523dbe7127fb16a5f6b35fab29d4af"
 
 [[files]]
+file = "kubejs/assets/campfiremons/textures/quests/run_and_bun.png"
+hash = "7fdc276a8937d0ae03a6f4ce0443787f2c143c6c09664f87ad22051d8d403d73"
+
+[[files]]
 file = "kubejs/assets/campfiremons/textures/quests/shiny_armor.png"
 hash = "f1bb8f74922c106ff3009b8810f382124b3f50ef03f477187635c4c14eda55c9"
 
@@ -1048,6 +1084,10 @@ hash = "343dfb14095fe4dad45b0befd66d75d8d61ec51e3c69ea667d674a3c71dd9fd0"
 [[files]]
 file = "kubejs/assets/campfiremons/textures/quests/slot_necklace.png"
 hash = "83f4d7ed046b3e13da7804052a963fe6142f40c4a981986be6cc35483ca9ed6f"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/space_series.png"
+hash = "27dd8f3f17c950db7dbdf0846c15c4fd4cdab363c19dee3367fcbfc21af18660"
 
 [[files]]
 file = "kubejs/assets/campfiremons/textures/quests/stage_1.png"
@@ -1438,6 +1478,106 @@ file = "kubejs/assets/cobblemon/bedrock/pokemon/posers/weezing_galar.json"
 hash = "b394bdd2bded04b915437b1f04cc8212cf40fc40323b5a59f48ea026233ddfdc"
 
 [[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_drake.png"
+hash = "85829b3211b420f74b4e60b48496a5f93565e747f5d1fdb48fa97fa2ef7d14de"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_falkner.png"
+hash = "55ce8557d5cfbfa3a19334a7c49f4b899d0d4fa6da2a1c187665cb213134b59d"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_glacia.png"
+hash = "eab8facd55326c5cc6e91d1373f6607c345e232dcf04007cb97f78d163354da4"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_greta.png"
+hash = "a29ef4b51e78206c53576874547e0e5fba756ee6cf0bd959d3900e7fd6e6b96c"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_grimsley.png"
+hash = "0aea003d858d23026ff797f54595c3e55e74675489771535fcc592d48e7e542b"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_maylene.png"
+hash = "e0b774cce38aace49ab2753553f3a9b80a5e29efa0e6165128b1726d7efa3c32"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_milo.png"
+hash = "a66f4df336d7f7e41f525259c24f74aba2bd098c24aa7e8f23e3f78e283c97b2"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_morty.png"
+hash = "98c4ecbfacf8459bddff37e9c46151dd0ac5928669573d7415beb2c87bd94e0e"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_sabrina.png"
+hash = "8a7fa06f570282da42ad97be53b38353a295ae1e46e6fedd8e2e3e341451af85"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_valerie.png"
+hash = "9df9e6aaed13ced7dca3bbe6f296e89f334d563b7d180836657c5c38a78c1214"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_viola.png"
+hash = "71b3c770ffc0ff1cd589ede90f11b123d04a0259f364a39ada674692d3174b28"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_wallace.png"
+hash = "33d54dcc93ee93d6de7c306649c648c1f3e4f59fe7dc7f067922c96585218cc7"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/apocalypse_wattson.png"
+hash = "9f66b2399f3c063953007f9c02407cd75801951ef3757c8489cd36aa02889708"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_brock.png"
+hash = "5a5a3bd730e6afe3fa804f4645cb719ee779729eed28904cb9b5d2cdc8d4a376"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_bugsy.png"
+hash = "d17f379232119a8c1f69e980d3429247ea0705aa048979edc52dd8f9c8810d6d"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_cheren.png"
+hash = "1c7cee4a56054079c1f5d78018e98d42b3acc3c1022daa18061cffef4060b8f3"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_erika.png"
+hash = "2f7dd2c4cb08c78882380f072e2d0c0b1e6f1e6055136bdda73a1061ef6a5ce1"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_flannery.png"
+hash = "17b52b122da6540a0f5e2fcda5613dac3ac91f944dec19d75fe4d3d59536c7c6"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_giovanni.png"
+hash = "49d99193f571ffbc9a4885f1429a7148bbc920470d37ac332d54a21df1dc22d4"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_janine.png"
+hash = "2c3ac15163c9ff5be50122c41e39b93729be6040530e5dbbf7109d35a3fb3777"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_misty.png"
+hash = "869774a56f27c5cbbf7d44985bce1c9ccbe3e7e09374f3141b2a159c596c68c9"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_olympia.png"
+hash = "7dc32f5da1f5bd88b91c5ff75ff3cda7fadbf27f1070873af520ac2c0f35d59f"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_pheobe.png"
+hash = "e2b36cb5596548f7e45e276cdefe8bbd21bf5f1f98bf4bd11f4cf7ded4401383"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_steven.png"
+hash = "f39bb4e0da06fa12c95c967a9f898d29b40601154aef289d04aefcb56f9392f8"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/space_winona.png"
+hash = "56bffb87b5b102d64529cb3221a52594a85e20783db492bbf42dc71d19c628af"
+
+[[files]]
 file = "kubejs/client_scripts/README.txt"
 hash = "65028c3f47ea808ca32cd1a025e53a70fdb1267dd6b7392c8b40fdced7bfbaa8"
 
@@ -1528,6 +1668,114 @@ hash = "4af4fda2a029008c0cf41511a9d051888cf586b74f02b0fcef3829b41793000f"
 [[files]]
 file = "kubejs/data/campfiremons/advancement/found/z_ring.json"
 hash = "13b84b286a8d42cfb90dfee0d2d0e07792a056729111cdf86014e9e21e0a124c"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_champion_red.json"
+hash = "bc255622a0ce4a70af10945995ec52ba25c6ca0a329ca48a33ce9f444a71b258"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_drake.json"
+hash = "7f68310d55841439677c18edcefe6adfd7aa0e15c22687de11f7a9e461e7e22f"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_falkner.json"
+hash = "a8a5ed5fc28a92ffe0dc535292c7e499132353af64b6fdbba593c0d854a7bfb8"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_glacia.json"
+hash = "6851e7bca7e18cfe79bf4e9172dd8bf7c0c40034793d7ab4ee914d506754991f"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_greta.json"
+hash = "1983285d132e7345c2ab112b30ce2b8beb65703ae8ea6860642e940b3f35c503"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_grimsley.json"
+hash = "9347155385c28738d264c61f3bda1653fd5c04ffaf91eb6db9482c2a4e52beb8"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_maylene.json"
+hash = "a9531560d9c983e5b8f7ab4b5edb55466eae0124db71a2b2f6e54bb71f854f9b"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_milo.json"
+hash = "eb0681e9fdb134af717d420fbd2f3192afa187c2947011eaf6f19fbcde73c536"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_morty.json"
+hash = "5d57b6e03164ffdcf0eda66574aac48621ab6c4ec3cc52aa2719257f1f3d0bd7"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_sabrina.json"
+hash = "b2ebc9549e4b6e4832088ded2a4199fe2e19db380a6b11c4c83bf9899ac3bc5e"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_valerie.json"
+hash = "6f6814cd6e6984cdb62d5a47f05d123aa074a253740cbde7fe9829488ef3314f"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_viola.json"
+hash = "893e37ccf4fae0be3dbb7e6682d205bf29e3e031bf5919d8bdb1ca0445208213"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_wallace.json"
+hash = "0fa7ff6d0d0aaa3331444dfce37e52b4465793a1eef0aeef26b4ed322a199ba5"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/apocalypse_wattson.json"
+hash = "66301f3766ec634060ca556ac8b97df85736fefa9986c6c9ef4f5d8a17fa20f0"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_brock.json"
+hash = "34f8924b80e9c1947e2a298e2f55a48e37ba7eb8edc0cef09cd8e4536b9b049d"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_bugsy.json"
+hash = "f2fe43c560e42395dab9a23045d1221a881c3846ebd5613d4b2fa828529d7ef9"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_champion_astro.json"
+hash = "46ad59f70ab1f8e10de660a64e2b000b5415505b8a2f543236535d9ae2543115"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_cheren.json"
+hash = "3c1b1509bc2912edaece2176b2fe8ea800b5a0de189c0c4fc095eb04a5552959"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_erika.json"
+hash = "40a746b33a961f01ec1ea2a9c1a14cb8166a591847ff28cffd126a13df3b23bb"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_flannery.json"
+hash = "00587b9e8db1746668ac8bc1b90803c06fedadd147a92de2762d6ce6efc288be"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_giovanni.json"
+hash = "964951b617427382f222079c2dc433ff9ac84b80b0fd2480b7341807d3ae7b5e"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_janine.json"
+hash = "9250e86726b98c6178fef8ff466a1bb61484616b785b0fd6e95e22934ca5a8fa"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_misty.json"
+hash = "2c53941a6e03ca4eb8da150464c9e95894c1da1a3729ec1f6ae0af575fe36437"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_olympia.json"
+hash = "90dd915ff766c0e17aab2dd09698042e2b8f74f92f6df58eb15f98c88e7ecc5c"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_pheobe.json"
+hash = "7c572a324acb23ea991db0987ab0a98cac4323da6b25818d9bcdaf8c478ffab6"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_steven.json"
+hash = "672713c3462296e3a3ecd94681579c7c6f347a6055b70fb9c50942961d54bda9"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/runbun/space_winona.json"
+hash = "93f4839089599ecfc3a0652fdb057a057af22d89c4b85b375bdf0ab7623ca5da"
 
 [[files]]
 file = "kubejs/data/campfiremons/advancement/stage/1.json"
@@ -4558,8 +4806,68 @@ file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
 hash = "9f19258f56f81fd34466cb19d82c0f3ff59eeed2661876da91bfd1e6f7ec9172"
 
 [[files]]
+file = "kubejs/data/rctmod/license-astro-mons.txt"
+hash = "c82a385718a9de900ae3be607c7a7ef13082647858a3f2ca95fe252497f121a4"
+
+[[files]]
 file = "kubejs/data/rctmod/license.txt"
-hash = "cf164f5889b7ee8232f232b181cd460b33ed887c90437a6aa03e9412e9b89af1"
+hash = "b02831f15e935fcdb1646a5db5c51a3b1d90ce8b33eaf9d7c50b94f0fb12f49a"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_champion_red.json"
+hash = "64f1e436cd3c4528c84c7e9f38ec5b779b452814a91bd24e9313198b6249e760"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_drake.json"
+hash = "9d5a2eb01c17c621f3d787130825e587f8fbaab8cd985bd6b5ac99e076283f06"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_falkner.json"
+hash = "d69d318b705ea5166a48d288c16a8c9c4ceee274dab3f14f5d682e8717c4cb70"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_glacia.json"
+hash = "c0dbbb0941c96e60e71e25df901ce9a30e54361c1978ee93e899db84b7a545a9"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_greta.json"
+hash = "e78d64b73380b8dcd7d54c9daf6efd24733f3b71f8c285793c6a55cebdd1ac8b"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_grimsley.json"
+hash = "9e034483eba0f7eab35823374d0a598feeeede97c43b25e0e4d16d95701d1c5b"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_maylene.json"
+hash = "4218e05622a446a18b096b1e208a1ef7f6c300fd2028ba018da8b8b9ae990d06"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_milo.json"
+hash = "be3dccaaef79bec59d4b75b0f727c306f201d051c26588d2779a4080c9f1bc6a"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_morty.json"
+hash = "34700171e5870805a25a3583a4be3dfdf5d1a6ba42d890158ce839aac09b0bc7"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_sabrina.json"
+hash = "eb64e4136e480e3f69f110dd731ee5ef095d261b184966742559e0a45dd83114"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_valerie.json"
+hash = "e43b7cf3b1bbf1f35e5e07d88d03d64cef918595e4df6d32525af95007c9f432"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_viola.json"
+hash = "2cae6e7177839879890631a2912402efc45658b2455ee5f59bd051fa460b4723"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_wallace.json"
+hash = "41913928760acc90f3e6dc450678795098422e4155659989c3e35e7ef58583b9"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_wattson.json"
+hash = "cbb32d9300d9a61f7e08ddc0908710d63de90adce242433009a13d028da11994"
 
 [[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/boss_giovanni_0045.json"
@@ -4626,6 +4934,58 @@ file = "kubejs/data/rctmod/mobs/trainers/single/rocket_admin_ariana_0044.json"
 hash = "ca25ba49500fe4daabfa81afde9f32245d19ecced1e33bff23e4a3c95f795187"
 
 [[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_brock.json"
+hash = "a70acfd2658c279594b927ec65e1dbeb04489e64e6e1e30250a5fbe896e6704c"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_bugsy.json"
+hash = "1651484e07c69dc6eb86a0b5b0c787ebef8902d88b55614e204b8c213f9d998e"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_champion_astro.json"
+hash = "995c7832d7d850fe12dd5de1576bdc3e1fc1fb6071f3aedbba11a55001cd87e5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_cheren.json"
+hash = "6896b64b9a648fb5ba8e08dbb8c86b315be82b364fa51d347edb8da2161a3941"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_erika.json"
+hash = "814376b8e8192beb35d50878da4c7f21beb61050cfc2d213f5474b8760e4e793"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_flannery.json"
+hash = "d6b72a20358deee82048399d6e196acef15149a6f8bc66da68b8daf5187d2816"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_giovanni.json"
+hash = "0b2ff378d53d0c4affe2ccfc2ab2ac1ec8a89a61bc50ef6b5852980f4dd7b15a"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_janine.json"
+hash = "fcbd29d80f839c492017538e60a9e8e1b3f84f58a174e0590c472c1b593075d1"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_misty.json"
+hash = "3de36d2241771b9e76eddea04efb197bd3272cacd85e0b00d639a4297eccfc4c"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_olympia.json"
+hash = "b2c3d863dcdcea03dfe8660ff66fd674811995a0347e29ebff436f406f2de91c"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_pheobe.json"
+hash = "0716c648d072121f4d906b2ca8b204cc95c561e1344118586f58ac35d6b188ee"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_steven.json"
+hash = "3c403575ef458778f03fc6a394d262a942e0428ae41b7bc24a329d7fe32bec41"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/space_winona.json"
+hash = "e712065b31f09000b4bec08f1affe457a644c46980df64ccf0bc4cbe56db0ad3"
+
+[[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/trainer_brendan_001a.json"
 hash = "214d9d21c13dbc79b59a32ebad69a9ef968fe705e731cbb6bad24b20adcd2029"
 
@@ -4640,6 +5000,126 @@ hash = "7f43617a42300a9ac80f0d3280f5bb863e6bf37211b0f3b7a44d0d9a6f90512d"
 [[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/trainer_may_003d.json"
 hash = "a23fdfa3be21b4182c860eac797e0eb876eeb2f12b6ba8b0c6bdfc199e381276"
+
+[[files]]
+file = "kubejs/data/rctmod/series/apocalypse.json"
+hash = "bd1e36f0dd0e7616108000b8c9004e5d26bdef4bbca9271e984b512d19acf9d0"
+
+[[files]]
+file = "kubejs/data/rctmod/series/space.json"
+hash = "e6badd4c06f814cea730e0e5fba33a3f014ad8ad82a8c382b41ebeebf79aab5f"
+
+[[files]]
+file = "kubejs/data/rctmod/trainer_types/space.json"
+hash = "9e2ac652931490fece5a963f2ba5e3d5c2426a96fcf7223456a4814f9f80d35e"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_champion_red.json"
+hash = "5dd15b7bc138a5e4ec18eaab0a79dae6c3006c9307cced780e7efde515d80780"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_drake.json"
+hash = "8695ac938b27d588093bf191dbcf64b485e0c3b8b850fde857959b392ad6264d"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_falkner.json"
+hash = "c614cab98f60c835994c63aec48e7d2b9eea34bdd3e5922e23b20a781262504c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_glacia.json"
+hash = "e7756932a280d93098c4e3289c9febf7b5a21ed2e1ce3e3e1be380806a803f80"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_greta.json"
+hash = "8bda1dab4c804aa6eac852096b1825ec6d659f98ef678d9572e99ff9a6dd82e0"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_grimsley.json"
+hash = "c8c8d3030c5726c517ec36a68e95d45f0e5720b163aa515928ac87d8551b66d4"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_maylene.json"
+hash = "dfeb48065469e47c9d7b868f17b1027a55bb54aebaecceacbd257bd65f73296f"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_milo.json"
+hash = "d955aa2f26e876b1e97db5b65b1102531152229c436dd550a15f643ea1fa7bbb"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_morty.json"
+hash = "be4191b387c20adaa7440a342a73f72926a1c9daac070d7320926a9d797eedbf"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_sabrina.json"
+hash = "94d7fd5c692b6eb9fbbecf185365e8bd3cbee7c965bbc295df8f5842b2a7c2a7"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_valerie.json"
+hash = "274f0735caf23c93bae0ba9fc2213bb5f6d1f49713ff53625b51da6424072a10"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_viola.json"
+hash = "ef6eb4dabbfcdaab8974e3a115f47efe7f284e4f0a159b80cbb8de57396cf129"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_wallace.json"
+hash = "d3f481ad484008c038954d75af55cbe17dba01181e54c3dce175850de20b572d"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/apocalypse_wattson.json"
+hash = "52171a3d97a50733795b61b5d0138cda556925fdf02c6b89449a5652f6ee0a15"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_brock.json"
+hash = "068b55266662889b4365a13ae31b5a24649c000b0ced9ed92f282f12ddf4b05a"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_bugsy.json"
+hash = "3d19f5575276494d5b3e5b2e7f654ca770f4786166457b5e520330ef9cf7aa07"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_champion_astro.json"
+hash = "6528dbdf5d7a379a54cc76dca307464d3ceb6a2377dcc7c8d53f80e4cb15783c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_cheren.json"
+hash = "c81bbfac370841f7d2aaa3b4466161222f280dfda51501e5f8beb4ad1656df42"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_erika.json"
+hash = "5fa4ef2b81c91bd090c7a787bc041a1350d13e1a86c85c89b36ee6b0b1d8cb23"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_flannery.json"
+hash = "63b5a8c411ec71755fe0b90c2c77ac5f099121839f5f2a1dec6b32444c279398"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_giovanni.json"
+hash = "fc1e59bb58830d881431a9e9d668a14db63b2e209779642f54e749dc9b354ead"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_janine.json"
+hash = "e85b924ce1e4dad91308800745e6bf98789d740df498229f9ec3654da04fb156"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_misty.json"
+hash = "919a6f2143cb0d823993a74ca6ce2381b7e12a9c1b58bb36276daab66bd738b1"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_olympia.json"
+hash = "c3c99a85c623148dbd540b960fe223e05029f74cebdca99a0bbf7435c037f8a0"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_pheobe.json"
+hash = "e6db0cbe063fc0215002a6880c324c56db957e09db26102372a83835503625b6"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_steven.json"
+hash = "4d1e396bf5096f83fb9940664ff3c1c92221b6029a700120c42d6fb93b225c15"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/space_winona.json"
+hash = "8f7fe0c8bc05ae0b60429adc395701d7bdef790d07ac99026df224d3c18c989d"
 
 [[files]]
 file = "kubejs/data/rgs/tags/worldgen/biome/celadon_gym.json"
@@ -4794,6 +5274,10 @@ file = "kubejs/server_scripts/campfiremons/removed_pokemon.js"
 hash = "68a4afecb8f536dd7a184aa1efa841c7094c302be50ebab0bc369156ff89776d"
 
 [[files]]
+file = "kubejs/server_scripts/campfiremons/run_and_bun_series.js"
+hash = "1abaa1b0ecfdc5d5643556430202a27eb291ffebf740b08374af062a4933968f"
+
+[[files]]
 file = "kubejs/server_scripts/campfiremons/spawn_town.js"
 hash = "b46202226ae101014d7a0f465368dac747bc400763ed4732de87f6f565d1b683"
 
@@ -4843,7 +5327,7 @@ hash = "faaecffce3979302b9e747a84db2ab81d04abb92877d8aab5f59f2a46d6968f0"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/storm_calling.js"
-hash = "8def912cfd819785e5e6b79f80cdf3787dc79e74a9f1a7ab14ddf41eec87e36e"
+hash = "b46fdc0ce569f0dadfb8de6eb71d504de83dee347ba905b1102a8d07ec0ffa43"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/streak_messages.js"
@@ -5050,6 +5534,11 @@ hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
+file = "mods/cobblecuisine.pw.toml"
+hash = "f2340a0b4684342a054fb8a380093d8cac4250eda737fcb86ea2993753660c55"
+metafile = true
+
+[[files]]
 file = "mods/cobbledollars.pw.toml"
 hash = "d06294493a8ca46bac5fffdcfcd0b7e76585c2795bfa4616f2e167a623e32566"
 metafile = true
@@ -5127,6 +5616,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-quest-reloaded.pw.toml"
 hash = "093ebb8f3b0af4596a82a0b9039fa641e03361b5550be028a8669252ecb05241"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-recobbled-advanced-trainer-ai.pw.toml"
+hash = "d5f641ff91ff558945c58fc9bc79153e44f989f7e44a09ee85b49ff5e1c31f3d"
 metafile = true
 
 [[files]]

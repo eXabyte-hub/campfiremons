@@ -1,0 +1,189 @@
+{
+  "name": "Apocalypse Glacia",
+  "ai": {
+    "type": "rb",
+    "data": {
+      "canTera": true
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "team": [
+    {
+      "species": "abomasnow",
+      "level": 74,
+      "nature": "brave",
+      "ability": "snowwarning",
+      "moveset": [
+        "auroraveil",
+        "woodhammer",
+        "blizzard",
+        "iceshard"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 248,
+        "atk": 252,
+        "spa": 8
+      },
+      "heldItem": "mega_showdown:abomasite",
+      "gimmicks": {
+        "tera": "grass"
+      }
+    },
+    {
+      "species": "porygon2",
+      "level": 74,
+      "nature": "quiet",
+      "ability": "download",
+      "moveset": [
+        "recover",
+        "trickroom",
+        "icebeam",
+        "triattack"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "heldItem": "eviolite",
+      "gimmicks": {
+        "tera": "ghost"
+      }
+    },
+    {
+      "species": "calyrex",
+      "aspects": [ "ice-rider" ],
+      "level": 75,
+      "nature": "brave",
+      "ability": "asoneglastrier",
+      "moveset": [
+        "trickroom",
+        "closecombat",
+        "glaciallance",
+        "zenheadbutt"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "spd": 4
+      },
+      "heldItem": "never_melt_ice",
+      "gimmicks": {
+        "tera": "ice"
+      }
+    },
+    {
+      "species": "froslass",
+      "level": 74,
+      "nature": "modest",
+      "ability": "snowcloak",
+      "moveset": [
+        "auroraveil",
+        "blizzard",
+        "shadowball",
+        "willowisp"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "heldItem": "bright_powder",
+      "gimmicks": {
+        "tera": "water"
+      }
+    },
+    {
+      "species": "kyurem",
+      "aspects": [ "black-fusion" ],
+      "level": 75,
+      "nature": "brave",
+      "ability": "teravolt",
+      "moveset": [
+        "fusionbolt",
+        "dracometeor",
+        "stoneedge",
+        "iciclespear"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "spa": 4
+      },
+      "heldItem": "room_service",
+      "gimmicks": {
+        "tera": "electric"
+      }
+    },
+    {
+      "species": "rotom",
+      "aspects": [ "frost-appliance" ],
+      "level": 74,
+      "nature": "quiet",
+      "ability": "levitate",
+      "moveset": [
+        "nastyplot",
+        "blizzard",
+        "thunderbolt",
+        "voltswitch"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 0,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "spa": 252,
+        "spd": 4
+      },
+      "heldItem": "leftovers",
+      "gimmicks": {
+        "tera": "electric"
+      }
+    }
+  ]
+}

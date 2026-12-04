@@ -1,0 +1,189 @@
+{
+    "name": "Elite 4 Giovanni",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_DOUBLES",
+    "team": [
+        {
+            "species": "tyranitar",
+            "level": 89,
+            "nature": "adamant",
+            "ability": "sandstream",
+            "moveset": [
+                "protect",
+                "crunch",
+                "rockslide",
+                "stealthrock"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "def": 4
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        },
+        {
+            "species": "excadrill",
+            "level": 88,
+            "nature": "adamant",
+            "ability": "sandrush",
+            "moveset": [
+                "highhorsepower",
+                "ironhead",
+                "rockslide",
+                "swordsdance"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 4,
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "life_orb",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        },
+        {
+            "species": "torterra",
+            "level": 88,
+            "nature": "adamant",
+            "ability": "shellarmor",
+            "moveset": [
+                "shellsmash",
+                "woodhammer",
+                "headlongrush",
+                "rockslide"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "white_herb",
+            "gimmicks": {
+                "tera": "rock"
+            }
+        },
+        {
+            "species": "landorus",
+            "level": 89,
+            "nature": "modest",
+            "ability": "intimidate",
+            "moveset": [
+                "psychic",
+                "sandsearstorm",
+                "sludgebomb",
+                "weatherball"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 4,
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "water"
+            },
+            "aspects": [
+                "therian-forme"
+            ]
+        },
+        {
+            "species": "kommoo",
+            "level": 89,
+            "nature": "naive",
+            "ability": "overcoat",
+            "moveset": [
+                "clangoroussoul",
+                "clangingscales",
+                "closecombat",
+                "scaleshot"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spa": 4,
+                "spe": 252
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "steel"
+            }
+        },
+        {
+            "species": "mawile",
+            "level": 90,
+            "nature": "adamant",
+            "ability": "intimidate",
+            "moveset": [
+                "ironhead",
+                "playrough",
+                "suckerpunch",
+                "firefang"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "spd": 4
+            },
+            "heldItem": "mega_showdown:mawilite",
+            "gimmicks": {
+                "tera": "steel"
+            }
+        }
+    ]
+}

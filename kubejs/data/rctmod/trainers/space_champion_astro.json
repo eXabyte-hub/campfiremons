@@ -1,0 +1,190 @@
+{
+    "name": "Astro-Champion",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true,
+            "teraTarget": "solgaleo"
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "deoxys",
+            "level": 100,
+            "nature": "hasty",
+            "ability": "pressure",
+            "moveset": [
+                "psychoboost",
+                "superpower",
+                "icebeam",
+                "throatchop"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spa": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "fighting"
+            },
+            "aspects": [
+                "attack-forme"
+            ]
+        },
+        {
+            "species": "clefable",
+            "level": 100,
+            "nature": "modest",
+            "ability": "magicguard",
+            "moveset": [
+                "calmmind",
+                "fling",
+                "storedpower",
+                "drainingkiss"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spd": 4
+            },
+            "heldItem": "flame_orb",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "palkia",
+            "level": 100,
+            "nature": "hasty",
+            "ability": "pressure",
+            "moveset": [
+                "scaleshot",
+                "surf",
+                "flamethrower",
+                "dracometeor"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 4,
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:lustrous_orb",
+            "gimmicks": {
+                "tera": "fairy"
+            }
+        },
+        {
+            "species": "arceus",
+            "level": 100,
+            "nature": "modest",
+            "ability": "multitype",
+            "moveset": [
+                "recover",
+                "judgment",
+                "aurasphere",
+                "icebeam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spd": 4
+            },
+            "heldItem": "mega_showdown:zap_plate",
+            "gimmicks": {
+                "tera": "electric"
+            }
+        },
+        {
+            "species": "solgaleo",
+            "level": 100,
+            "nature": "jolly",
+            "ability": "fullmetalbody",
+            "moveset": [
+                "psychicfangs",
+                "sunsteelstrike",
+                "flamecharge",
+                "closecombat"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "weakness_policy",
+            "gimmicks": {
+                "tera": "fighting"
+            }
+        },
+        {
+            "species": "rayquaza",
+            "level": 100,
+            "nature": "hasty",
+            "ability": "deltastream",
+            "moveset": [
+                "dragonascent",
+                "dracometeor",
+                "fireblast",
+                "extremespeed"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spa": 4,
+                "spe": 252
+            },
+            "heldItem": "life_orb",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        }
+    ]
+}

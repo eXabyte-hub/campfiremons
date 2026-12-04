@@ -95,11 +95,11 @@ Ask whoever runs the server for the address and to be added to the whitelist, th
 
 <!-- modlist:start -->
 <details>
-<summary>All 244 mods, plus resource packs and shaders (click to open)</summary>
+<summary>All 246 mods, plus resource packs and shaders (click to open)</summary>
 
 Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are only on players' computers, "server only" ones only on the server.
 
-### Mods (244)
+### Mods (246)
 
 | Name | Notes | From |
 | --- | --- | --- |
@@ -141,6 +141,7 @@ Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are 
 | [CITResewnNeoPatcher](https://modrinth.com/project/yYE9h4iu) | client only | Modrinth |
 | [Cloth Config API](https://modrinth.com/project/9s6osm5g) |  | Modrinth |
 | [Clumps](https://modrinth.com/project/Wnxd13zP) |  | Modrinth |
+| [CobbleCuisine](https://modrinth.com/project/dlx62Wp3) |  | Modrinth |
 | [CobbleDollars [Cobblemon Addon]](https://modrinth.com/project/s7N7AsqL) |  | Modrinth |
 | [CobbleFurnies](https://modrinth.com/project/AXY1OO9m) |  | Modrinth |
 | [Cobbleloots: Loot Balls and More!](https://modrinth.com/project/kcudYghD) |  | Modrinth |
@@ -168,6 +169,7 @@ Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are 
 | [Cobblemon: Legendary Monuments (CB 1.8 Version Out)](https://modrinth.com/project/m6RyHSbV) |  | Modrinth |
 | [Cobblemon: Mega Showdown](https://modrinth.com/project/SszvX85I) |  | Modrinth |
 | [Cobblemon: Poke Stops](https://modrinth.com/project/HiwZaUgN) |  | Modrinth |
+| [Cobblemon: Run & Bun(Advanced Trainer AI)](https://modrinth.com/project/KWljXemF) |  | Modrinth |
 | [Cobblemon: SafePastures](https://modrinth.com/project/qpe01spE) |  | Modrinth |
 | [Cobblemon: Trainers Backpack](https://modrinth.com/project/7m9uI5ma) |  | Modrinth |
 | [Cobblemore Lib](https://modrinth.com/project/VYP2vmDS) |  | Modrinth |

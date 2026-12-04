@@ -1,0 +1,185 @@
+{
+    "name": "Apocalypse Wallace",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "kyogre",
+            "level": 85,
+            "nature": "timid",
+            "ability": "drizzle",
+            "moveset": [
+                "waterspout",
+                "originpulse",
+                "icebeam",
+                "thunder"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:blue_orb",
+            "gimmicks": {
+                "tera": "electric"
+            }
+        },
+        {
+            "species": "barraskewda",
+            "level": 84,
+            "nature": "adamant",
+            "ability": "swiftswim",
+            "moveset": [
+                "flipturn",
+                "liquidation"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 4,
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "choice_band",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "kingdra",
+            "level": 85,
+            "nature": "modest",
+            "ability": "swiftswim",
+            "moveset": [
+                "hurricane",
+                "hydropump",
+                "dracometeor",
+                "icebeam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_specs",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        },
+        {
+            "species": "swampert",
+            "level": 84,
+            "nature": "adamant",
+            "ability": "torrent",
+            "moveset": [
+                "flipturn",
+                "liquidation",
+                "earthquake",
+                "icepunch"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 248,
+                "atk": 252,
+                "spd": 4,
+                "spe": 4
+            },
+            "heldItem": "mega_showdown:swampertite",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "ironbundle",
+            "level": 84,
+            "nature": "timid",
+            "ability": "quarkdrive",
+            "moveset": [
+                "flipturn",
+                "freezedry",
+                "hydropump",
+                "raindance"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:booster_energy",
+            "gimmicks": {
+                "tera": "ice"
+            }
+        },
+        {
+            "species": "manaphy",
+            "level": 84,
+            "nature": "modest",
+            "ability": "hydration",
+            "moveset": [
+                "tailglow",
+                "substitute",
+                "scald",
+                "icebeam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 244,
+                "spa": 248,
+                "spd": 16
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "grass"
+            }
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "battleCooldownTicks": 10,
+    "biomeTagBlacklist": [
+        "is_void",
+        "is_underground",
+        "is_nether",
+        "is_end"
+    ],
+    "biomeTagWhitelist": [
+        "is_swamp",
+        "is_mushroom",
+        "is_warm_ocean"
+    ],
+    "maxTrainerDefeats": 1,
+    "maxTrainerWins": 3,
+    "optional": false,
+    "requiredDefeats": [
+        [
+            "space_flannery"
+        ]
+    ],
+    "series": [
+        "space"
+    ],
+    "signatureItem": "cobblemon:twisted_spoon",
+    "spawnWeightFactor": 0.25,
+    "type": "space",
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ]
+}

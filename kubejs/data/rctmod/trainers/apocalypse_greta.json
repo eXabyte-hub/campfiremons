@@ -1,0 +1,189 @@
+{
+    "name": "Apocalypse Champion Greta",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "mamoswine",
+            "level": 100,
+            "nature": "adamant",
+            "ability": "oblivious",
+            "moveset": [
+                "stealthrock",
+                "iceshard",
+                "iciclecrash",
+                "earthquake"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "ice"
+            }
+        },
+        {
+            "species": "urshifu",
+            "aspects": [
+                "rapid_strike-style"
+            ],
+            "level": 100,
+            "nature": "jolly",
+            "ability": "unseenfist",
+            "moveset": [
+                "surgingstrikes",
+                "closecombat",
+                "thunderpunch",
+                "uturn"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 4,
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "life_orb",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "xerneas",
+            "level": 100,
+            "nature": "modest",
+            "ability": "fairyaura",
+            "moveset": [
+                "geomancy",
+                "moonblast",
+                "thunder",
+                "focusblast"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 248,
+                "spa": 252,
+                "spd": 8
+            },
+            "heldItem": "power_herb",
+            "gimmicks": {
+                "tera": "fairy"
+            }
+        },
+        {
+            "species": "ragingbolt",
+            "level": 100,
+            "nature": "modest",
+            "ability": "protosynthesis",
+            "moveset": [
+                "calmmind",
+                "thunderclap",
+                "dragonpulse",
+                "thunderbolt"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 20,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spd": 4
+            },
+            "heldItem": "mega_showdown:booster_energy",
+            "gimmicks": {
+                "tera": "fairy"
+            }
+        },
+        {
+            "species": "hooh",
+            "level": 100,
+            "nature": "adamant",
+            "ability": "regenerator",
+            "moveset": [
+                "recover",
+                "substitute",
+                "sacredfire",
+                "bravebird"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 248,
+                "atk": 252,
+                "spd": 8
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "mewtwo",
+            "level": 100,
+            "nature": "timid",
+            "ability": "unnerve",
+            "moveset": [
+                "nastyplot",
+                "psystrike",
+                "flamethrower",
+                "icebeam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:mewtwonite_y",
+            "gimmicks": {
+                "tera": "psychic"
+            }
+        }
+    ]
+}

@@ -1,0 +1,157 @@
+{
+    "name": "Apocalypse Viola",
+    "ai": {
+        "type": "rb"
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "shuckle",
+            "level": 24,
+            "nature": "sassy",
+            "ability": "contrary",
+            "moveset": [
+                "powersplit",
+                "stickyweb",
+                "infestation",
+                "bugbite"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 248,
+                "atk": 8,
+                "spd": 252
+            },
+            "heldItem": "leftovers",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "dustox",
+            "level": 25,
+            "nature": "bold",
+            "ability": "shielddust",
+            "moveset": [
+                "protect",
+                "toxic",
+                "moonlight",
+                "bugbuzz"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "def": 252,
+                "spa": 4
+            },
+            "heldItem": "black_sludge",
+            "gimmicks": {
+                "tera": "bug"
+            }
+        },
+        {
+            "species": "sliggoo",
+            "level": 25,
+            "nature": "adamant",
+            "ability": "gooey",
+            "moveset": [
+                "curse",
+                "ironhead",
+                "heavyslam",
+                "flail"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 248,
+                "atk": 252,
+                "spd": 8
+            },
+            "heldItem": "eviolite",
+            "gimmicks": {
+                "tera": "steel"
+            },
+            "aspects": [
+                "hisuian"
+            ]
+        },
+        {
+            "species": "trapinch",
+            "level": 25,
+            "nature": "adamant",
+            "ability": "sheerforce",
+            "moveset": [
+                "bugbite",
+                "bulldoze",
+                "crunch",
+                "rockslide"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "spd": 4
+            },
+            "heldItem": "expert_belt",
+            "gimmicks": {
+                "tera": "ground"
+            }
+        },
+        {
+            "species": "scyther",
+            "level": 26,
+            "nature": "jolly",
+            "ability": "technician",
+            "moveset": [
+                "dualwingbeat",
+                "bugbite",
+                "quickattack",
+                "uturn"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 4,
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "life_orb",
+            "gimmicks": {
+                "tera": "bug"
+            }
+        }
+    ]
+}

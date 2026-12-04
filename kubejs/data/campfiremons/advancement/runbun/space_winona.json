@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "space_winona"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

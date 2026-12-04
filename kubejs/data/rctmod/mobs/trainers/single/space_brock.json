@@ -1,0 +1,30 @@
+{
+    "battleCooldownTicks": 10,
+    "biomeTagBlacklist": [
+        "is_void",
+        "is_underground",
+        "is_nether",
+        "is_end"
+    ],
+    "biomeTagWhitelist": [
+        "is_temperate",
+        "is_hills"
+    ],
+    "maxTrainerDefeats": 1,
+    "maxTrainerWins": 3,
+    "optional": false,
+    "requiredDefeats": [
+        []
+    ],
+    "series": [
+        "space"
+    ],
+    "signatureItem": "cobblemon:hard_rock",
+    "spawnWeightFactor": 0.25,
+    "type": "space",
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ]
+}

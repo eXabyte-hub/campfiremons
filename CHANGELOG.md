@@ -2,6 +2,26 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.69
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Run & Bun: two post-game series.** Finished Radical Red? Take on Space or Apocalypse: gym leaders, an Elite Four
+  and a Champion (two in Apocalypse), levels 13 to 100, with competitive teams and the Run & Bun battle AI, which plays
+  like a strong human player. Type `/series space` or `/series apocalypse` to start one: it's a fresh run, with your
+  level cap starting again at the series' first fight, so bring a new team. `/series freeroam` gives your main team
+  back (no level cap steps) and `/series radicalred` returns you to Radical Red. Switching never loses progress: your
+  stage, unlocks, quests, Radical Red and each series carry on where you left them. `/series` shows where you are.
+  The new **Run & Bun** chapter at the end of Gym Challenge explains it all and tracks every fight.
+- **CobbleCuisine.** Curries, sandwiches, salads, Poké Puffs, Malasadas, berry shakes and café drinks, made from
+  berries, Poké Beans (seeds come from short grass) and vanilla food. Eat them to make Pokémon of a type or egg group
+  spawn more, or Tera types, sizes, herds and alphas; to raise shiny odds, catch rates or EXP; Puffs and Malasadas raise
+  friendship and shakes raise EVs. Roast berries on a campfire for a snack. Its IV and Hidden Ability boosts are
+  switched off, since Bottle Caps and the Ability Patch do those jobs here. Its own chapter at the end of Mods & Gear
+  shows you how.
+- **Calling a thunderstorm now says so in chat.** It already worked in v0.1.68, but nothing told you: everyone now
+  sees who called the storm, and the thrower is told why when it can't be called (no rain, or a rod under cover).
+
 ## v0.1.68
 
 Already playing? Just press Play: the pack updates itself.

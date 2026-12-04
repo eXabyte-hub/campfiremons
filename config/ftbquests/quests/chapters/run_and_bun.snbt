@@ -1,0 +1,1072 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "run_and_bun"
+	group: "33ACE78A3A205CA0"
+	icon: {
+		id: "rctmod:trainer_card"
+	}
+	id: "15C2386C52A98C70"
+	images: [
+		{
+			height: 0.7d
+			id: "2EE3B15B177156B1"
+			image: "campfiremons:textures/quests/space_series.png"
+			rotation: 0.0d
+			width: 1.86d
+			x: 14.0d
+			y: -3.95d
+		}
+		{
+			height: 0.7d
+			id: "3B3240892C2CB834"
+			image: "campfiremons:textures/quests/apocalypse_series.png"
+			rotation: 0.0d
+			width: 3.29d
+			x: 13.15d
+			y: 4.1d
+		}
+		{
+			height: 1.2d
+			id: "2C1B6F1975FF7D4F"
+			image: "campfiremons:textures/quests/run_and_bun.png"
+			rotation: 0.0d
+			width: 6.1d
+			x: -1.2d
+			y: -3.2d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"534ACB982620E7AD"
+			]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "24F3C8C216D49CFF"
+			rewards: [{
+				id: "54954BCED488A01D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "19085A3735A81294"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"24F3C8C216D49CFF"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:porygon2"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1C6B3CFEF5D5F4EB"
+			optional: true
+			rewards: [{
+				id: "6B3D8F80AB5DF1E8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "31950D4609E30BE1"
+				type: "checkmark"
+			}]
+			x: -3.2d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"24F3C8C216D49CFF"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "7ABC74E1A5482A77"
+			optional: true
+			rewards: [{
+				id: "3AECE5E6230DE77F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "420543F3DF70842C"
+				type: "checkmark"
+			}]
+			x: -3.2d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"24F3C8C216D49CFF"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:sudowoodo"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "40D2B9A898F6D244"
+			rewards: [{
+				id: "365E42ADCB752CF5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_brock"
+				criterion: ""
+				id: "30F37582423D3B15"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"40D2B9A898F6D244"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:trevenant"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "66B7A50E3FCFF34F"
+			rewards: [{
+				id: "48A8073266189EF9"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_erika"
+				criterion: ""
+				id: "6F12CA166807D8C9"
+				type: "advancement"
+			}]
+			x: 4.9d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"66B7A50E3FCFF34F"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:starmie"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4AB9E02FE4FF51C3"
+			rewards: [{
+				id: "15150A09C4469D83"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_misty"
+				criterion: ""
+				id: "477538ADDD86A4AD"
+				type: "advancement"
+			}]
+			x: 6.6d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"4AB9E02FE4FF51C3"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:kangaskhan"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "245DAAFBB60A8DEA"
+			rewards: [{
+				id: "332373389584EE8F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_cheren"
+				criterion: ""
+				id: "542E9B3BD648DFE6"
+				type: "advancement"
+			}]
+			x: 8.3d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"245DAAFBB60A8DEA"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:beedrill"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "60E2FE7BAC5C54EE"
+			rewards: [{
+				id: "4E99D65ACFD12584"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_bugsy"
+				criterion: ""
+				id: "657536BA20104DAB"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"60E2FE7BAC5C54EE"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:typhlosion"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "588A392A4BBB4FD9"
+			rewards: [{
+				id: "7EFECCC38BECAE94"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_flannery"
+				criterion: ""
+				id: "2236F7B820BC765B"
+				type: "advancement"
+			}]
+			x: 11.7d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"588A392A4BBB4FD9"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gardevoir"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "485BA41843403E0F"
+			rewards: [{
+				id: "7B7EE403BEFBB1EF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_olympia"
+				criterion: ""
+				id: "3C3E5FE12A0B39F5"
+				type: "advancement"
+			}]
+			x: 13.4d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"485BA41843403E0F"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:salamence"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2903798399BCAF83"
+			rewards: [{
+				id: "7B594D2CD8842C1A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_winona"
+				criterion: ""
+				id: "6886308138A0FAA9"
+				type: "advancement"
+			}]
+			x: 15.1d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"2903798399BCAF83"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:metagross"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6EB158092D560FEC"
+			rewards: [
+				{
+					id: "59258BFB4BFBD099"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "2B9C8A3426F37993"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_steven"
+				criterion: ""
+				id: "53409623AB16EA6C"
+				type: "advancement"
+			}]
+			x: 16.8d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"6EB158092D560FEC"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gengar"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5D75E1A06D275C83"
+			rewards: [
+				{
+					id: "5787665FC34A4ED3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "6824075DFBEBA71A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_pheobe"
+				criterion: ""
+				id: "7650DEE6962AD66B"
+				type: "advancement"
+			}]
+			x: 18.5d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"5D75E1A06D275C83"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:venusaur"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5F5F5F2A9661D176"
+			rewards: [
+				{
+					id: "5C8DB7425E8FE6D4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "56C8437119FA572D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_janine"
+				criterion: ""
+				id: "2A3BEFE317C30552"
+				type: "advancement"
+			}]
+			x: 20.2d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"5F5F5F2A9661D176"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mawile"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "47C64FC56C3B3BD4"
+			rewards: [
+				{
+					id: "639CC06A44377B16"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "4C31A8FCD73D9E3F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_giovanni"
+				criterion: ""
+				id: "472E653319AF8825"
+				type: "advancement"
+			}]
+			x: 21.9d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"47C64FC56C3B3BD4"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:rayquaza"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "178B0A11B817B16B"
+			rewards: [
+				{
+					id: "235C7F29CF4E4FD6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					command: "/cobbledollars give @s 5000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "7134E52881548558"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [{
+				advancement: "campfiremons:runbun/space_champion_astro"
+				criterion: ""
+				id: "3A8FA5A493BEA7EF"
+				type: "advancement"
+			}]
+			x: 23.6d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"24F3C8C216D49CFF"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:cramorant"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "41195789E1957363"
+			rewards: [{
+				id: "29D707724E9B2467"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_falkner"
+				criterion: ""
+				id: "14CC575D7231C566"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"41195789E1957363"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:scyther"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "34894B95996F9513"
+			rewards: [{
+				id: "1C177064A0D9DEF5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_viola"
+				criterion: ""
+				id: "49B19A67A6F8E343"
+				type: "advancement"
+			}]
+			x: 4.9d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"34894B95996F9513"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:houndstone"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6DC885F50E68E528"
+			rewards: [{
+				id: "6C7E1D782819E31E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_morty"
+				criterion: ""
+				id: "4DAA8CE4BD09B75F"
+				type: "advancement"
+			}]
+			x: 6.6d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"6DC885F50E68E528"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:solrock"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "165AB74A44D2A201"
+			rewards: [{
+				id: "175402D8A8DB6D26"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_sabrina"
+				criterion: ""
+				id: "24075768CF82D639"
+				type: "advancement"
+			}]
+			x: 8.3d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"165AB74A44D2A201"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:weavile"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "408E8B14E1FD00D5"
+			rewards: [{
+				id: "3BF04AEF1AE37F8C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_grimsley"
+				criterion: ""
+				id: "5E4C00F678D68175"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"408E8B14E1FD00D5"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:sceptile"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6DC6978D074F4301"
+			rewards: [{
+				id: "6B8C9BA9E124E585"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_milo"
+				criterion: ""
+				id: "4A6559A0B9C8A3BA"
+				type: "advancement"
+			}]
+			x: 11.7d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"6DC6978D074F4301"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:fluttermane"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7DCB8F5CE863ADB0"
+			rewards: [{
+				id: "77F39507FD0954EB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_valerie"
+				criterion: ""
+				id: "57626EF276AAF782"
+				type: "advancement"
+			}]
+			x: 13.4d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"7DCB8F5CE863ADB0"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:lucario"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4A752F463F7B976B"
+			rewards: [{
+				id: "6F313BAD37C6A65E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_maylene"
+				criterion: ""
+				id: "539C990290C47B5F"
+				type: "advancement"
+			}]
+			x: 15.1d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"4A752F463F7B976B"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:kyurem"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "364C6F642C06E375"
+			rewards: [
+				{
+					id: "7A2F7DD9B7DCBAB9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "2B944E6280387AE5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_glacia"
+				criterion: ""
+				id: "1FCAB5DB19392AB6"
+				type: "advancement"
+			}]
+			x: 16.8d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"364C6F642C06E375"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:latios"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "37A7F02C4CD032EC"
+			rewards: [
+				{
+					id: "4C86D0BF08CF8900"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "7BFF3D065E35DE61"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_drake"
+				criterion: ""
+				id: "6F6499BE5A10E616"
+				type: "advancement"
+			}]
+			x: 18.5d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"37A7F02C4CD032EC"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:kingdra"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7B3A0CC7F04744E5"
+			rewards: [
+				{
+					id: "28E3CE8814828409"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "2FC70B01E7F20CAA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_wallace"
+				criterion: ""
+				id: "4E47461097817318"
+				type: "advancement"
+			}]
+			x: 20.2d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"7B3A0CC7F04744E5"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:miraidon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1039CFE858172CD5"
+			rewards: [
+				{
+					id: "3453526AD720E684"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "6453EAD208C333CE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_wattson"
+				criterion: ""
+				id: "2702F661259CDE5D"
+				type: "advancement"
+			}]
+			x: 21.9d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"1039CFE858172CD5"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:latios"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "14EA1B653CF04EE3"
+			rewards: [
+				{
+					id: "636C6A8BBA3E49CD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					command: "/cobbledollars give @s 5000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "46025D658F77D6C7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_champion_red"
+				criterion: ""
+				id: "5C62D7DBA1FFEA3B"
+				type: "advancement"
+			}]
+			x: 23.6d
+			y: 1.7d
+		}
+		{
+			dependencies: [
+				"1039CFE858172CD5"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mewtwo"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "71EAD3E691D2BA14"
+			rewards: [
+				{
+					id: "1DFB894B6609D208"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					command: "/cobbledollars give @s 5000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "1D21F76B30A8CBB3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [{
+				advancement: "campfiremons:runbun/apocalypse_greta"
+				criterion: ""
+				id: "37ACC406A85DC568"
+				type: "advancement"
+			}]
+			x: 23.6d
+			y: 3.5d
+		}
+	]
+}

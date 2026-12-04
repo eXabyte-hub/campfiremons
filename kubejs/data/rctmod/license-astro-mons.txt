@@ -1,0 +1,41 @@
+The space_* and apocalypse_* trainers (trainers/, mobs/trainers/single/), series/space.json,
+series/apocalypse.json and trainer_types/space.json are from "Cobblemon: Run & Bun Trainer DP" 2.1 by JHooten
+(https://modrinth.com/datapack/astro-mons-trainer-dp), and their skins (assets/rctmod/textures/trainers/single/) from
+"Astro-Mons ResourcePack" 1.0-beta by JHooten (https://modrinth.com/resourcepack/astro-mons-resourcepack). Both are
+released under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The files the data pack also carries that aren't here, and why, are listed in tools/import_astro_trainers.py, which
+writes these. Everything else is as the packs ship it, apart from the fixes below.
+
+Changed in these copies: every fight's spawn file and both series require the Radical Red series completed ("requiredSeries": [["radicalred"]]), and these teams' forms, held items and moves, which the data pack gives in a form RCT or Cobblemon don't read:
+- apocalypse_champion_red: arcanine form hisuian -> aspects hisuian; latios item mega_showdown:souldew -> mega_showdown:soul_dew
+- apocalypse_drake: goodra aspect hisuian -> aspects hisuian
+- apocalypse_greta: ragingbolt item booster_energy -> mega_showdown:booster_energy
+- apocalypse_maylene: greattusk item booster_energy -> mega_showdown:booster_energy
+- apocalypse_milo: ogerpon item cornerstone_mask -> mega_showdown:cornerstone_mask; electrode aspect hisuian -> aspects hisuian
+- apocalypse_sabrina: indeedee aspect female -> aspects female
+- apocalypse_valerie: fluttermane item booster_energy -> mega_showdown:booster_energy
+- apocalypse_viola: sliggoo aspect hisuian -> aspects hisuian
+- apocalypse_wallace: kyogre item mega_showdown:blueorb -> mega_showdown:blue_orb; ironbundle item booster_energy -> mega_showdown:booster_energy
+- apocalypse_wattson: genesect item chill_drive -> mega_showdown:chill_drive; manectric item mega_showdown:manectrite -> mega_showdown:manectite
+- space_champion_astro: deoxys form attack -> aspects attack-forme; palkia item lustrous_orb -> mega_showdown:lustrous_orb; palkia move scaleshoot -> scaleshot
+- space_cheren: zoroark aspect hisuian -> aspects hisuian
+- space_flannery: lilligant aspect hisuian -> aspects hisuian
+- space_giovanni: landorus aspect therian-forme -> aspects therian-forme; kommoo move scaleshoot -> scaleshot
+- space_janine: ironmoth item booster_energy -> mega_showdown:booster_energy
+- space_olympia: latios item soul_dew -> mega_showdown:soul_dew
+- space_pheobe: name Elite 4 Pheobe -> Elite 4 Phoebe; fluttermane item booster_energy -> mega_showdown:booster_energy
+- space_winona: shaymin aspect sky-forme -> aspects sky-forme

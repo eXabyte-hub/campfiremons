@@ -1,0 +1,189 @@
+{
+    "name": "Winona",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "aerodactyl",
+            "level": 68,
+            "nature": "jolly",
+            "ability": "unnerve",
+            "moveset": [
+                "dualwingbeat",
+                "stoneedge",
+                "earthquake",
+                "aquatail"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_band",
+            "gimmicks": {
+                "tera": "rock"
+            }
+        },
+        {
+            "species": "celesteela",
+            "level": 69,
+            "nature": "quiet",
+            "ability": "beastboost",
+            "moveset": [
+                "heavyslam",
+                "flamethrower",
+                "airslash",
+                "earthquake"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 4,
+                "spa": 252
+            },
+            "heldItem": "assault_vest",
+            "gimmicks": {
+                "tera": "ground"
+            }
+        },
+        {
+            "species": "dragapult",
+            "level": 70,
+            "nature": "hasty",
+            "ability": "clearbody",
+            "moveset": [
+                "dragondarts",
+                "dracometeor",
+                "shadowball",
+                "uturn"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spa": 4,
+                "spe": 252
+            },
+            "heldItem": "dragon_fang",
+            "gimmicks": {
+                "tera": "dragon"
+            }
+        },
+        {
+            "species": "lugia",
+            "level": 69,
+            "nature": "bold",
+            "ability": "multiscale",
+            "moveset": [
+                "calmmind",
+                "recover",
+                "aeroblast",
+                "earthpower"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 248,
+                "def": 252,
+                "spa": 8
+            },
+            "heldItem": "weakness_policy",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "shaymin",
+            "level": 68,
+            "nature": "timid",
+            "ability": "serenegrace",
+            "moveset": [
+                "airslash",
+                "seedflare",
+                "earthpower",
+                "dazzlinggleam"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "steel"
+            },
+            "aspects": [
+                "sky-forme"
+            ]
+        },
+        {
+            "species": "salamence",
+            "level": 70,
+            "nature": "adamant",
+            "ability": "intimidate",
+            "moveset": [
+                "dragondance",
+                "doubleedge",
+                "earthquake",
+                "roost"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:salamencite",
+            "gimmicks": {
+                "tera": "dragon"
+            }
+        }
+    ]
+}

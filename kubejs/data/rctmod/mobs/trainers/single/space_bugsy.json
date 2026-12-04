@@ -1,0 +1,33 @@
+{
+    "battleCooldownTicks": 10,
+    "biomeTagBlacklist": [
+        "is_void",
+        "is_underground",
+        "is_nether",
+        "is_end"
+    ],
+    "biomeTagWhitelist": [
+        "is_forest",
+        "is_swamp",
+        "is_jungle"
+    ],
+    "maxTrainerDefeats": 1,
+    "maxTrainerWins": 3,
+    "optional": false,
+    "requiredDefeats": [
+        [
+            "space_cheren"
+        ]
+    ],
+    "series": [
+        "space"
+    ],
+    "signatureItem": "cobblemon:silver_powder",
+    "spawnWeightFactor": 0.25,
+    "type": "space",
+    "requiredSeries": [
+        [
+            "radicalred"
+        ]
+    ]
+}

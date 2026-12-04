@@ -1,0 +1,188 @@
+{
+    "name": "Olympia",
+    "ai": {
+        "type": "rct",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_DOUBLES",
+    "team": [
+        {
+            "species": "indeedee",
+            "gender": "FEMALE",
+            "level": 63,
+            "nature": "timid",
+            "ability": "psychicsurge",
+            "moveset": [
+                "expandingforce",
+                "dazzlinggleam",
+                "hypervoice",
+                "fakeout"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "terrain_extender",
+            "gimmicks": {
+                "tera": "psychic"
+            }
+        },
+        {
+            "species": "sneasler",
+            "level": 63,
+            "nature": "adamant",
+            "ability": "unburden",
+            "moveset": [
+                "acrobatics",
+                "closecombat",
+                "direclaw",
+                "throatchop"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "psychic_seed",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        },
+        {
+            "species": "armarouge",
+            "gender": "FEMALE",
+            "level": 63,
+            "nature": "modest",
+            "ability": "weakarmor",
+            "moveset": [
+                "expandingforce",
+                "armorcannon",
+                "energyball",
+                "scorchingsands"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "ground"
+            }
+        },
+        {
+            "species": "metagross",
+            "level": 64,
+            "nature": "adamant",
+            "ability": "clearbody",
+            "moveset": [
+                "psychicfangs",
+                "meteormash",
+                "bulletpunch",
+                "knockoff"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "spd": 4
+            },
+            "heldItem": "assault_vest",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "latios",
+            "level": 63,
+            "nature": "timid",
+            "ability": "levitate",
+            "moveset": [
+                "dragonpulse",
+                "aurasphere",
+                "icebeam",
+                "lusterpurge"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:soul_dew",
+            "gimmicks": {
+                "tera": "steel"
+            }
+        },
+        {
+            "species": "gardevoir",
+            "level": 65,
+            "nature": "timid",
+            "ability": "synchronize",
+            "moveset": [
+                "calmmind",
+                "hypervoice",
+                "thunderbolt",
+                "psyshock"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:gardevoirite",
+            "gimmicks": {
+                "tera": "psychic"
+            }
+        }
+    ]
+}

@@ -1,0 +1,190 @@
+{
+    "name": "Flannery",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_DOUBLES",
+    "team": [
+        {
+            "species": "charizard",
+            "gender": "MALE",
+            "level": 60,
+            "nature": "timid",
+            "ability": "blaze",
+            "moveset": [
+                "hurricane",
+                "heatwave",
+                "solarbeam",
+                "dragonpulse"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:charizardite_y",
+            "gimmicks": {
+                "tera": "fire"
+            }
+        },
+        {
+            "species": "lilligant",
+            "level": 59,
+            "nature": "adamant",
+            "ability": "chlorophyll",
+            "moveset": [
+                "victorydance",
+                "sleeppowder",
+                "closecombat",
+                "solarblade"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "wide_lens",
+            "gimmicks": {
+                "tera": "fighting"
+            },
+            "aspects": [
+                "hisuian"
+            ]
+        },
+        {
+            "species": "walkingwake",
+            "level": 60,
+            "nature": "timid",
+            "ability": "protosynthesis",
+            "moveset": [
+                "hydrosteam",
+                "flamethrower",
+                "dragonpulse",
+                "sunnyday"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "life_orb",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "cinderace",
+            "level": 59,
+            "nature": "jolly",
+            "ability": "libero",
+            "moveset": [
+                "acrobatics",
+                "highjumpkick",
+                "pyroball",
+                "trailblaze"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "flying_gem",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        },
+        {
+            "species": "typhlosion",
+            "gender": "FEMALE",
+            "level": 60,
+            "nature": "modest",
+            "ability": "flashfire",
+            "moveset": [
+                "eruption",
+                "eruption",
+                "eruption",
+                "eruption"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_scarf",
+            "gimmicks": {
+                "tera": "fire"
+            }
+        },
+        {
+            "species": "incineroar",
+            "gender": "MALE",
+            "level": 59,
+            "nature": "adamant",
+            "ability": "intimidate",
+            "moveset": [
+                "fakeout",
+                "darkestlariat",
+                "flareblitz",
+                "knockoff"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252
+            },
+            "heldItem": "assault_vest",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        }
+    ]
+}

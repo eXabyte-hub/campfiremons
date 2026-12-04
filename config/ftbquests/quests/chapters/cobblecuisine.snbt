@@ -1,0 +1,343 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cobblecuisine"
+	group: "505FA8BFD14418AE"
+	icon: {
+		id: "cobblecuisine:mild_honey_curry"
+	}
+	id: "2765C42656B69A3A"
+	images: [
+		{
+			height: 0.7d
+			id: "5C89BCD77866942B"
+			image: "campfiremons:textures/quests/cuisine_setup.png"
+			rotation: 0.0d
+			width: 4.57d
+			x: 5.3d
+			y: -3.75d
+		}
+		{
+			height: 0.7d
+			id: "5788946C193E472A"
+			image: "campfiremons:textures/quests/cuisine_meals.png"
+			rotation: 0.0d
+			width: 2.08d
+			x: 6.15d
+			y: -1.15d
+		}
+		{
+			height: 0.7d
+			id: "577EB3FC138BBF6C"
+			image: "campfiremons:textures/quests/cuisine_pokemon.png"
+			rotation: 0.0d
+			width: 5.68d
+			x: 6.15d
+			y: 1.45d
+		}
+		{
+			height: 1.4d
+			id: "5BB8569FE11A6C3C"
+			image: "campfiremons:textures/quests/cobblecuisine.png"
+			rotation: 0.0d
+			width: 9.31d
+			x: 2.8d
+			y: -5.2d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cobblecuisine:mild_honey_curry"
+			}
+			id: "78FEDBDF31967827"
+			rewards: [{
+				id: "3BBC2FE58DE2183B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "437E66F8E510D028"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:campfire_pot_red"
+			}
+			id: "1895FA3AA3FCF7BA"
+			optional: true
+			rewards: [{
+				id: "1137E978DF49B18C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "6630CBD3C04EE9BF"
+				type: "checkmark"
+			}]
+			x: 3.6d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:bean_seeds"
+			}
+			id: "4F0683DA77A58906"
+			optional: true
+			rewards: [{
+				id: "2E8D19697C8748CC"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "2161F79ADFFE0E06"
+				item: {
+					count: 1
+					id: "cobblecuisine:bean_seeds"
+				}
+				type: "item"
+			}]
+			x: 5.3d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:mixer_red"
+			}
+			id: "2983E40FFC655FD9"
+			optional: true
+			rewards: [{
+				id: "272F06C73FEEFE68"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "262D3B2294C5DB5E"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:roasted_oran_berry"
+			}
+			id: "5F3516FA71F0FE1C"
+			optional: true
+			rewards: [{
+				id: "74CECC551A871AFE"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "3F61FAC801EFA7E0"
+				item: {
+					count: 1
+					id: "cobblecuisine:roasted_oran_berry"
+				}
+				type: "item"
+			}]
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:mild_honey_curry"
+			}
+			id: "2762CAC596B47139"
+			optional: true
+			rewards: [{
+				id: "780465ACD57F2876"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "2700CA22E4E2E9D7"
+				type: "checkmark"
+			}]
+			x: 5.3d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:sweet_jam_sandwich"
+			}
+			id: "1575B5401A0C0310"
+			optional: true
+			rewards: [{
+				id: "2CF2B2913B980699"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "39B94800D77CEC07"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:mixed_vegetable_salad"
+			}
+			id: "389D2FEEBFD565E8"
+			optional: true
+			rewards: [{
+				id: "38AB422E80E5BE9E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "58D030CE9EF09440"
+				type: "checkmark"
+			}]
+			x: 8.7d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:sweet_pokepuff"
+			}
+			id: "18FA5B620301CAA0"
+			optional: true
+			rewards: [{
+				id: "3EAC4871C1B85D17"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "3A48114338C41D09"
+				type: "checkmark"
+			}]
+			x: 3.6d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:sweet_malasada"
+			}
+			id: "757FDA7EBC519825"
+			optional: true
+			rewards: [{
+				id: "17856D4BDAC0A491"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "7E5FAF89DA5C82F4"
+				type: "checkmark"
+			}]
+			x: 5.3d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:low_red_shake"
+			}
+			id: "648FB2EA326A3AF8"
+			optional: true
+			rewards: [{
+				id: "3E60C4482141579E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "6B2FC4D20E7D72E7"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"78FEDBDF31967827"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblecuisine:coffee"
+			}
+			id: "21B288A57D6D9353"
+			optional: true
+			rewards: [{
+				id: "20C38871C0F0FE5E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "694079E4CAB36DE9"
+				type: "checkmark"
+			}]
+			x: 8.7d
+			y: 2.6d
+		}
+	]
+}

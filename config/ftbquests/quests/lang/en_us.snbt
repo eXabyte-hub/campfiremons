@@ -1,4 +1,6 @@
 {
+	chapter.15C2386C52A98C70.title: "Run \\& Bun"
+	chapter.2765C42656B69A3A.title: "CobbleCuisine"
 	chapter.240C5E409595021A.title: "Stage 0: Boulder Badge"
 	chapter.2C1030E5DDF79236.title: "Pasture Jobs"
 	chapter.08801FD49944AA45.title: "Stage 2: Thunder Badge"
@@ -461,6 +463,364 @@
 	image.765D79096A4A8813.title: "&d&lStellar&r &7(Terastal only)\\nA Stellar Tera Pokémon keeps its own types when hit.\\nThe first move of each type it uses gets a one-time power boost.\\nIts Tera Blast is super effective on Terastallized Pokémon.\\n&8Click for its Bulbapedia page"
 	image.7BE214D5C683803B.title: "&9&lDragon type\\n&7Attacking:\\n&a  Strong against:&r Dragon\\n&c  Weak against:&r Steel &8(no effect on Fairy)&r\\n&7Defending:\\n&c  Weak to:&r Ice, Dragon, Fairy\\n&a  Resists:&r Fire, Water, Electric, Grass\\n&8Click for its Bulbapedia page"
 	image.7F7C480F438A415F.title: "&4&lFighting type\\n&7Attacking:\\n&a  Strong against:&r Normal, Ice, Rock, Dark, Steel\\n&c  Weak against:&r Poison, Flying, Psychic, Bug, Fairy &8(no effect on Ghost)&r\\n&7Defending:\\n&c  Weak to:&r Flying, Psychic, Fairy\\n&a  Resists:&r Bug, Rock, Dark\\n&8Click for its Bulbapedia page"
+	quest.24F3C8C216D49CFF.title: "Run \\& Bun"
+	quest.24F3C8C216D49CFF.quest_subtitle: "Post-game: two new journeys"
+	quest.24F3C8C216D49CFF.quest_desc: [
+		"Finished Radical Red? Two harder journeys wait: &eSpace&r, from Brock to Champion Astro, and &eApocalypse&r, from Falkner to Champions Red and Greta. Gym leaders, an Elite Four and a Champion each, levels 13 to 100."
+		""
+		"Their trainers have competitive teams, some fight double battles, and all of them use the &eRun \\& Bun AI&r: they play like a strong human player."
+		""
+		"&eStarting one:&r type &e/series space&r or &e/series apocalypse&r. It's a fresh run: your level cap starts again at 15 and rises with each fight you win, so build a new team. Trainers won't battle a team above your cap, and Pokémon above it gain no EXP."
+		""
+		"Switching never loses progress: your stage and everything it unlocked, your quests, Radical Red, and each series carry on where you left them. &e/series&r on its own shows where you are."
+		""
+		"The fights turn up in the wild like key fights: one at a time, in order, each once you've beaten the one before. Each quest below says where."
+	]
+	quest.1C6B3CFEF5D5F4EB.title: "The Run \\& Bun AI"
+	quest.1C6B3CFEF5D5F4EB.quest_subtitle: "How they battle"
+	quest.1C6B3CFEF5D5F4EB.quest_desc: [
+		"Based on the Pokémon Run \\& Bun romhack's battle AI:"
+		""
+		"- It scores every move and switch on damage, type matchups and speed, and goes for one-hit and two-hit KOs."
+		"- It switches out of bad matchups, into faster counters and safe pivots."
+		"- It keeps track of Stealth Rock, Spikes, weather and Trick Room, and sets up Tailwind or Trick Room itself."
+		"- It Mega Evolves straight away and makes full use of held items. No Z-Moves, Dynamax or Terastallizing."
+		""
+		"Expect hazards, setup, focus sashes and smart switching. Scout teams, bring answers, and don't be afraid to switch."
+	]
+	quest.7ABC74E1A5482A77.title: "A Break From the Run"
+	quest.7ABC74E1A5482A77.quest_subtitle: "Your main team again"
+	quest.7ABC74E1A5482A77.quest_desc: [
+		"Want your old team back for a while? Type &e/series freeroam&r: no level cap steps (it's 100), so your main team can battle anyone. Your Space and Apocalypse progress is kept: &e/series space&r or &e/series apocalypse&r carries on where you left off, and &e/series radicalred&r takes you back to Radical Red."
+	]
+	quest.40D2B9A898F6D244.title: "Brock"
+	quest.40D2B9A898F6D244.quest_subtitle: "Space · Lv 15"
+	quest.40D2B9A898F6D244.quest_desc: [
+		"4 Pokémon, Lv 13 to 15, a single battle. Ace: Sudowoodo."
+		""
+		"While this is your next fight, your level cap is 15."
+		""
+		"Turns up in temperate biomes or hills."
+	]
+	quest.66B7A50E3FCFF34F.title: "Erika"
+	quest.66B7A50E3FCFF34F.quest_subtitle: "Space · Lv 26"
+	quest.66B7A50E3FCFF34F.quest_desc: [
+		"5 Pokémon, Lv 24 to 26, a single battle. Ace: Trevenant."
+		""
+		"While this is your next fight, your level cap is 26."
+		""
+		"Turns up in flower fields or savannas, once you've beaten Brock."
+	]
+	quest.4AB9E02FE4FF51C3.title: "Misty"
+	quest.4AB9E02FE4FF51C3.quest_subtitle: "Space · Lv 35"
+	quest.4AB9E02FE4FF51C3.quest_desc: [
+		"4 Pokémon, Lv 32 to 35, a single battle. Ace: Starmie."
+		""
+		"While this is your next fight, your level cap is 35."
+		""
+		"Turns up in tropical islands, coasts or lakes and rivers, once you've beaten Erika."
+	]
+	quest.245DAAFBB60A8DEA.title: "Cheren"
+	quest.245DAAFBB60A8DEA.quest_subtitle: "Space · Lv 44"
+	quest.245DAAFBB60A8DEA.quest_desc: [
+		"6 Pokémon, Lv 40 to 44, a single battle. Ace: Kangaskhan."
+		""
+		"While this is your next fight, your level cap is 44."
+		""
+		"Turns up in grasslands or beaches, once you've beaten Misty."
+	]
+	quest.60E2FE7BAC5C54EE.title: "Bugsy"
+	quest.60E2FE7BAC5C54EE.quest_subtitle: "Space · Lv 51"
+	quest.60E2FE7BAC5C54EE.quest_desc: [
+		"6 Pokémon, Lv 49 to 51, a single battle. Ace: Beedrill."
+		""
+		"While this is your next fight, your level cap is 51."
+		""
+		"Turns up in forests, swamps or jungles, once you've beaten Cheren."
+	]
+	quest.588A392A4BBB4FD9.title: "Flannery"
+	quest.588A392A4BBB4FD9.quest_subtitle: "Space · Lv 60"
+	quest.588A392A4BBB4FD9.quest_desc: [
+		"6 Pokémon, Lv 59 to 60, a double battle. Ace: Typhlosion."
+		""
+		"While this is your next fight, your level cap is 60."
+		""
+		"Turns up in savannas, deserts or badlands, once you've beaten Bugsy."
+	]
+	quest.485BA41843403E0F.title: "Olympia"
+	quest.485BA41843403E0F.quest_subtitle: "Space · Lv 65"
+	quest.485BA41843403E0F.quest_desc: [
+		"6 Pokémon, Lv 63 to 65, a double battle. Ace: Gardevoir."
+		""
+		"While this is your next fight, your level cap is 65."
+		""
+		"Turns up in swamps, mushroom fields or warm oceans, once you've beaten Flannery."
+	]
+	quest.2903798399BCAF83.title: "Winona"
+	quest.2903798399BCAF83.quest_subtitle: "Space · Lv 70"
+	quest.2903798399BCAF83.quest_desc: [
+		"6 Pokémon, Lv 68 to 70, a single battle. Ace: Salamence."
+		""
+		"While this is your next fight, your level cap is 70."
+		""
+		"Turns up in hills, highlands or mountains, once you've beaten Olympia."
+	]
+	reward.2B9C8A3426F37993.title: "1,500 CobbleDollars"
+	quest.6EB158092D560FEC.title: "Elite Four Steven"
+	quest.6EB158092D560FEC.quest_subtitle: "Space · Lv 75"
+	quest.6EB158092D560FEC.quest_desc: [
+		"6 Pokémon, Lv 72 to 75, a double battle. Ace: Metagross."
+		""
+		"While this is your next fight, your level cap is 75."
+		""
+		"Turns up in basalt deltas, deserts, hills or volcanic biomes, once you've beaten Winona."
+	]
+	reward.6824075DFBEBA71A.title: "1,500 CobbleDollars"
+	quest.5D75E1A06D275C83.title: "Elite Four Phoebe"
+	quest.5D75E1A06D275C83.quest_subtitle: "Space · Lv 80"
+	quest.5D75E1A06D275C83.quest_desc: [
+		"6 Pokémon, Lv 78 to 80, a single battle. Ace: Gengar."
+		""
+		"While this is your next fight, your level cap is 80."
+		""
+		"Turns up in spooky biomes, Nether deserts or dense forests, once you've beaten Elite Four Steven."
+	]
+	reward.56C8437119FA572D.title: "1,500 CobbleDollars"
+	quest.5F5F5F2A9661D176.title: "Elite Four Janine"
+	quest.5F5F5F2A9661D176.quest_subtitle: "Space · Lv 85"
+	quest.5F5F5F2A9661D176.quest_desc: [
+		"6 Pokémon, Lv 83 to 85, a single battle. Ace: Venusaur."
+		""
+		"While this is your next fight, your level cap is 85."
+		""
+		"Turns up in swamps, mushroom fields, forests or jungles, once you've beaten Elite Four Phoebe."
+	]
+	reward.4C31A8FCD73D9E3F.title: "1,500 CobbleDollars"
+	quest.47C64FC56C3B3BD4.title: "Elite Four Giovanni"
+	quest.47C64FC56C3B3BD4.quest_subtitle: "Space · Lv 90"
+	quest.47C64FC56C3B3BD4.quest_desc: [
+		"6 Pokémon, Lv 88 to 90, a double battle. Ace: Mawile."
+		""
+		"While this is your next fight, your level cap is 90."
+		""
+		"Turns up in the Deep Dark, the Nether, badlands or islands, once you've beaten Elite Four Janine."
+	]
+	reward.7134E52881548558.title: "5,000 CobbleDollars"
+	quest.178B0A11B817B16B.title: "Champion Astro"
+	quest.178B0A11B817B16B.quest_subtitle: "Space · Lv 100"
+	quest.178B0A11B817B16B.quest_desc: [
+		"6 Pokémon, Lv 100, a single battle. Ace: Rayquaza."
+		""
+		"While this is your next fight, your level cap is 100."
+		""
+		"Turns up in peaks or mountains, once you've beaten Elite Four Giovanni."
+	]
+	quest.41195789E1957363.title: "Falkner"
+	quest.41195789E1957363.quest_subtitle: "Apocalypse · Lv 15"
+	quest.41195789E1957363.quest_desc: [
+		"4 Pokémon, Lv 14 to 15, a single battle. Ace: Cramorant."
+		""
+		"While this is your next fight, your level cap is 15."
+		""
+		"Turns up in temperate biomes, beaches or coasts."
+	]
+	quest.34894B95996F9513.title: "Viola"
+	quest.34894B95996F9513.quest_subtitle: "Apocalypse · Lv 26"
+	quest.34894B95996F9513.quest_desc: [
+		"5 Pokémon, Lv 24 to 26, a single battle. Ace: Scyther."
+		""
+		"While this is your next fight, your level cap is 26."
+		""
+		"Turns up in temperate biomes, swamps or jungles, once you've beaten Falkner."
+	]
+	quest.6DC885F50E68E528.title: "Morty"
+	quest.6DC885F50E68E528.quest_subtitle: "Apocalypse · Lv 35"
+	quest.6DC885F50E68E528.quest_desc: [
+		"5 Pokémon, Lv 34 to 35, a single battle. Ace: Houndstone."
+		""
+		"While this is your next fight, your level cap is 35."
+		""
+		"Turns up in spooky biomes, swamps or highlands, once you've beaten Viola."
+	]
+	quest.165AB74A44D2A201.title: "Sabrina"
+	quest.165AB74A44D2A201.quest_subtitle: "Apocalypse · Lv 44"
+	quest.165AB74A44D2A201.quest_desc: [
+		"6 Pokémon, Lv 42 to 44, a single battle. Ace: Solrock."
+		""
+		"While this is your next fight, your level cap is 44."
+		""
+		"Turns up in magical biomes or flower fields, once you've beaten Morty."
+	]
+	quest.408E8B14E1FD00D5.title: "Grimsley"
+	quest.408E8B14E1FD00D5.quest_subtitle: "Apocalypse · Lv 60"
+	quest.408E8B14E1FD00D5.quest_desc: [
+		"6 Pokémon, Lv 58 to 60, a double battle. Ace: Weavile."
+		""
+		"While this is your next fight, your level cap is 60."
+		""
+		"Turns up in magical biomes, dripstone caves, lush caves or caves, once you've beaten Sabrina."
+	]
+	quest.6DC6978D074F4301.title: "Milo"
+	quest.6DC6978D074F4301.quest_subtitle: "Apocalypse · Lv 51"
+	quest.6DC6978D074F4301.quest_desc: [
+		"6 Pokémon, Lv 49 to 51, a single battle. Ace: Sceptile."
+		""
+		"While this is your next fight, your level cap is 51."
+		""
+		"Turns up in forests, flower fields or jungles, once you've beaten Grimsley."
+	]
+	quest.7DCB8F5CE863ADB0.title: "Valerie"
+	quest.7DCB8F5CE863ADB0.quest_subtitle: "Apocalypse · Lv 65"
+	quest.7DCB8F5CE863ADB0.quest_desc: [
+		"6 Pokémon, Lv 64 to 65, a single battle. Ace: Flutter Mane."
+		""
+		"While this is your next fight, your level cap is 65."
+		""
+		"Turns up in magical biomes, hills or plains, once you've beaten Milo."
+	]
+	quest.4A752F463F7B976B.title: "Maylene"
+	quest.4A752F463F7B976B.quest_subtitle: "Apocalypse · Lv 71"
+	quest.4A752F463F7B976B.quest_desc: [
+		"6 Pokémon, Lv 69 to 71, a single battle. Ace: Lucario."
+		""
+		"While this is your next fight, your level cap is 71."
+		""
+		"Turns up in badlands, beaches or highlands, once you've beaten Valerie."
+	]
+	reward.2B944E6280387AE5.title: "1,500 CobbleDollars"
+	quest.364C6F642C06E375.title: "Elite Four Glacia"
+	quest.364C6F642C06E375.quest_subtitle: "Apocalypse · Lv 75"
+	quest.364C6F642C06E375.quest_desc: [
+		"6 Pokémon, Lv 74 to 75, a double battle. Ace: Kyurem."
+		""
+		"While this is your next fight, your level cap is 75."
+		""
+		"Turns up in snowy forests, taigas or tundras, once you've beaten Maylene."
+	]
+	reward.7BFF3D065E35DE61.title: "1,500 CobbleDollars"
+	quest.37A7F02C4CD032EC.title: "Elite Four Drake"
+	quest.37A7F02C4CD032EC.quest_subtitle: "Apocalypse · Lv 80"
+	quest.37A7F02C4CD032EC.quest_desc: [
+		"6 Pokémon, Lv 79 to 80, a single battle. Ace: Latios."
+		""
+		"While this is your next fight, your level cap is 80."
+		""
+		"Turns up in plateaus, peaks or mountains, once you've beaten Elite Four Glacia."
+	]
+	reward.2FC70B01E7F20CAA.title: "1,500 CobbleDollars"
+	quest.7B3A0CC7F04744E5.title: "Elite Four Wallace"
+	quest.7B3A0CC7F04744E5.quest_subtitle: "Apocalypse · Lv 85"
+	quest.7B3A0CC7F04744E5.quest_desc: [
+		"6 Pokémon, Lv 84 to 85, a single battle. Ace: Kingdra."
+		""
+		"While this is your next fight, your level cap is 85."
+		""
+		"Turns up in beaches, coasts, lukewarm oceans or tropical islands, once you've beaten Elite Four Drake."
+	]
+	reward.6453EAD208C333CE.title: "1,500 CobbleDollars"
+	quest.1039CFE858172CD5.title: "Elite Four Wattson"
+	quest.1039CFE858172CD5.quest_subtitle: "Apocalypse · Lv 90"
+	quest.1039CFE858172CD5.quest_desc: [
+		"6 Pokémon, Lv 89 to 90, a single battle. Ace: Miraidon."
+		""
+		"While this is your next fight, your level cap is 90."
+		""
+		"Turns up in highlands, hills, mountains or peaks, once you've beaten Elite Four Wallace."
+	]
+	reward.46025D658F77D6C7.title: "5,000 CobbleDollars"
+	quest.14EA1B653CF04EE3.title: "Champion Red"
+	quest.14EA1B653CF04EE3.quest_subtitle: "Apocalypse · Lv 100"
+	quest.14EA1B653CF04EE3.quest_desc: [
+		"6 Pokémon, Lv 100, a single battle. Ace: Latios."
+		""
+		"While this is your next fight, your level cap is 100."
+		""
+		"Turns up in peaks, magical biomes or plains, once you've beaten Elite Four Wattson."
+	]
+	reward.1D21F76B30A8CBB3.title: "5,000 CobbleDollars"
+	quest.71EAD3E691D2BA14.title: "Champion Greta"
+	quest.71EAD3E691D2BA14.quest_subtitle: "Apocalypse · Lv 100"
+	quest.71EAD3E691D2BA14.quest_desc: [
+		"6 Pokémon, Lv 100, a single battle. Ace: Mewtwo."
+		""
+		"While this is your next fight, your level cap is 100."
+		""
+		"Turns up anywhere in the overworld, once you've beaten Elite Four Wattson."
+	]
+	quest.78FEDBDF31967827.title: "CobbleCuisine"
+	quest.78FEDBDF31967827.quest_subtitle: "Cooking with powers"
+	quest.78FEDBDF31967827.quest_desc: [
+		"Curries, sandwiches, salads, cakes and drinks with powers. Eat one and for a few minutes it changes what turns up around you or how your Pokémon do: more Pokémon of a type or egg group, Tera types, bigger or smaller Pokémon, herds and alphas, better shiny odds, catch rates or EXP."
+		""
+		"A dish's tooltip lists its powers, and the seasonings you cook it with decide them. Only one meal's powers work at a time."
+		""
+		"Type powers only work where that type can spawn: an Ice-type meal does nothing in a desert."
+		""
+		"In this pack, meals don't raise IVs or Hidden Ability chances: Bottle Caps and the Ability Patch do those jobs."
+	]
+	quest.1895FA3AA3FCF7BA.title: "Campfire Pot"
+	quest.1895FA3AA3FCF7BA.quest_subtitle: "Where meals are cooked"
+	quest.1895FA3AA3FCF7BA.quest_desc: [
+		"Cobblemon's Campfire Pot cooks most CobbleCuisine dishes. Craft one from copper ingots, glass and two apricorns (their colour is the pot's) and put it on a lit campfire."
+		""
+		"Add the recipe's ingredients, and seasonings like berries, beans, sauces and mints: they set the dish's powers. EMI shows every recipe."
+	]
+	quest.4F0683DA77A58906.title: "Poké Beans"
+	quest.4F0683DA77A58906.quest_subtitle: "Grow your own"
+	quest.4F0683DA77A58906.quest_desc: [
+		"Break short grass for &eBean Seeds&r and plant them on farmland. A grown beanstalk gives back its seeds and a bean: red, orange, yellow, green, blue, indigo or violet. Village house chests have some too, two colours per kind of village."
+		""
+		"Beans go into many recipes. Feed them to your Pokémon, or sneak to eat one yourself: each colour has its own effect."
+	]
+	quest.2983E40FFC655FD9.title: "Mixer"
+	quest.2983E40FFC655FD9.quest_subtitle: "Drinks and shakes"
+	quest.2983E40FFC655FD9.quest_desc: [
+		"Craft a &eMixer&r from iron ingots, glass and an apricorn, whose colour is the Mixer's. It blends drinks, apricorn juice and shakes, and only runs while it has a redstone signal: a lever does it."
+	]
+	quest.5F3516FA71F0FE1C.title: "Roasted Berries"
+	quest.5F3516FA71F0FE1C.quest_subtitle: "A quick snack"
+	quest.5F3516FA71F0FE1C.quest_desc: [
+		"Roast a berry on a campfire (or in a furnace) for a snack with a small effect. Don't overdo them: some have side effects."
+		""
+		"The roasted type-resist berries and the Enigma Berry make Pokémon with that &eTera type&r turn up more."
+	]
+	quest.2762CAC596B47139.title: "Curries"
+	quest.2762CAC596B47139.quest_subtitle: "Spawn powers"
+	quest.2762CAC596B47139.quest_desc: [
+		"Curries cooked in the Campfire Pot bring out Pokémon of a type or egg group, or with certain EV yields, Tera types or sizes, and some raise shiny odds, catch rates or EXP. Which, and how strongly, depends on the curry and its seasonings."
+	]
+	quest.1575B5401A0C0310.title: "Sandwiches"
+	quest.1575B5401A0C0310.quest_subtitle: "More spawn powers"
+	quest.1575B5401A0C0310.quest_desc: [
+		"Sandwiches work like curries, with their own mix of powers. Stack seasonings of the same kind for a stronger effect."
+	]
+	quest.389D2FEEBFD565E8.title: "Salads and Sauces"
+	quest.389D2FEEBFD565E8.quest_subtitle: "Herds and alphas"
+	quest.389D2FEEBFD565E8.quest_desc: [
+		"Salads made with sauces make herds or alpha Pokémon turn up more often, or less."
+		""
+		"Sauces are seasonings too: cook one into another dish to pass its power on. Some also make a dish's powers last longer."
+	]
+	quest.18FA5B620301CAA0.title: "Poképuffs"
+	quest.18FA5B620301CAA0.quest_subtitle: "Friendship"
+	quest.18FA5B620301CAA0.quest_desc: [
+		"Give a Poképuff to one of your Pokémon to raise its friendship. Sneak to eat one yourself instead."
+	]
+	quest.757FDA7EBC519825.title: "Malasadas"
+	quest.757FDA7EBC519825.quest_subtitle: "Friendship by flavour"
+	quest.757FDA7EBC519825.quest_desc: [
+		"Malasadas raise friendship too, by more when the Pokémon's nature likes the flavour (sweet, spicy, sour, dry or bitter)."
+	]
+	quest.648FB2EA326A3AF8.title: "Shakes"
+	quest.648FB2EA326A3AF8.quest_subtitle: "EV training"
+	quest.648FB2EA326A3AF8.quest_desc: [
+		"Blend berries in the Mixer for shakes that raise a Pokémon's EVs when it drinks one. The berries decide which stats, from Low to High shakes, and Deluxe ones for more."
+	]
+	quest.21B288A57D6D9353.title: "Café Drinks"
+	quest.21B288A57D6D9353.quest_subtitle: "From Café ReMix"
+	quest.21B288A57D6D9353.quest_desc: [
+		"The Mixer also makes Teddiursa Iced Coffee, Lilligant Floral Tea, Miltank Mix au Lait, Bouncy Brionne Soda, Fruit Punch and the Protein Smoothie, each with an effect of its own."
+	]
 	quest.480E2472874EE104.quest_desc: [
 		"Erika, the Celadon City gym leader, is your next badge. There are no key fights before Erika: you can battle as soon as you've beaten Lt. Surge."
 		""
