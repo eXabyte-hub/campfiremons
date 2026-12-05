@@ -1,6 +1,6 @@
 name = "Cobblemon Party Extras"
 filename = "cobblemon_party_extras-neoforge-1.8.15.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/x2wZP9kQ/versions/elQRsdSw/cobblemon_party_extras-neoforge-1.8.15.jar"

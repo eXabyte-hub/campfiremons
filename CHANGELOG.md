@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.72
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Fixed joining the server.** v0.1.71 left Cobblemon Party Extras off the server, but it has to be on both sides,
+  so nobody could connect. It's on the server now, which also turns on its party presets: save your team and load it
+  back from your PC later.
+
 ## v0.1.71
 
 Already playing? Just press Play: the pack updates itself.

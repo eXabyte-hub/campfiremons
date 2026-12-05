@@ -155,7 +155,7 @@ Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are 
 | [Cobblemon Cities & Structures](https://modrinth.com/project/IqCPvv9e) |  | Modrinth |
 | [Cobblemon Counter](https://modrinth.com/project/rj8uLYP4) |  | Modrinth |
 | [Cobblemon Expeditions](https://modrinth.com/project/HtRy1shF) |  | Modrinth |
-| [Cobblemon Party Extras](https://modrinth.com/project/x2wZP9kQ) | client only | Modrinth |
+| [Cobblemon Party Extras](https://modrinth.com/project/x2wZP9kQ) |  | Modrinth |
 | [Cobblemon Pasture Loot](https://modrinth.com/project/XP2jcAo0) |  | Modrinth |
 | [Cobblemon PokeNav](https://modrinth.com/project/bI8Nt3uA) |  | Modrinth |
 | [Cobblemon Quests Reloaded](https://modrinth.com/project/agTMcrPN) |  | Modrinth |
