@@ -7,7 +7,7 @@
   "allowUltraBeast": false,
   "allowParadox": false,
   "showOverlay": true,
-  "showReticle": true,
+  "showReticle": false,
   "showBattleMessages": true,
   "victorySoundVolume": 15,
   "disablePPUsage": false,

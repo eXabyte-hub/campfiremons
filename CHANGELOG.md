@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.73
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Quick Battle's target arrows are off.** The red arrows either side of the Pokémon you're looking at no longer
+  show; the info panel with its level and your chance to win still does. Want them back? Mods, Cobblemon Quick
+  Battle, Config, then Show Reticle under UI Settings.
+
 ## v0.1.72
 
 Already playing? Just press Play: the pack updates itself.

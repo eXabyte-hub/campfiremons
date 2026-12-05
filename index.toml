@@ -30,7 +30,7 @@ hash = "d365f91eadfeac3674239118ac0d30f609a9e9bcf51fb1abc8d35893c9bdce47"
 
 [[files]]
 file = "config/cobblemon_quick_battle.json"
-hash = "285cc7cd4555f469f6c0e7312160b7b6495f580e6e0002a302adf812e7dabd60"
+hash = "9cdf0f1942cce7174f75be1d8531998867785a88ee65dac4b7d962adbb6decd0"
 
 [[files]]
 file = "config/cobblemon_ultrabeast/main.json"
