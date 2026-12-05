@@ -1,0 +1,347 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "expeditions"
+	group: "502FAE08F3920C75"
+	icon: {
+		id: "cobblemon_expeditions:copper_expedition_board"
+	}
+	id: "409A145FCAD2B6CA"
+	images: [
+		{
+			height: 0.7d
+			id: "217905934FB2E8B7"
+			image: "campfiremons:textures/quests/exp_basics.png"
+			rotation: 0.0d
+			width: 4.39d
+			x: 5.95d
+			y: -3.75d
+		}
+		{
+			height: 0.7d
+			id: "2DF29E4463431736"
+			image: "campfiremons:textures/quests/exp_boards.png"
+			rotation: 0.0d
+			width: 4.58d
+			x: 5.95d
+			y: -1.15d
+		}
+		{
+			height: 0.7d
+			id: "6EC09F2DE9EEEE12"
+			image: "campfiremons:textures/quests/exp_more.png"
+			rotation: 0.0d
+			width: 3.96d
+			x: 5.1d
+			y: 1.45d
+		}
+		{
+			height: 1.4d
+			id: "6FE9A2D1CC9F2A2F"
+			image: "campfiremons:textures/quests/expeditions.png"
+			rotation: 0.0d
+			width: 6.75d
+			x: 0.0d
+			y: -4.9d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cobblemon_expeditions:copper_expedition_board"
+			}
+			id: "66FAE0339CFD15BB"
+			rewards: [{
+				id: "775D5EB2EB40AE0C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "233BD469D2FBF349"
+				item: {
+					count: 1
+					id: "cobblemon_expeditions:copper_expedition_board"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "51060CA1D19F4C69"
+			optional: true
+			rewards: [{
+				id: "2F38611D9F436B3B"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "507F5782DC54DA15"
+				type: "checkmark"
+			}]
+			x: 3.4d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "48B4ED6AD500936C"
+			optional: true
+			rewards: [{
+				id: "59702DEC05B5B3AA"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "52C2B309BA674A9C"
+				type: "checkmark"
+			}]
+			x: 5.1d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "629886F10F872D45"
+			optional: true
+			rewards: [{
+				id: "70AE5720539F20F0"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "609BF435B80CD268"
+				type: "checkmark"
+			}]
+			x: 6.8d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "737454553EBCA46F"
+			optional: true
+			rewards: [{
+				id: "53A8371CFEC686E6"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "77AE8BDA9D4FE6BF"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			icon: {
+				id: "cobblemon_expeditions:iron_expedition_board"
+			}
+			id: "3652974E983BD3A6"
+			rewards: [{
+				id: "50F1BA4392586049"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				id: "298E0CEDAB31C033"
+				item: {
+					count: 1
+					id: "cobblemon_expeditions:iron_expedition_board"
+				}
+				type: "item"
+			}]
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3652974E983BD3A6"
+			]
+			icon: {
+				id: "cobblemon_expeditions:gold_expedition_board"
+			}
+			id: "5294064E42358EFB"
+			rewards: [{
+				id: "788EFCD21DC0861C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				id: "6BF8AC275211DB46"
+				item: {
+					count: 1
+					id: "cobblemon_expeditions:gold_expedition_board"
+				}
+				type: "item"
+			}]
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5294064E42358EFB"
+			]
+			icon: {
+				id: "cobblemon_expeditions:diamond_expedition_board"
+			}
+			id: "38E657FA1089E5AE"
+			rewards: [{
+				id: "50B9FCF1C4105BA1"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				id: "2C9E0D2F0FD251E0"
+				item: {
+					count: 1
+					id: "cobblemon_expeditions:diamond_expedition_board"
+				}
+				type: "item"
+			}]
+			x: 6.8d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"38E657FA1089E5AE"
+			]
+			icon: {
+				id: "cobblemon_expeditions:netherite_expedition_board"
+			}
+			id: "68CC492DF070E181"
+			rewards: [{
+				id: "50C25F4BC94C6EB8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				id: "2E3FD32500D85844"
+				item: {
+					count: 1
+					id: "cobblemon_expeditions:netherite_expedition_board"
+				}
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "41B7149886287969"
+			optional: true
+			rewards: [{
+				id: "2470D8907E34799C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "72F7E2907BB7EBB4"
+				type: "checkmark"
+			}]
+			x: 3.4d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "1AE55A5DB91C74BA"
+			optional: true
+			rewards: [{
+				id: "57495F8501284E6A"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "1D615DC0E628A206"
+				type: "checkmark"
+			}]
+			x: 5.1d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"66FAE0339CFD15BB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:enchanted_golden_apple"
+			}
+			id: "5A39D3E13896BD2F"
+			optional: true
+			rewards: [{
+				id: "2CDC5080F91CE35C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "2F29B3E9558BBE46"
+				type: "checkmark"
+			}]
+			x: 6.8d
+			y: 2.6d
+		}
+	]
+}

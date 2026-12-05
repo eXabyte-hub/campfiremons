@@ -1,17 +1,40 @@
-import sys, re, zipfile, glob, io, math
+import sys, re, zipfile, glob, io, math, json
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).parent))
 from snbt import parse, mods_dir
 Q = Path(__file__).resolve().parents[2] / 'config' / 'ftbquests' / 'quests'
 MODS = mods_dir()
-tex = {}
-for jar in glob.glob(MODS + '/*.jar'):
+# Vanilla's client jar (Prism's copy) last, so vanilla icons (clock, compass...) draw too and mods win any clash
+VANILLA = glob.glob(str(Path.home() / '.local/share/PrismLauncher/libraries/com/mojang/minecraft/1.21.1/minecraft-1.21.1-client.jar'))
+tex, models = {}, {}
+for jar in glob.glob(MODS + '/*.jar') + VANILLA:
     try: z = zipfile.ZipFile(jar)
     except Exception: continue
     for n in z.namelist():
         m = re.match(r'assets/([a-z0-9_]+)/(textures/.+\.png)$', n)
         if m: tex.setdefault(f'{m.group(1)}:{m.group(2)}', (z, n))
+        m = re.match(r'assets/([a-z0-9_]+)/models/((?:item|block)/.+)\.json$', n)
+        if m: models.setdefault(f'{m.group(1)}:{m.group(2)}', (z, n))
+def ns_id(s, default='minecraft'):
+    return s if ':' in s else f'{default}:{s}'
+def model_texture(item_id):
+    """The texture an item draws with in the inventory, from its item model (following parents): mods often have
+    several textures with one name, such as Cobblemon's Poké Ball sprite and its 3D model's skin."""
+    key = f"{item_id.split(':')[0]}:item/{item_id.split(':', 1)[1]}"
+    for _ in range(6):
+        v = models.get(key)
+        if v is None: return None
+        try: m = json.loads(v[0].read(v[1]))
+        except Exception: return None
+        texs = m.get('textures', {})
+        for slot in ('layer0', 'all', 'front', 'side', 'top', 'texture', 'particle'):
+            t = texs.get(slot)
+            if t and not t.startswith('#'):
+                k = f"{ns_id(t).split(':')[0]}:textures/{ns_id(t).split(':', 1)[1]}.png"
+                if k in tex: return k
+        if not m.get('parent'): return None
+        key = ns_id(m['parent'])
 for p in (Path(__file__).resolve().parents[2] / 'kubejs' / 'assets').rglob('*.png'):
     rel = p.relative_to(str(Path(__file__).resolve().parents[2] / 'kubejs' / 'assets')); tex[f'{rel.parts[0]}:{"/".join(rel.parts[1:])}'] = p
 by_name = {}
@@ -72,7 +95,7 @@ for name in names:
             sp = icon['components']['cobblemon:pokemon_item']['species'].split(':')[1]
             d.text((cx, cy), sp[:5], font=font, fill=(255, 255, 160, 255), anchor='mm')
         elif icon:
-            k = by_name.get(icon['id'])
+            k = model_texture(icon['id']) or by_name.get(icon['id'])
             t = load(k) if k else None
         if t is not None:
             s = int(r * 1.3); t = t.resize((max(1, s), max(1, s)), Image.NEAREST); img.paste(t, (int(cx - s / 2), int(cy - s / 2)), t)

@@ -29,6 +29,10 @@ file = "config/cobblemon_battle_tower/config.json"
 hash = "d365f91eadfeac3674239118ac0d30f609a9e9bcf51fb1abc8d35893c9bdce47"
 
 [[files]]
+file = "config/cobblemon_quick_battle.json"
+hash = "285cc7cd4555f469f6c0e7312160b7b6495f580e6e0002a302adf812e7dabd60"
+
+[[files]]
 file = "config/cobblemon_ultrabeast/main.json"
 hash = "2f1290a3d32f7a2376184aeebc9800cff800188a6aa43f48e7db17826d747ddc"
 
@@ -529,8 +533,12 @@ file = "config/ftbquests/quests/chapters/evolution.snbt"
 hash = "c8068fe591c157333e76fa885fe9d0f5cd511ac5e582bb4988657214f3171ea1"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/expeditions.snbt"
+hash = "bdeb2522a15a62d3aa4345ca4f8a98818f47c94b6a41cccf88c6a13a05ad491b"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/gotta_find_em_all.snbt"
-hash = "9d1622ad5e8a00153498b9736aaf184d29e5c88546b221e9d9824d0b39db2ea5"
+hash = "ba55ab03f6c44a027f6bd85dd1c3fd9e18bee8c18ac18ab8d0cc541a16374b75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/legendary.snbt"
@@ -554,7 +562,7 @@ hash = "d8f28a17c481ef5049308298064a9d7af0628406cc3e8609bb69c4cc3fb31332"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/raids.snbt"
-hash = "082c4134eaed069f789957e3ccf2432f1c70ddf787c81a00edbb14683838174e"
+hash = "6cd1561ae52a5e3531094e6976de71313abf52bd1d5362c57fe6a2337c576bee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/relics.snbt"
@@ -614,7 +622,7 @@ hash = "c026f12525d6a654b986afcb554e08e415dcb10a6c22022cad3e678480c00ef3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/training.snbt"
-hash = "e758992d7248cb9a4ffe1d5fe4ebfcb6832a7ea7b1fd02d4e7d876143e2dfde5"
+hash = "22bba85687fea3f1c84b7dfcbe1d45b798e44b95bad31df252f4f5daae48558c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ultra_beasts.snbt"
@@ -626,7 +634,7 @@ hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "5d83f99ea8974afbc9c4a95f158e339fac83e42f5b57f0dd2a60f712d1505ad9"
+hash = "c125b6d8aef7ebd12d955a317cf7828575ef70d1641c135662f01db5361d5777"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -900,6 +908,22 @@ hash = "4ae98706a89e9317401dc44138b2bd8a51e1f86c92476afd0691ffba9b0b92de"
 [[files]]
 file = "kubejs/assets/campfiremons/textures/quests/evolution.png"
 hash = "fcb6fa3a1c075c7c33d95f62cb7c25183b43d87fefdc42ad07a9044996d22911"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/exp_basics.png"
+hash = "05ca49b4ec277ecbfd6794fad70bb7598cf080bfa60f8228ee20fd056f3eb81e"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/exp_boards.png"
+hash = "1dd91ad816c2d179c9374e79e159c4783d6c95ea1b167ae75e30cd495dd2f60c"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/exp_more.png"
+hash = "bdcb46c01bad461ba3c0a2c0bd2cea1134d905757c5941e58385e38e07b71b26"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/expeditions.png"
+hash = "1bd937fa369cf80ee081ef2573067831abd97eb8e44e8cba987779632bfab98e"
 
 [[files]]
 file = "kubejs/assets/campfiremons/textures/quests/fishing.png"
@@ -1854,6 +1878,10 @@ file = "kubejs/data/campfiremons/curios/slots/ring.json"
 hash = "e2bf14329bb33c9fc9a3dd35350b69cb40c9b94b8cb2a2f91f7d173c04003c5f"
 
 [[files]]
+file = "kubejs/data/campfiremons/function/expeditions/vitamins.mcfunction"
+hash = "4f2253b681636b7c5c2b26d625b89ef31c7f5d4c9c058bfb911e087b2a54911e"
+
+[[files]]
 file = "kubejs/data/campfiremons/generator_types/andesite.json"
 hash = "0a1af02d9a7c313234ce3406038bd699a9f5b0efe4885c9451258f855dc81bac"
 
@@ -2672,6 +2700,26 @@ hash = "5ef3d80c76791d4c7579a3e8269e72dc4e3c07054f58b2f3b95b90162e616032"
 [[files]]
 file = "kubejs/data/cobblemon_drops/species_additions/zweilous.json"
 hash = "7bc3d83f6380f53cc1aaba50072e6428f6b5e09c759cb180e69721eb63e35293"
+
+[[files]]
+file = "kubejs/data/cobblemon_expeditions/expedition_loot/boss_legendary_sighting.json"
+hash = "a8f8da716129007071a6f0e8c06e378ed2e8c83b5288bdefc1020e7e01e82355"
+
+[[files]]
+file = "kubejs/data/cobblemon_expeditions/expedition_loot/boss_titans_den.json"
+hash = "88fe9c20e586fe60e2fcb16879cb4d5b79729c59677fe0a430d2d74b3addb4d4"
+
+[[files]]
+file = "kubejs/data/cobblemon_expeditions/expedition_loot/boss_ultra_wormhole.json"
+hash = "bca662ae16d16dd7e472d608a1a33432ef1f01e6d2a5cb29887f13c6cab0891b"
+
+[[files]]
+file = "kubejs/data/cobblemon_expeditions/expedition_loot/distortion_rift.json"
+hash = "dc62b933cba026fa960997322a1959547995967609c83ba32a619b2382a856e5"
+
+[[files]]
+file = "kubejs/data/cobblemon_expeditions/license.txt"
+hash = "4ab293981ca299441a4a14003512a81e5a5cb39b4549a5e94287aef9b3b5d491"
 
 [[files]]
 file = "kubejs/data/cobblemon_poke_labs/worldgen/structure_set/pokelab.json"
@@ -5258,6 +5306,10 @@ file = "kubejs/server_scripts/campfiremons/medicinal_brew.js"
 hash = "01eefb526207e32ad99d04fb0013ced4634550df75f5b3633ff49f898f4f3a59"
 
 [[files]]
+file = "kubejs/server_scripts/campfiremons/monument_display_cases.js"
+hash = "6eb3ae9cfdf9ea78374dbb187cd78e9da0bcb6ffb0387b300eaa746357c38def"
+
+[[files]]
 file = "kubejs/server_scripts/campfiremons/phantom_spawns.js"
 hash = "c5b6f47cedb3e0a742b5e27ddb1032e0385f0762aeadb44e7eb964009500ae15"
 
@@ -5602,6 +5654,11 @@ hash = "450920a4100688783500078850dde0ba777f790bdf5ac2d45c5938432ab75e50"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-party-extras.pw.toml"
+hash = "59cbf16779a3e732502fe83b36fb11633f52d2a2c33da3a279c6d5cbc141b5fe"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-pasture-loot.pw.toml"
 hash = "281e0b560eaf82c09ce38b7044b299c392c0c961617c248131669f6b0f96eee0"
 metafile = true
@@ -5624,6 +5681,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-quest-reloaded.pw.toml"
 hash = "093ebb8f3b0af4596a82a0b9039fa641e03361b5550be028a8669252ecb05241"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-quick-battle.pw.toml"
+hash = "b48fbc7a2e72f82936da75d0edac8251bbd1b38555a887c830e7ede530ca4a89"
 metafile = true
 
 [[files]]
@@ -5669,6 +5731,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon.pw.toml"
 hash = "63338ce7e20f31e1aef44bf82ea0377dc66ae2dfc5724ad4617e5212e09235e0"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon_expeditions.pw.toml"
+hash = "c936cb801b466678cb5afbf494f0fa2819391758322f19de1b3ae2f7c7d8a3e2"
 metafile = true
 
 [[files]]

@@ -1,0 +1,5 @@
+The expedition_loot files here are copies of Cobblemon Expeditions' own loot tables (by ZIPender,
+https://modrinth.com/mod/cobblemon_expeditions, All Rights Reserved), with one change: each Master Ball entry is a
+command entry at the same weight that gives 3 of each EV vitamin instead. The mod's page tells server owners to change
+its loot in a datapack; this is that. Written by tools/gen_expedition_loot.py from the mod's jar; tables without a
+Master Ball are left to the mod.

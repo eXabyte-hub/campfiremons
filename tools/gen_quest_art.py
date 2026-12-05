@@ -136,6 +136,11 @@ BANNERS = {
     "cuisine_setup": ('Getting Cooking', "#ffe08a", "#c46a12"),
     "cuisine_meals": ('Meals', "#ffe08a", "#c46a12"),
     "cuisine_pokemon": ('For Your Pokémon', "#ffe08a", "#c46a12"),
+    # Cobblemon Expeditions (tools/quest_book/add_expeditions.py), 2026-12-05
+    "expeditions": ('Expeditions', "#9af0d8", "#1f8a6e"),
+    "exp_basics": ('How It Works', "#9af0d8", "#1f8a6e"),
+    "exp_boards": ('Better Boards', "#9af0d8", "#1f8a6e"),
+    "exp_more": ('Going Further', "#9af0d8", "#1f8a6e"),
 }
 
 

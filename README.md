@@ -95,11 +95,11 @@ Ask whoever runs the server for the address and to be added to the whitelist, th
 
 <!-- modlist:start -->
 <details>
-<summary>All 246 mods, plus resource packs and shaders (click to open)</summary>
+<summary>All 249 mods, plus resource packs and shaders (click to open)</summary>
 
 Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are only on players' computers, "server only" ones only on the server.
 
-### Mods (246)
+### Mods (249)
 
 | Name | Notes | From |
 | --- | --- | --- |
@@ -154,9 +154,12 @@ Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are 
 | [Cobblemon Catch Rate Display](https://modrinth.com/project/vADO40xp) |  | Modrinth |
 | [Cobblemon Cities & Structures](https://modrinth.com/project/IqCPvv9e) |  | Modrinth |
 | [Cobblemon Counter](https://modrinth.com/project/rj8uLYP4) |  | Modrinth |
+| [Cobblemon Expeditions](https://modrinth.com/project/HtRy1shF) |  | Modrinth |
+| [Cobblemon Party Extras](https://modrinth.com/project/x2wZP9kQ) | client only | Modrinth |
 | [Cobblemon Pasture Loot](https://modrinth.com/project/XP2jcAo0) |  | Modrinth |
 | [Cobblemon PokeNav](https://modrinth.com/project/bI8Nt3uA) |  | Modrinth |
 | [Cobblemon Quests Reloaded](https://modrinth.com/project/agTMcrPN) |  | Modrinth |
+| [Cobblemon Quick Battle](https://modrinth.com/project/55fHndP6) |  | Modrinth |
 | [Cobblemon Raid Dens](https://modrinth.com/project/GebWh45l) |  | Modrinth |
 | [Cobblemon Spawn Notification](https://modrinth.com/project/LPuJjiQz) |  | Modrinth |
 | [Cobblemon Tim Core](https://modrinth.com/project/lVP9aUaY) |  | Modrinth |

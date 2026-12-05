@@ -2,6 +2,31 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.71
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Cobblemon Party Extras.** The summary screen gets tooltips for abilities (including hidden ones), natures and
+  types, with every type matchup and weakness icons under your Pokémon's types. Move tooltips show power and
+  accuracy, the move swap screen lists the moves a Pokémon can learn by level, egg and TM, and an Analyze button
+  checks your whole team's coverage, shared weaknesses and resistances.
+- **Cobblemon Quick Battle.** Look at a wild Pokémon and press **X** to have your lead Pokémon knock it out without a
+  full battle, like Let's Go in Scarlet and Violet. It shows the odds of winning first, and gives XP and EVs as
+  usual, within your level cap. Shinies, legendaries, mythicals, Ultra Beasts and Paradox Pokémon can't be quick
+  battled, so you never knock out one you'd want to catch.
+- **Legendary structures for everyone.** The items on show in display cases in legendary structures (the Regi golem
+  ingots in the Snowpoint Temple, the Mind Plate in Hoopa's pyramid, memories, plates and more) now give every player
+  their own copy: right-click to take yours, and the original stays for the next player. Cases someone already emptied
+  stay empty.
+- **Cobblemon Expeditions.** Craft an Expedition Board (copper ingots, paper and a bookshelf) and send Pokémon from
+  your PC on timed expeditions that carry on while you're offline. They come back with items, XP and CobbleDollars,
+  and you rank up to harder expeditions and better boards. Where an expedition would have given a Master Ball, it
+  gives 3 of each EV vitamin (HP Up, Protein, Iron, Calcium, Zinc, Carbos): Master Balls still come only from
+  becoming Champion. Expedition XP keeps to your level cap.
+- **Quests for the new mods.** A new Expeditions chapter in the Guide, right after Pasture Jobs, takes you from your
+  first board to boss expeditions, and the Training chapter has two new quests on Quick Battles and the summary
+  screen's new tooltips and team analyzer.
+
 ## v0.1.70
 
 Already playing? Just press Play: the pack updates itself.

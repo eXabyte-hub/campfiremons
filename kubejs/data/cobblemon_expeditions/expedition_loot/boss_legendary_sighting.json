@@ -1,0 +1,274 @@
+{
+    "pools": {
+        "common": {
+            "entries": [
+                {
+                    "item": "cobblemon:ultra_ball",
+                    "weight": 14,
+                    "count": [
+                        2,
+                        5
+                    ]
+                },
+                {
+                    "item": "cobblemon:timer_ball",
+                    "weight": 12,
+                    "count": [
+                        2,
+                        4
+                    ]
+                },
+                {
+                    "item": "cobblemon:exp_candy_l",
+                    "weight": 12,
+                    "count": [
+                        1,
+                        3
+                    ]
+                },
+                {
+                    "item": "cobblemon:hyper_potion",
+                    "weight": 10,
+                    "count": [
+                        2,
+                        3
+                    ]
+                },
+                {
+                    "item": "cobblemon:lum_berry",
+                    "weight": 8,
+                    "count": [
+                        2,
+                        4
+                    ]
+                },
+                {
+                    "item": "minecraft:diamond",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        3
+                    ]
+                },
+                {
+                    "item": "cobblemon:sky_tumblestone",
+                    "weight": 8,
+                    "count": [
+                        3,
+                        6
+                    ]
+                },
+                {
+                    "item": "minecraft:experience_bottle",
+                    "weight": 10,
+                    "count": [
+                        3,
+                        6
+                    ]
+                }
+            ]
+        },
+        "uncommon": {
+            "entries": [
+                {
+                    "item": "cobblemon:rare_candy",
+                    "weight": 14,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:exp_candy_xl",
+                    "weight": 12,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:full_restore",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:calcium",
+                    "weight": 8,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:zinc",
+                    "weight": 8,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:protein",
+                    "weight": 8,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:beast_ball",
+                    "weight": 5,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:dream_ball",
+                    "weight": 5,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "minecraft:netherite_ingot",
+                    "weight": 6,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:link_cable",
+                    "weight": 8,
+                    "count": [
+                        1,
+                        1
+                    ]
+                }
+            ]
+        },
+        "rare": {
+            "entries": [
+                {
+                    "command": "function campfiremons:expeditions/vitamins",
+                    "display": "3 of each EV vitamin",
+                    "icon": "cobblemon:hp_up",
+                    "weight": 5,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:ability_patch",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:ability_capsule",
+                    "weight": 12,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:choice_scarf",
+                    "weight": 8,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:choice_band",
+                    "weight": 8,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:choice_specs",
+                    "weight": 8,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:life_orb",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:focus_sash",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:adamant_mint",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:jolly_mint",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:modest_mint",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "cobblemon:timid_mint",
+                    "weight": 10,
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "item": "minecraft:nether_star",
+                    "weight": 4,
+                    "count": [
+                        1,
+                        1
+                    ]
+                },
+                {
+                    "item": "cobblemon:exp_candy_xl",
+                    "weight": 12,
+                    "count": [
+                        2,
+                        3
+                    ]
+                }
+            ]
+        }
+    }
+}
