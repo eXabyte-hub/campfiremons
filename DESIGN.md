@@ -593,33 +593,41 @@ This is studied from ATMons' `catch_restrictions.js`. The design is ours; no ATM
   PebbleHost accepts the EULA itself.
 - The base pack includes **Sinytra Connector** (it runs Fabric mods on NeoForge). We keep it because the official pack depends on it, but prefer native NeoForge builds for everything we add.
 
-## 9. Roadmap (small, testable steps)
+## 9. Roadmap
 
-| # | Feature | Done when |
+F0 to F10 are finished: the group has played the pack since v0.1.0, and it's at v0.1.72 (2026-12-05). Work now comes
+as player requests, one release at a time, and CHANGELOG.md records it. The table keeps how each step ended.
+
+| # | Feature | How it ended |
 |---|---|---|
-| F0 | Repo + packwiz + dev instance (official 1.8.4 + KubeJS + FTB Quests) | Instance launches; logs readable; repo committed |
-| **F1** | **Stage advancements + legendary tier locks** (catching and wild battles, admin bypass) | Legends catchable or blocked per stage, verified in game with `/advancement grant` |
-| F2 | Level cap via RCT: Radical Red series for everyone, tier stages per the parity rule | New world starts in Radical Red with cap 15; over-cap party refused by trainers; EXP stops at the cap |
-| F3 | F3a: gimmick enablers + held-back items as per-player stage finds with Lootr (done). F3b: Only Bottle Caps + ball/cap use-locks, Master Ball recipe removed (done). Create ball chain deferred to when Create is added | Locked balls/caps refuse to be used below their stage; enablers have no crafting recipe |
-| F4 | Stage-aware loot tables | Early chests give no top-tier items |
-| F5 | Gym wins grant stages via RCT's `rctmod:defeat_count` trigger (done). Quest book skeleton: one FTB Quests chapter per stage, generated once by `tools/gen_quests.py`, then edited in game (Cobblemon Quests Reloaded for Pokémon tasks) | Beating Brock grants Stage 1; quests auto-complete from stage/found advancements |
-| F6 | Remaining addons, compatibility-tested in batches. Mega Showdown + ZA Megas first; batch 1 (Cobblemon content + QoL, 15 mods) done; worldgen (Terralith, Tectonic, Incendium, Nullscape, YUNG's, Dungeons Arise) done; batch 2 (SimpleTMs, Extra Structures, Ultra Wormholes, CobbleDollars) added; next, batch 3 (tech) | Clean launch with every chosen mod; `tools/check_deps.py` reports 0 missing |
-| F7 | Mechanic/raid/TM/breeding gating. TMs done in F6; raid star tiers by stage; breeding left open | Per the §4.6 table |
-| F8 | Economy shops gated | No above-stage purchases |
+| F0 | Repo + packwiz + dev instance (official 1.8.4 + KubeJS + FTB Quests) | Done (v0.1.0) |
+| F1 | Stage advancements + legendary tier locks (catching and wild battles, admin bypass) | Done (v0.1.0). Rayquaza got a tier of its own, Champion, in v0.1.57 (§3.4) |
+| F2 | Level cap via RCT: Radical Red series for everyone, tier stages per the parity rule | Done (v0.1.0) |
+| F3 | F3a: gimmick enablers + held-back items as per-player stage finds with Lootr. F3b: Only Bottle Caps + ball/cap use-locks, Master Ball recipe removed | Done (v0.1.0). The deferred Create ball chain came in v0.1.22: balls only come from shops and Create (§4.5) |
+| F4 | Stage-aware loot tables | Done another way: other mods' loot isn't stripped, because use-locks and held-item locks hold however an item was found (§4.3). Only Master Balls are taken out: Cobbleloots' Master Loot Ball (v0.1.13) and Expeditions (v0.1.71) |
+| F5 | Gym wins grant stages via RCT's `rctmod:defeat_count` trigger; quest book | Done (v0.1.0). The book was rebuilt by `tools/quest_book/` in v0.1.10 and has gained chapters since (§5.1) |
+| F6 | Remaining addons, compatibility-tested in batches | Done: batches 1 to 3, tech included (§4.7). Later additions go through the same test one request at a time |
+| F7 | Mechanic/raid/TM/breeding gating | Done (v0.1.0): raid star tiers by stage, TM/TR use-locks, breeding open (§4.6). Three raids per den since v0.1.63 |
+| F8 | Economy shops gated | Done another way: CobbleDollars' default shop stays, since use-locks stop above-stage balls and caps being used; only the Master and Origin Ball are removed (§4.5) |
 | F9 | ~~Tech gating~~ Dropped: tech is open from the start (§4.7) | |
-| F10 | Release pipeline + server + friend onboarding. Prism instance zip + server starter built by CI per tag (no `.mrpack`, §7.2) | A friend updates by pressing Play |
+| F10 | Release pipeline + server + friend onboarding | Done: CI builds the Prism instance zip and server starter per tag (v0.1.0); PebbleHost since 2026-11-15, with the starter as a Java agent (v0.1.9, §8). A friend updates by pressing Play |
 
-## 10. Open questions (not blocking F0/F1)
+Still to do or check:
+- Scaling over-cap Pokémon instead of refusing them (§4.2, question 9): due for a look now that F6 is done.
+- Not yet seen in play: a Run & Bun fight in a real battle, CobbleCuisine's foods, and the wild legendaries' spawn
+  rates (§3.4, §5.1).
+
+## 10. Open questions
 
 1. ~~Pack name~~ Decided: Campfiremons (`campfiremons`).
-2. Which rented host (see the requirements in §8).
-3. Final cap numbers and the T4 list, after we see RCT's trainer levels.
+2. ~~Which rented host~~ Decided: PebbleHost, Sydney (§8).
+3. ~~Final cap numbers and the T4 list~~ Settled: caps are RCT's Radical Red levels (§3.3), and T4 is Cobblemon's `restricted` label plus Arceus (§3.4).
 4. ~~Should Master Ball be the S9 reward only, or also a rare raid ★7 drop?~~ S9 reward only (plus the Battle Tower shop at 200 BP); Raid Dens has no ★7 bosses and its rewards hold no Master Balls.
+5. ~~Who builds the hub town?~~ Not needed: every gym generates in the world (Radical Gyms & Structures, Cobblemon Cities), the League is in the End, and new players start in Pallet Town (§3.1).
+6. ~~Does anyone actually need the CurseForge app?~~ Not supported: friends use Prism (§7.2).
+7. ~~Do we keep FTB Chunks/Essentials/Ultimine?~~ Ultimine (v0.1.20) and Essentials (v0.1.28) are in; FTB Chunks isn't.
 8. ~~Gym cap: scale or refuse?~~ Decided by RCT: it refuses (§4.2).
-9. After F6: is boxing over-cap Pokémon annoying enough to justify a companion mod for scaling (§4.2)?
-5. Who builds the hub town (you, or a schematic)?
-6. Does anyone actually need the CurseForge app?
-7. Do we keep FTB Chunks/Essentials/Ultimine? They're useful on a server, but not chosen yet.
+9. Now that F6 is done: is boxing over-cap Pokémon annoying enough to justify a companion mod for scaling (§4.2)?
 10. Distant Horizons on the server too (it would generate distant LODs for everyone), once we know how much CPU the host has spare?
 
 ## 11. Risks to verify early
