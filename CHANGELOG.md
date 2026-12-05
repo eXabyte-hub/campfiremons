@@ -2,6 +2,16 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.70
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Run & Bun fights announce themselves.** When your next Space or Apocalypse fight turns up in the wild, you get
+  a chat message saying who it is and roughly how far away and in which direction, like the rival and Team Rocket
+  fights.
+- **Pasture workers grow CobbleCuisine's beans.** Grass types in a pasture harvest grown beanstalks and replant
+  them, like other crops, and Bug types make them grow faster.
+
 ## v0.1.69
 
 Already playing? Just press Play: the pack updates itself.

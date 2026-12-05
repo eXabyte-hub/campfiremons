@@ -42,7 +42,10 @@ SETUP = [  # (icon, task item or None, title, subtitle, description)
         'kind of village.',
         '',
         'Beans go into many recipes. Feed them to your Pokémon, or sneak to eat one yourself: each colour has its own '
-        'effect.']),
+        'effect.',
+        '',
+        'Grass types in a pasture nearby harvest grown beanstalks and replant them, and Bug types make them grow '
+        'faster.']),
     (C + 'mixer_red', None, 'Mixer', 'Drinks and shakes', [
         'Craft a &eMixer&r from iron ingots, glass and an apricorn, whose colour is the Mixer\'s. It blends drinks, '
         'apricorn juice and shakes, and only runs while it has a redstone signal: a lever does it.']),

@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "cobblecuisine:bean_crop", "required": false }
+  ]
+}

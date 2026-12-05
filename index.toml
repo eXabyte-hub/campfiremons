@@ -626,7 +626,7 @@ hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "74a975519df4b66bb40cd576eeb94d91ab70bb303cd5742b0eaded8d3d45db84"
+hash = "5d83f99ea8974afbc9c4a95f158e339fac83e42f5b57f0dd2a60f712d1505ad9"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -4602,6 +4602,10 @@ file = "kubejs/data/cobbletowns/worldgen/template_pool/villagers/shopkeeper_seco
 hash = "f96c28e7e347232d721a698c4f8d5c699738be049677fa549d147cc2a4edbb93"
 
 [[files]]
+file = "kubejs/data/cobbleworkers/tags/block/crops.json"
+hash = "2aca232e36f93b4abdeaa0996a20f974cab00298efe2616a44e58034bef5c3c3"
+
+[[files]]
 file = "kubejs/data/createdieselgenerators/tags/worldgen/biome/oil_biomes.json"
 hash = "fc5a6b287c9b8722c0e6b5110b39506187ecaf68ce044b171b66bd8f8061efe0"
 
@@ -5231,7 +5235,7 @@ hash = "13c8df6de122fd82fc7294e1e88393b51793f65a2f2481c131c1eac499be6461"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/key_fight_alerts.js"
-hash = "a43251d3f7ae4dae5bfa49a9a32659a9374adbcdcc51d734eb00013a909c3632"
+hash = "b0831d4f6b6eac84e7871af9fda2648d632fee18989dc4d29e8626ec185ac2aa"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/key_fights.js"
@@ -5272,6 +5276,10 @@ hash = "82a31e7780860d1805d84822171a350caf829035a00139f6282bf5dfc092ed7e"
 [[files]]
 file = "kubejs/server_scripts/campfiremons/removed_pokemon.js"
 hash = "68a4afecb8f536dd7a184aa1efa841c7094c302be50ebab0bc369156ff89776d"
+
+[[files]]
+file = "kubejs/server_scripts/campfiremons/run_and_bun_fights.js"
+hash = "a91d5a22b51a45b81c4b98e9f5c2f8066e4514475a742567d3c85414509a2b3a"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/run_and_bun_series.js"

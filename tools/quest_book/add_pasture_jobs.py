@@ -51,7 +51,7 @@ ROWS = [  # (banner, [(Pokémon icon, title, subtitle, description), ...])
     ('jobs_farming', [
         ('bulbasaur', 'Farmers', 'Grass types', [
             'Harvest fully grown crops (wheat, carrots, potatoes, beetroot, most modded crops, revival herbs, '
-            'vivichokes, medicinal leeks), berries, sweet berry and galarica nut bushes, mistleaf and verdroot, '
+            'vivichokes, medicinal leeks, CobbleCuisine\'s beanstalks), berries, sweet berry and galarica nut bushes, mistleaf and verdroot, '
             'and leave them planted to grow again.',
             '',
             'Hearty grains are picked whole, so replant those yourself.']),

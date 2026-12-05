@@ -771,6 +771,8 @@
 		"Break short grass for &eBean Seeds&r and plant them on farmland. A grown beanstalk gives back its seeds and a bean: red, orange, yellow, green, blue, indigo or violet. Village house chests have some too, two colours per kind of village."
 		""
 		"Beans go into many recipes. Feed them to your Pokémon, or sneak to eat one yourself: each colour has its own effect."
+		""
+		"Grass types in a pasture nearby harvest grown beanstalks and replant them, and Bug types make them grow faster."
 	]
 	quest.2983E40FFC655FD9.title: "Mixer"
 	quest.2983E40FFC655FD9.quest_subtitle: "Drinks and shakes"
@@ -991,7 +993,7 @@
 	quest.3A838978DB25F12E.title: "Farmers"
 	quest.3A838978DB25F12E.quest_subtitle: "Grass types"
 	quest.3A838978DB25F12E.quest_desc: [
-		"Harvest fully grown crops (wheat, carrots, potatoes, beetroot, most modded crops, revival herbs, vivichokes, medicinal leeks), berries, sweet berry and galarica nut bushes, mistleaf and verdroot, and leave them planted to grow again."
+		"Harvest fully grown crops (wheat, carrots, potatoes, beetroot, most modded crops, revival herbs, vivichokes, medicinal leeks, CobbleCuisine's beanstalks), berries, sweet berry and galarica nut bushes, mistleaf and verdroot, and leave them planted to grow again."
 		""
 		"Hearty grains are picked whole, so replant those yourself."
 	]
