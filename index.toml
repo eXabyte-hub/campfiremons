@@ -5342,6 +5342,10 @@ file = "kubejs/server_scripts/campfiremons/run_and_bun_series.js"
 hash = "a2dcf8fa272c205ab7bde174820cbe0077f24628548b5dd2ae3b74dcd6715cc5"
 
 [[files]]
+file = "kubejs/server_scripts/campfiremons/sins_ring.js"
+hash = "0520643ab261c8a58c3529b8de199b40df231f2b024e02272b3bfac698910fd7"
+
+[[files]]
 file = "kubejs/server_scripts/campfiremons/spawn_town.js"
 hash = "b46202226ae101014d7a0f465368dac747bc400763ed4732de87f6f565d1b683"
 

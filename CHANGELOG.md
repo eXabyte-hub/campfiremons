@@ -14,6 +14,9 @@ Already playing? Just press Play: the pack updates itself.
   Radical Red included. Use `/series` instead once you've finished Radical Red.
 - **Quick Battle's panel hides during battles.** Its target panel no longer sits on top of the battle screen; it
   comes back when the battle ends.
+- **`/sins` takes the Ring of the Seven Deadly Sins off.** It won't come off by hand (that's its curse), and its
+  boosts can make building awkward. `/sins off` puts it in your inventory, and `/sins on` puts it back on, with its
+  level kept.
 - **Bug-type pollinators toned down.** Crops, berries and apricorns near a pasture with a Bug type now grow about one
   and a half times as fast, instead of twice as fast.
 

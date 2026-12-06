@@ -375,6 +375,17 @@ Verified in the RCT 0.19.2-beta source: RCT already does both halves, so we conf
     and Curios (relics). Same setup as All the Mons, which runs both. Curios and Artifacts come from Modrinth;
     Relics, Reliquified Artifacts and OctoLib from CurseForge (they allow third-party downloads).
     Both have one extra of each slot that has items (§5.1, "Extra accessory slots").
+  - **`/sins`** (`sins_ring.js`, asked for on 2026-12-06: its buffs can make you too quick to build): Relics' Ring of the
+    Seven Deadly Sins is cursed on purpose. RingOfTheSevenDeadlySinsItem$CommonEvents.onSlotClick cancels any click
+    on its Curios slot outside Creative and hurts the player, and its seven sins are always on (none can be toggled).
+    It's the only relic that locks itself on (checked across Relics and Reliquified Artifacts). `/sins off` takes it
+    out of its slot into the inventory and `/sins on` puts one back into an empty ring slot, through the Curios API
+    (ICurioStacksHandler.getStacks().setStackInSlot), so Curios runs the ring's own onEquip/onUnequip (Gluttony's
+    stat changes) and the whole stack moves with its level and experience. The first time a player puts one on
+    (Curios' CurioChangeEvent), they're told about /sins once (`campfiremonsSinsHint` in their data). Test server
+    (2026-12-06, a test player): on, off and on again moved the same stack (its data intact) between the inventory and
+    the ring slot, a second on or off was refused, and it stayed put afterwards. The hint is untested (a test player
+    gets no chat).
 
 ## 5. Mod list
 
