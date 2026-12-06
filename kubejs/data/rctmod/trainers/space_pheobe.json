@@ -182,5 +182,8 @@
                 "tera": "ghost"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

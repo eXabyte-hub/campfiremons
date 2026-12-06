@@ -55,6 +55,19 @@ ITEMS.update({i: 'mega_showdown:' + i for i in ('booster_energy', 'cornerstone_m
                                                'soul_dew')})
 MOVES = {'scaleshoot': 'scaleshot'}
 NAMES = {'Elite 4 Pheobe': 'Elite 4 Phoebe'}   # the trainer's name as players see it (the id stays space_pheobe)
+# Pokémon the data pack gives no EVs (`"evs": {}`), unlike every other one in both series [found 2026-12-06]: the usual
+# spread for each one's nature, item and moves
+EVS = {
+    'space_misty': {'politoed': {'hp': 252, 'spa': 252, 'spd': 4},     # Modest, Drizzle, Eject Button: bulky rain setter
+                    'ludicolo': {'hp': 4, 'spa': 252, 'spe': 252},     # Modest, Swift Swim, Life Orb
+                    'starmie': {'spa': 252, 'spd': 4, 'spe': 252},     # Timid, Choice Specs
+                    'crawdaunt': {'hp': 4, 'atk': 252, 'spe': 252}},   # Adamant, Dragon Dance, Focus Sash
+    'space_janine': {'scolipede': {'hp': 4, 'atk': 252, 'spe': 252}},  # Naive, Speed Boost, Swords Dance
+}
+# Item use in battle, as Radical Red's gyms, Elite Four and Champion have it (39 of its 48 series fights; the rest are
+# rival fights) [decided 2026-12-06: the data pack sets no limit, so a player could heal without end]. RCT API's
+# BattleRules: each side may use 2 bag items (potions, revives) per battle; these trainers carry none.
+BATTLE_RULES = {'maxItemUses': 2}
 
 
 # Post-game series [decided 2026-12-04: "a post Radical Red series"]. Every fight, and both series, require Radical Red
@@ -65,9 +78,15 @@ NAMES = {'Elite 4 Pheobe': 'Elite 4 Phoebe'}   # the trainer's name as players s
 REQUIRED_SERIES = [['radicalred']]
 
 
-def fix_team(trainer):
-    """Applies the fixes above in place; returns what it changed."""
+def fix_team(trainer, fight):
+    """Applies the fixes above in place; returns what it changed (the item rule isn't listed: every fight gets it)."""
     changes = []
+    trainer['battleRules'] = dict(BATTLE_RULES)
+    for p in trainer['team']:
+        evs = EVS.get(fight, {}).get(p['species'])
+        if evs and not p.get('evs'):
+            p['evs'] = dict(evs)
+            changes.append(f"{p['species']} EVs none -> " + ' / '.join(f'{v} {k}' for k, v in evs.items()))
     if trainer.get('name') in NAMES:
         changes.append(f"name {trainer['name']} -> {NAMES[trainer['name']]}")
         trainer['name'] = NAMES[trainer['name']]
@@ -174,10 +193,10 @@ def main():
             content = z.read(n)
             data = json.loads(content)                # fail loudly on anything that isn't JSON
             if rel.startswith('trainers/'):
-                changes = fix_team(data)
+                changes = fix_team(data, stem(rel))
                 if changes:
                     fixed[stem(rel)] = changes
-                    content = (json.dumps(data, indent=4, ensure_ascii=False) + '\n').encode()
+                content = (json.dumps(data, indent=4, ensure_ascii=False) + '\n').encode()
             elif rel.startswith('mobs/trainers/single/') or rel.startswith('series/'):
                 data['requiredSeries'] = REQUIRED_SERIES
                 content = (json.dumps(data, indent=4, ensure_ascii=False) + '\n').encode()
@@ -211,8 +230,10 @@ def main():
             'conditions': {'count': 1, 'entity': {'type': None}, 'trainer_ids': [f], 'trainer_type': None}}}},
             indent=4) + '\n')
     (DATA_OUT / 'license-astro-mons.txt').write_text(LICENSE + '\nChanged in these copies: every fight\'s spawn file and both '
-        'series require the Radical Red series completed ("requiredSeries": [["radicalred"]]), and these teams\' forms, held '
-        'items and moves, which the data pack gives in a form RCT or Cobblemon don\'t read:\n'
+        'series require the Radical Red series completed ("requiredSeries": [["radicalred"]]); every fight allows 2 bag items '
+        'per side, as Radical Red\'s gyms do ("battleRules": {"maxItemUses": 2}); and in these teams, forms, held items and '
+        'moves the data pack gives in a form RCT or Cobblemon don\'t read, and EVs it leaves out (the usual spread for '
+        'the Pokémon\'s nature and moves):\n'
         + ''.join(f'- {t}: {"; ".join(c)}\n' for t, c in sorted(fixed.items())))
     for t, c in sorted(fixed.items()):
         print(f'fixed {t}: {"; ".join(c)}')

@@ -634,7 +634,7 @@ hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2a790fe5d2bcf448f582e03902735cef125c622f7c71f333d76f3aa8a3caaf25"
+hash = "618daac49ae6bce4a0a36ec14bba681e5af0cc02e364d0beffcf62427b4f4b00"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -4863,7 +4863,7 @@ hash = "9f19258f56f81fd34466cb19d82c0f3ff59eeed2661876da91bfd1e6f7ec9172"
 
 [[files]]
 file = "kubejs/data/rctmod/license-astro-mons.txt"
-hash = "c82a385718a9de900ae3be607c7a7ef13082647858a3f2ca95fe252497f121a4"
+hash = "a3465c3c11105150f58eb433ae8f977c18c3fed0d1e979cad1366f7880dceb76"
 
 [[files]]
 file = "kubejs/data/rctmod/license.txt"
@@ -5071,111 +5071,111 @@ hash = "9e2ac652931490fece5a963f2ba5e3d5c2426a96fcf7223456a4814f9f80d35e"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_champion_red.json"
-hash = "5dd15b7bc138a5e4ec18eaab0a79dae6c3006c9307cced780e7efde515d80780"
+hash = "c28dd9b3df587756177c7070b0461eee49e8f254f1fc84697305e1a0b3914800"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_drake.json"
-hash = "8695ac938b27d588093bf191dbcf64b485e0c3b8b850fde857959b392ad6264d"
+hash = "1d8312dd07e3d34277a6fad93557ae5bdbb173d34342342db42084ba7cee0822"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_falkner.json"
-hash = "c614cab98f60c835994c63aec48e7d2b9eea34bdd3e5922e23b20a781262504c"
+hash = "ad75e1b5bc2178f20139524fc4cbde115b78f808ff28d77d90a9a54b517c1791"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_glacia.json"
-hash = "e7756932a280d93098c4e3289c9febf7b5a21ed2e1ce3e3e1be380806a803f80"
+hash = "2a9e5c1d0f67c9e8d78f8820c20943f75e82865a9f08dff12429087a43b3b7c1"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_greta.json"
-hash = "8bda1dab4c804aa6eac852096b1825ec6d659f98ef678d9572e99ff9a6dd82e0"
+hash = "73556e45ccfa2042ad2810f83f52ef80a2b20fea9af289550e3fb00975289ae5"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_grimsley.json"
-hash = "c8c8d3030c5726c517ec36a68e95d45f0e5720b163aa515928ac87d8551b66d4"
+hash = "b59f1c05e070302ae1c7364603d00c70eb53ef58a273bee35eae6b847ca6e241"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_maylene.json"
-hash = "dfeb48065469e47c9d7b868f17b1027a55bb54aebaecceacbd257bd65f73296f"
+hash = "2cd6a4d7d0069113271bdb0817e31cabb574bae02c896f58e328b4eda1cf5fb0"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_milo.json"
-hash = "d955aa2f26e876b1e97db5b65b1102531152229c436dd550a15f643ea1fa7bbb"
+hash = "4d0eb1cc395e1661693f472ac213b132d135fed72d8145046effc0080e57d7c0"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_morty.json"
-hash = "be4191b387c20adaa7440a342a73f72926a1c9daac070d7320926a9d797eedbf"
+hash = "616a84f0bda440170559af204fa866286e64ce8a7bb5796ae135ba35db48b126"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_sabrina.json"
-hash = "94d7fd5c692b6eb9fbbecf185365e8bd3cbee7c965bbc295df8f5842b2a7c2a7"
+hash = "f00dcd0cc1809d77abca67de1167575c88a10e1c51d4d19a01057d7fc01efb07"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_valerie.json"
-hash = "274f0735caf23c93bae0ba9fc2213bb5f6d1f49713ff53625b51da6424072a10"
+hash = "42ad8564d96547bee71f9063788de32e1f031ece4372a1fedfeb011bc875bc39"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_viola.json"
-hash = "ef6eb4dabbfcdaab8974e3a115f47efe7f284e4f0a159b80cbb8de57396cf129"
+hash = "0fabc3dbc3eaf8a65d83bfa473f116986fcac374824acc06cae1c9b73dd4e8a1"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_wallace.json"
-hash = "d3f481ad484008c038954d75af55cbe17dba01181e54c3dce175850de20b572d"
+hash = "ee7ace2541ee31ab42bda421b41c8c602622b0c673f8986cfbc60c01ac6dfe1f"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_wattson.json"
-hash = "52171a3d97a50733795b61b5d0138cda556925fdf02c6b89449a5652f6ee0a15"
+hash = "351bef1810cbe2b7c953f0a04e97dd69c112519250c9e4ecca0242216f00826f"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_brock.json"
-hash = "068b55266662889b4365a13ae31b5a24649c000b0ced9ed92f282f12ddf4b05a"
+hash = "7e58a846bac558b600307ab671930f8e16e47f077b8dcfb80698e3f5873ff605"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_bugsy.json"
-hash = "3d19f5575276494d5b3e5b2e7f654ca770f4786166457b5e520330ef9cf7aa07"
+hash = "fa6ab529a5e4715fcb0c36b0e0af2b62e21bed1543c6b33040424608e2c02b93"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_champion_astro.json"
-hash = "6528dbdf5d7a379a54cc76dca307464d3ceb6a2377dcc7c8d53f80e4cb15783c"
+hash = "347bab92a640d02dd51a98ce392b84ac6acb844f1c0fed9f45674ed6efc7cb76"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_cheren.json"
-hash = "c81bbfac370841f7d2aaa3b4466161222f280dfda51501e5f8beb4ad1656df42"
+hash = "65c47dcfc18daf479a510bc8c74e94d3642bf4f120cd48f1fc408465a4762928"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_erika.json"
-hash = "5fa4ef2b81c91bd090c7a787bc041a1350d13e1a86c85c89b36ee6b0b1d8cb23"
+hash = "36b6a559f09aa9e473943a410aa461c948489ef7807e1ccc26987356892d6c60"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_flannery.json"
-hash = "63b5a8c411ec71755fe0b90c2c77ac5f099121839f5f2a1dec6b32444c279398"
+hash = "fd674b6d54d178f417dbe966200dd57e36d437d0faa4d8b66495a6a387085195"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_giovanni.json"
-hash = "fc1e59bb58830d881431a9e9d668a14db63b2e209779642f54e749dc9b354ead"
+hash = "f9b8b44cf94e6ba1fb72a4338a7b5ef6d1c15ce71ac9d07084fd91092c0af660"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_janine.json"
-hash = "e85b924ce1e4dad91308800745e6bf98789d740df498229f9ec3654da04fb156"
+hash = "742bd09d5ab4b17f77722e7bca398de74ffd4eab3683f09ee950d026575f3fd9"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_misty.json"
-hash = "919a6f2143cb0d823993a74ca6ce2381b7e12a9c1b58bb36276daab66bd738b1"
+hash = "bd35621d07c08678443b4c21c2baec0e5469096913b9f1076143991820075153"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_olympia.json"
-hash = "c3c99a85c623148dbd540b960fe223e05029f74cebdca99a0bbf7435c037f8a0"
+hash = "8a0674638cfb5c9e211de19a335b15c2e6d7c2e47370f85d49a06bb340137836"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_pheobe.json"
-hash = "e6db0cbe063fc0215002a6880c324c56db957e09db26102372a83835503625b6"
+hash = "9e8c06e4dd10a8796d33574f9a5ae919f235e1b2b207184375c623cdb1b56b12"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_steven.json"
-hash = "4d1e396bf5096f83fb9940664ff3c1c92221b6029a700120c42d6fb93b225c15"
+hash = "4acc45bcc0466db9ea08febfac6e58d396fea0ac919a9ef78950fd6bf054462a"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_winona.json"
-hash = "8f7fe0c8bc05ae0b60429adc395701d7bdef790d07ac99026df224d3c18c989d"
+hash = "72525dedf8e352005e2d4911b4d03a66ed3b2bf85500543f70fe37fed0b90a60"
 
 [[files]]
 file = "kubejs/data/rgs/tags/worldgen/biome/celadon_gym.json"

@@ -1,183 +1,186 @@
 {
-  "name": "Bugsy",
-  "ai": {
-    "type": "rb"
-  },
-  "battleFormat": "GEN_9_SINGLES",
-  "team": [
-    {
-      "species": "lokix",
-      "gender": "MALE",
-      "level": 49,
-      "nature": "adamant",
-      "ability": "tintedlens",
-      "moveset": [
-        "firstimpression",
-        "suckerpunch",
-        "knockoff",
-        "axekick"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "spe": 252
-      },
-      "heldItem": "black_glasses",
-      "gimmicks": {
-        "tera": "dark"
-      }
+    "name": "Bugsy",
+    "ai": {
+        "type": "rb"
     },
-    {
-      "species": "gliscor",
-      "level": 49,
-      "nature": "jolly",
-      "ability": "poisonheal",
-      "moveset": [
-        "substitute",
-        "swordsdance",
-        "dualwingbeat",
-        "earthquake"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "toxic_orb",
-      "gimmicks": {
-        "tera": "water"
-      }
-    },
-    {
-      "species": "drapion",
-      "gender": "MALE",
-      "level": 50,
-      "nature": "jolly",
-      "ability": "sniper",
-      "moveset": [
-        "swordsdance",
-        "crosspoison",
-        "nightslash",
-        "xscissor"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "spe": 252
-      },
-      "heldItem": "scope_lens",
-      "gimmicks": {
-        "tera": "bug"
-      }
-    },
-    {
-      "species": "scizor",
-      "gender": "FEMALE",
-      "level": 50,
-      "nature": "adamant",
-      "ability": "technician",
-      "moveset": [
-        "swordsdance",
-        "bulletpunch",
-        "bugbite",
-        "aerialace"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "hp": 252,
-        "atk": 252
-      },
-      "heldItem": "occa_berry",
-      "gimmicks": {
-        "tera": "water"
-      }
-    },
-    {
-      "species": "volcarona",
-      "level": 50,
-      "nature": "modest",
-      "ability": "flamebody",
-      "moveset": [
-        "quiverdance",
-        "bugbuzz",
-        "fierydance",
-        "gigadrain"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "spa": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "focus_sash",
-      "gimmicks": {
-        "tera": "grass"
-      }
-    },
-    {
-      "species": "beedrill",
-      "gender": "FEMALE",
-      "level": 51,
-      "nature": "adamant",
-      "ability": "sniper",
-      "moveset": [
-        "uturn",
-        "poisonjab",
-        "xscissor",
-        "fellstinger"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "spe": 252
-      },
-      "heldItem": "mega_showdown:beedrillite",
-      "gimmicks": {
-        "tera": "bug"
-      }
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "lokix",
+            "gender": "MALE",
+            "level": 49,
+            "nature": "adamant",
+            "ability": "tintedlens",
+            "moveset": [
+                "firstimpression",
+                "suckerpunch",
+                "knockoff",
+                "axekick"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "black_glasses",
+            "gimmicks": {
+                "tera": "dark"
+            }
+        },
+        {
+            "species": "gliscor",
+            "level": 49,
+            "nature": "jolly",
+            "ability": "poisonheal",
+            "moveset": [
+                "substitute",
+                "swordsdance",
+                "dualwingbeat",
+                "earthquake"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "toxic_orb",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "drapion",
+            "gender": "MALE",
+            "level": 50,
+            "nature": "jolly",
+            "ability": "sniper",
+            "moveset": [
+                "swordsdance",
+                "crosspoison",
+                "nightslash",
+                "xscissor"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "scope_lens",
+            "gimmicks": {
+                "tera": "bug"
+            }
+        },
+        {
+            "species": "scizor",
+            "gender": "FEMALE",
+            "level": 50,
+            "nature": "adamant",
+            "ability": "technician",
+            "moveset": [
+                "swordsdance",
+                "bulletpunch",
+                "bugbite",
+                "aerialace"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252
+            },
+            "heldItem": "occa_berry",
+            "gimmicks": {
+                "tera": "water"
+            }
+        },
+        {
+            "species": "volcarona",
+            "level": 50,
+            "nature": "modest",
+            "ability": "flamebody",
+            "moveset": [
+                "quiverdance",
+                "bugbuzz",
+                "fierydance",
+                "gigadrain"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "grass"
+            }
+        },
+        {
+            "species": "beedrill",
+            "gender": "FEMALE",
+            "level": 51,
+            "nature": "adamant",
+            "ability": "sniper",
+            "moveset": [
+                "uturn",
+                "poisonjab",
+                "xscissor",
+                "fellstinger"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:beedrillite",
+            "gimmicks": {
+                "tera": "bug"
+            }
+        }
+    ],
+    "battleRules": {
+        "maxItemUses": 2
     }
-  ]
 }

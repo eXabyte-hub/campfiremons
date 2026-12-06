@@ -186,5 +186,8 @@
                 "tera": "flying"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

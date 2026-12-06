@@ -153,5 +153,8 @@
                 "tera": "bug"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

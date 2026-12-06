@@ -181,5 +181,8 @@
                 "tera": "grass"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

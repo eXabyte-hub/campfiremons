@@ -184,5 +184,8 @@
                 "tera": "psychic"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

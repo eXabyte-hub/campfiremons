@@ -1,157 +1,160 @@
 {
-  "name": "Apocalypse Morty",
-  "ai": {
-    "type": "rb",
-    "data": {
-      "canTera": true
+    "name": "Apocalypse Morty",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "dusclops",
+            "level": 34,
+            "nature": "careful",
+            "ability": "pressure",
+            "moveset": [
+                "painsplit",
+                "willowisp",
+                "shadowsneak",
+                "payback"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 4,
+                "spd": 252
+            },
+            "heldItem": "eviolite",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        },
+        {
+            "species": "mimikyu",
+            "level": 34,
+            "nature": "jolly",
+            "ability": "disguise",
+            "moveset": [
+                "swordsdance",
+                "playrough",
+                "drainpunch",
+                "shadowsneak"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "life_orb",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        },
+        {
+            "species": "polteageist",
+            "level": 34,
+            "nature": "modest",
+            "ability": "cursedbody",
+            "moveset": [
+                "shellsmash",
+                "storedpower",
+                "shadowball",
+                "gigadrain"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "white_herb",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        },
+        {
+            "species": "shedinja",
+            "level": 34,
+            "nature": "adamant",
+            "ability": "wonderguard",
+            "moveset": [
+                "honeclaws",
+                "xscissor",
+                "poltergeist",
+                "shadowsneak"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "def": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        },
+        {
+            "species": "houndstone",
+            "level": 35,
+            "nature": "adamant",
+            "ability": "fluffy",
+            "moveset": [
+                "bodypress",
+                "crunch",
+                "poltergeist",
+                "playrough"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "atk": 252,
+                "spd": 4
+            },
+            "heldItem": "assault_vest",
+            "gimmicks": {
+                "tera": "ghost"
+            }
+        }
+    ],
+    "battleRules": {
+        "maxItemUses": 2
     }
-  },
-  "battleFormat": "GEN_9_SINGLES",
-  "team": [
-    {
-      "species": "dusclops",
-      "level": 34,
-      "nature": "careful",
-      "ability": "pressure",
-      "moveset": [
-        "painsplit",
-        "willowisp",
-        "shadowsneak",
-        "payback"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "hp": 252,
-        "atk": 4,
-        "spd": 252
-      },
-      "heldItem": "eviolite",
-      "gimmicks": {
-        "tera": "ghost"
-      }
-    },
-    {
-      "species": "mimikyu",
-      "level": 34,
-      "nature": "jolly",
-      "ability": "disguise",
-      "moveset": [
-        "swordsdance",
-        "playrough",
-        "drainpunch",
-        "shadowsneak"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "life_orb",
-      "gimmicks": {
-        "tera": "ghost"
-      }
-    },
-    {
-      "species": "polteageist",
-      "level": 34,
-      "nature": "modest",
-      "ability": "cursedbody",
-      "moveset": [
-        "shellsmash",
-        "storedpower",
-        "shadowball",
-        "gigadrain"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "spa": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "white_herb",
-      "gimmicks": {
-        "tera": "ghost"
-      }
-    },
-    {
-      "species": "shedinja",
-      "level": 34,
-      "nature": "adamant",
-      "ability": "wonderguard",
-      "moveset": [
-        "honeclaws",
-        "xscissor",
-        "poltergeist",
-        "shadowsneak"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "def": 4,
-        "spe": 252
-      },
-      "heldItem": "focus_sash",
-      "gimmicks": {
-        "tera": "ghost"
-      }
-    },
-    {
-      "species": "houndstone",
-      "level": 35,
-      "nature": "adamant",
-      "ability": "fluffy",
-      "moveset": [
-        "bodypress",
-        "crunch",
-        "poltergeist",
-        "playrough"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "hp": 252,
-        "atk": 252,
-        "spd": 4
-      },
-      "heldItem": "assault_vest",
-      "gimmicks": {
-        "tera": "ghost"
-      }
-    }
-  ]
 }

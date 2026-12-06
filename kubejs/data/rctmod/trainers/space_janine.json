@@ -56,7 +56,11 @@
                 "spd": 31,
                 "spe": 31
             },
-            "evs": {},
+            "evs": {
+                "hp": 4,
+                "atk": 252,
+                "spe": 252
+            },
             "heldItem": "silver_powder",
             "gimmicks": {
                 "tera": "ground"
@@ -178,5 +182,8 @@
                 "tera": "grass"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

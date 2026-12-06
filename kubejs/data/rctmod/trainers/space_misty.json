@@ -1,104 +1,123 @@
 {
-  "name": "Misty",
-  "ai": {
-    "type": "rb"
-  },
-  "battleFormat": "GEN_9_SINGLES",
-  "team": [
-    {
-      "species": "politoed",
-      "gender": "MALE",
-      "level": 32,
-      "nature": "modest",
-      "ability": "drizzle",
-      "moveset": [
-        "focusblast",
-        "weatherball",
-        "icebeam",
-        "mudshot"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {},
-      "heldItem": "eject_button",
-      "gimmicks": {
-        "teraType": "rock"
-      }
+    "name": "Misty",
+    "ai": {
+        "type": "rb"
     },
-    {
-      "species": "ludicolo",
-      "gender": "MALE",
-      "level": 33,
-      "nature": "modest",
-      "ability": "swiftswim",
-      "moveset": [
-        "energyball",
-        "icebeam",
-        "hydropump",
-        "knockoff"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {},
-      "heldItem": "life_orb"
-    },
-    {
-      "species": "starmie",
-      "gender": "FEMALE",
-      "level": 35,
-      "nature": "timid",
-      "ability": "naturalcure",
-      "moveset": [
-        "hydropump",
-        "flipturn",
-        "icebeam",
-        "psychic"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {},
-      "heldItem": "choice_specs"
-    },
-    {
-      "species": "crawdaunt",
-      "gender": "FEMALE",
-      "level": 34,
-      "nature": "adamant",
-      "ability": "adaptability",
-      "moveset": [
-        "dragondance",
-        "knockoff",
-        "crabhammer",
-        "aquajet"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {},
-      "heldItem": "focus_sash"
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "politoed",
+            "gender": "MALE",
+            "level": 32,
+            "nature": "modest",
+            "ability": "drizzle",
+            "moveset": [
+                "focusblast",
+                "weatherball",
+                "icebeam",
+                "mudshot"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spd": 4
+            },
+            "heldItem": "eject_button",
+            "gimmicks": {
+                "teraType": "rock"
+            }
+        },
+        {
+            "species": "ludicolo",
+            "gender": "MALE",
+            "level": 33,
+            "nature": "modest",
+            "ability": "swiftswim",
+            "moveset": [
+                "energyball",
+                "icebeam",
+                "hydropump",
+                "knockoff"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 4,
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "life_orb"
+        },
+        {
+            "species": "starmie",
+            "gender": "FEMALE",
+            "level": 35,
+            "nature": "timid",
+            "ability": "naturalcure",
+            "moveset": [
+                "hydropump",
+                "flipturn",
+                "icebeam",
+                "psychic"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "choice_specs"
+        },
+        {
+            "species": "crawdaunt",
+            "gender": "FEMALE",
+            "level": 34,
+            "nature": "adamant",
+            "ability": "adaptability",
+            "moveset": [
+                "dragondance",
+                "knockoff",
+                "crabhammer",
+                "aquajet"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 4,
+                "atk": 252,
+                "spe": 252
+            },
+            "heldItem": "focus_sash"
+        }
+    ],
+    "battleRules": {
+        "maxItemUses": 2
     }
-  ]
 }

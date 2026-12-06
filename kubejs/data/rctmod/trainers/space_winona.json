@@ -185,5 +185,8 @@
                 "tera": "dragon"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

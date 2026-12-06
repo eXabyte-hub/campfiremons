@@ -2,6 +2,15 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.77
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Run & Bun fights allow 2 items.** Like Radical Red's gyms, Space and Apocalypse fights now let you use 2 items
+  from your bag per battle. Before, you could heal as often as you liked.
+- **Space Misty and Janine hit harder.** Five of their Pokémon had no training (EVs) at all, unlike every other
+  Pokémon in both series. They now have full spreads.
+
 ## v0.1.76
 
 Already playing? Just press Play: the pack updates itself.

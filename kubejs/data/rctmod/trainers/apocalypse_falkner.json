@@ -1,125 +1,128 @@
 {
-  "name": "Apocalypse Falkner",
-  "ai": {
-    "type": "rb"
-  },
-  "battleFormat": "GEN_9_SINGLES",
-  "team": [
-    {
-      "species": "chatot",
-      "level": 14,
-      "nature": "timid",
-      "ability": "keeneye",
-      "moveset": [
-        "roost",
-        "uproar",
-        "chatter",
-        "partingshot"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "spa": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "silk_scarf",
-      "gimmicks": {
-        "tera": "normal"
-      }
+    "name": "Apocalypse Falkner",
+    "ai": {
+        "type": "rb"
     },
-    {
-      "species": "wattrel",
-      "level": 14,
-      "nature": "timid",
-      "ability": "competitive",
-      "moveset": [
-        "voltswitch",
-        "airslash",
-        "electroweb",
-        "roost"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "spa": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "magnet",
-      "gimmicks": {
-        "tera": "electric"
-      }
-    },
-    {
-      "species": "delibird",
-      "level": 14,
-      "nature": "jolly",
-      "ability": "hustle",
-      "moveset": [
-        "destinybond",
-        "iceshard",
-        "dualwingbeat",
-        "tripleaxel"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "wide_lens",
-      "gimmicks": {
-        "tera": "ice"
-      }
-    },
-    {
-      "species": "cramorant",
-      "level": 15,
-      "nature": "timid",
-      "ability": "gulpmissile",
-      "moveset": [
-        "surf",
-        "airslash",
-        "belch",
-        "whirlpool"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "spa": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "sitrus_berry",
-      "gimmicks": {
-        "tera": "flying"
-      }
+    "battleFormat": "GEN_9_SINGLES",
+    "team": [
+        {
+            "species": "chatot",
+            "level": 14,
+            "nature": "timid",
+            "ability": "keeneye",
+            "moveset": [
+                "roost",
+                "uproar",
+                "chatter",
+                "partingshot"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "silk_scarf",
+            "gimmicks": {
+                "tera": "normal"
+            }
+        },
+        {
+            "species": "wattrel",
+            "level": 14,
+            "nature": "timid",
+            "ability": "competitive",
+            "moveset": [
+                "voltswitch",
+                "airslash",
+                "electroweb",
+                "roost"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "magnet",
+            "gimmicks": {
+                "tera": "electric"
+            }
+        },
+        {
+            "species": "delibird",
+            "level": 14,
+            "nature": "jolly",
+            "ability": "hustle",
+            "moveset": [
+                "destinybond",
+                "iceshard",
+                "dualwingbeat",
+                "tripleaxel"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "wide_lens",
+            "gimmicks": {
+                "tera": "ice"
+            }
+        },
+        {
+            "species": "cramorant",
+            "level": 15,
+            "nature": "timid",
+            "ability": "gulpmissile",
+            "moveset": [
+                "surf",
+                "airslash",
+                "belch",
+                "whirlpool"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "sitrus_berry",
+            "gimmicks": {
+                "tera": "flying"
+            }
+        }
+    ],
+    "battleRules": {
+        "maxItemUses": 2
     }
-  ]
 }

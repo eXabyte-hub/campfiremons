@@ -185,5 +185,8 @@
                 "tera": "steel"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

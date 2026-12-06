@@ -182,5 +182,8 @@
                 "tera": "fighting"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

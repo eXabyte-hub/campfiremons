@@ -20,7 +20,7 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 The files the data pack also carries that aren't here, and why, are listed in tools/import_astro_trainers.py, which
 writes these. Everything else is as the packs ship it, apart from the fixes below.
 
-Changed in these copies: every fight's spawn file and both series require the Radical Red series completed ("requiredSeries": [["radicalred"]]), and these teams' forms, held items and moves, which the data pack gives in a form RCT or Cobblemon don't read:
+Changed in these copies: every fight's spawn file and both series require the Radical Red series completed ("requiredSeries": [["radicalred"]]); every fight allows 2 bag items per side, as Radical Red's gyms do ("battleRules": {"maxItemUses": 2}); and in these teams, forms, held items and moves the data pack gives in a form RCT or Cobblemon don't read, and EVs it leaves out (the usual spread for the Pokémon's nature and moves):
 - apocalypse_champion_red: arcanine form hisuian -> aspects hisuian; latios item mega_showdown:souldew -> mega_showdown:soul_dew
 - apocalypse_drake: goodra aspect hisuian -> aspects hisuian
 - apocalypse_greta: ragingbolt item booster_energy -> mega_showdown:booster_energy
@@ -35,7 +35,8 @@ Changed in these copies: every fight's spawn file and both series require the Ra
 - space_cheren: zoroark aspect hisuian -> aspects hisuian
 - space_flannery: lilligant aspect hisuian -> aspects hisuian
 - space_giovanni: landorus aspect therian-forme -> aspects therian-forme; kommoo move scaleshoot -> scaleshot
-- space_janine: ironmoth item booster_energy -> mega_showdown:booster_energy
+- space_janine: scolipede EVs none -> 4 hp / 252 atk / 252 spe; ironmoth item booster_energy -> mega_showdown:booster_energy
+- space_misty: politoed EVs none -> 252 hp / 252 spa / 4 spd; ludicolo EVs none -> 4 hp / 252 spa / 252 spe; starmie EVs none -> 252 spa / 4 spd / 252 spe; crawdaunt EVs none -> 4 hp / 252 atk / 252 spe
 - space_olympia: latios item soul_dew -> mega_showdown:soul_dew
 - space_pheobe: name Elite 4 Pheobe -> Elite 4 Phoebe; fluttermane item booster_energy -> mega_showdown:booster_energy
 - space_winona: shaymin aspect sky-forme -> aspects sky-forme

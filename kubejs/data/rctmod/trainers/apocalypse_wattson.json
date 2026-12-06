@@ -182,5 +182,8 @@
                 "tera": "electric"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

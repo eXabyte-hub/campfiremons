@@ -186,5 +186,8 @@
                 "tera": "fire"
             }
         }
-    ]
+    ],
+    "battleRules": {
+        "maxItemUses": 2
+    }
 }

@@ -41,7 +41,7 @@ HUB = ('Run \\& Bun', 'Post-game: two new journeys', [
     'Falkner to Champions Red and Greta. Gym leaders, an Elite Four and a Champion each, levels 13 to 100.',
     '',
     'Their trainers have competitive teams, some fight double battles, and all of them use the &eRun \\& Bun AI&r: '
-    'they play like a strong human player.',
+    'they play like a strong human player. As in Radical Red\'s gyms, you can use 2 items from your bag in each fight.',
     '',
     '&eStarting one:&r type &e/series space&r or &e/series apocalypse&r. It\'s a fresh run: your level cap starts again '
     f'at {INITIAL_CAP} and rises with each fight you win, so build a new team. Trainers won\'t battle a team above your '

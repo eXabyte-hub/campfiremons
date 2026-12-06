@@ -1,186 +1,189 @@
 {
-  "name": "Elite 4 Steven",
-  "ai": {
-    "type": "rb",
-    "data": {
-      "canTera": true
+    "name": "Elite 4 Steven",
+    "ai": {
+        "type": "rb",
+        "data": {
+            "canTera": true
+        }
+    },
+    "battleFormat": "GEN_9_DOUBLES",
+    "team": [
+        {
+            "species": "gholdengo",
+            "gender": "MALE",
+            "level": 72,
+            "nature": "timid",
+            "ability": "goodasgold",
+            "moveset": [
+                "makeitrain",
+                "shadowball",
+                "thunderbolt",
+                "flashcannon"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spe": 252
+            },
+            "heldItem": "choice_specs",
+            "gimmicks": {
+                "tera": "steel"
+            }
+        },
+        {
+            "species": "tornadus",
+            "level": 72,
+            "nature": "timid",
+            "ability": "prankster",
+            "moveset": [
+                "tailwind",
+                "bleakwindstorm",
+                "raindance",
+                "icywind"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "spa": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "focus_sash",
+            "gimmicks": {
+                "tera": "dark"
+            }
+        },
+        {
+            "species": "archaludon",
+            "level": 74,
+            "nature": "modest",
+            "ability": "stamina",
+            "moveset": [
+                "electroshot",
+                "bodypress",
+                "dracometeor",
+                "flashcannon"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spe": 4
+            },
+            "heldItem": "assault_vest",
+            "gimmicks": {
+                "tera": "electric"
+            }
+        },
+        {
+            "species": "magearna",
+            "level": 74,
+            "nature": "modest",
+            "ability": "soulheart",
+            "moveset": [
+                "shiftgear",
+                "drainingkiss",
+                "storedpower",
+                "flashcannon"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 0,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "hp": 252,
+                "spa": 252,
+                "spe": 4
+            },
+            "heldItem": "weakness_policy",
+            "gimmicks": {
+                "tera": "psychic"
+            }
+        },
+        {
+            "species": "kingambit",
+            "level": 74,
+            "nature": "adamant",
+            "ability": "defiant",
+            "moveset": [
+                "protect",
+                "swordsdance",
+                "suckerpunch",
+                "kowtowcleave"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "hp": 252,
+                "spd": 4
+            },
+            "heldItem": "black_glasses",
+            "gimmicks": {
+                "tera": "dark"
+            }
+        },
+        {
+            "species": "metagross",
+            "level": 75,
+            "nature": "adamant",
+            "ability": "clearbody",
+            "moveset": [
+                "agility",
+                "meteormash",
+                "psychicfangs",
+                "icepunch"
+            ],
+            "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+            },
+            "evs": {
+                "atk": 252,
+                "spd": 4,
+                "spe": 252
+            },
+            "heldItem": "mega_showdown:metagrossite",
+            "gimmicks": {
+                "tera": "steel"
+            }
+        }
+    ],
+    "battleRules": {
+        "maxItemUses": 2
     }
-  },
-  "battleFormat": "GEN_9_DOUBLES",
-  "team": [
-    {
-      "species": "gholdengo",
-      "gender": "MALE",
-      "level": 72,
-      "nature": "timid",
-      "ability": "goodasgold",
-      "moveset": [
-        "makeitrain",
-        "shadowball",
-        "thunderbolt",
-        "flashcannon"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "spa": 252,
-        "spe": 252
-      },
-      "heldItem": "choice_specs",
-      "gimmicks": {
-        "tera": "steel"
-      }
-    },
-    {
-      "species": "tornadus",
-      "level": 72,
-      "nature": "timid",
-      "ability": "prankster",
-      "moveset": [
-        "tailwind",
-        "bleakwindstorm",
-        "raindance",
-        "icywind"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "spa": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "focus_sash",
-      "gimmicks": {
-        "tera": "dark"
-      }
-    },
-    {
-      "species": "archaludon",
-      "level": 74,
-      "nature": "modest",
-      "ability": "stamina",
-      "moveset": [
-        "electroshot",
-        "bodypress",
-        "dracometeor",
-        "flashcannon"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "hp": 252,
-        "spa": 252,
-        "spe": 4
-      },
-      "heldItem": "assault_vest",
-      "gimmicks": {
-        "tera": "electric"
-      }
-    },
-    {
-      "species": "magearna",
-      "level": 74,
-      "nature": "modest",
-      "ability": "soulheart",
-      "moveset": [
-        "shiftgear",
-        "drainingkiss",
-        "storedpower",
-        "flashcannon"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 0,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "hp": 252,
-        "spa": 252,
-        "spe": 4
-      },
-      "heldItem": "weakness_policy",
-      "gimmicks": {
-        "tera": "psychic"
-      }
-    },
-    {
-      "species": "kingambit",
-      "level": 74,
-      "nature": "adamant",
-      "ability": "defiant",
-      "moveset": [
-        "protect",
-        "swordsdance",
-        "suckerpunch",
-        "kowtowcleave"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "hp": 252,
-        "spd": 4
-      },
-      "heldItem": "black_glasses",
-      "gimmicks": {
-        "tera": "dark"
-      }
-    },
-    {
-      "species": "metagross",
-      "level": 75,
-      "nature": "adamant",
-      "ability": "clearbody",
-      "moveset": [
-        "agility",
-        "meteormash",
-        "psychicfangs",
-        "icepunch"
-      ],
-      "ivs": {
-        "hp": 31,
-        "atk": 31,
-        "def": 31,
-        "spa": 31,
-        "spd": 31,
-        "spe": 31
-      },
-      "evs": {
-        "atk": 252,
-        "spd": 4,
-        "spe": 252
-      },
-      "heldItem": "mega_showdown:metagrossite",
-      "gimmicks": {
-        "tera": "steel"
-      }
-    }
-  ]
 }
