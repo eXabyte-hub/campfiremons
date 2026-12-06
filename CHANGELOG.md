@@ -17,6 +17,8 @@ Already playing? Just press Play: the pack updates itself.
 - **`/sins` takes the Ring of the Seven Deadly Sins off.** It won't come off by hand (that's its curse), and its
   boosts can make building awkward. `/sins off` puts it in your inventory, and `/sins on` puts it back on, with its
   level kept.
+- **Cobblemon PC Plus.** The PC gets a List view of every box at once, filters (type, level, IVs, EVs, nature,
+  ability, shiny and more), sorting by level, Pokédex number or any stat, favourites and type icons.
 - **Bug-type pollinators toned down.** Crops, berries and apricorns near a pasture with a Bug type now grow about one
   and a half times as fast, instead of twice as fast.
 

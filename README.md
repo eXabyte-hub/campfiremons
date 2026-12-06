@@ -95,11 +95,11 @@ Ask whoever runs the server for the address and to be added to the whitelist, th
 
 <!-- modlist:start -->
 <details>
-<summary>All 249 mods, plus resource packs and shaders (click to open)</summary>
+<summary>All 250 mods, plus resource packs and shaders (click to open)</summary>
 
 Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are only on players' computers, "server only" ones only on the server.
 
-### Mods (249)
+### Mods (250)
 
 | Name | Notes | From |
 | --- | --- | --- |
@@ -157,6 +157,7 @@ Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are 
 | [Cobblemon Expeditions](https://modrinth.com/project/HtRy1shF) |  | Modrinth |
 | [Cobblemon Party Extras](https://modrinth.com/project/x2wZP9kQ) |  | Modrinth |
 | [Cobblemon Pasture Loot](https://modrinth.com/project/XP2jcAo0) |  | Modrinth |
+| [Cobblemon PC Plus](https://modrinth.com/project/zPZ3SPik) | client only | Modrinth |
 | [Cobblemon PokeNav](https://modrinth.com/project/bI8Nt3uA) |  | Modrinth |
 | [Cobblemon Quests Reloaded](https://modrinth.com/project/agTMcrPN) |  | Modrinth |
 | [Cobblemon Quick Battle](https://modrinth.com/project/55fHndP6) |  | Modrinth |

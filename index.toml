@@ -5676,6 +5676,11 @@ hash = "281e0b560eaf82c09ce38b7044b299c392c0c961617c248131669f6b0f96eee0"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-pc-plus.pw.toml"
+hash = "05b87a8270ab9f17bf67ada789d03e0bd22bddde1530c7c0a2efd93ea87bc681"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-poke-labs.pw.toml"
 hash = "2da84c3a9135a26bef213c772a1ef5a56f0203b46197b953d5364985e1ac88b7"
 metafile = true
