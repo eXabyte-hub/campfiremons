@@ -586,7 +586,7 @@
 		""
 		"Switching never loses progress: your stage and everything it unlocked, your quests, Radical Red, and each series carry on where you left them. &e/series&r on its own shows where you are."
 		""
-		"The fights turn up in the wild like key fights: one at a time, in order, each once you've beaten the one before. Each quest below says where."
+		"The fights turn up in the wild like key fights: one at a time, in order, each once you've beaten the one before. Each quest below says where. Ones you've beaten can come back for a rematch, without the chat alert."
 	]
 	quest.1C6B3CFEF5D5F4EB.title: "The Run \\& Bun AI"
 	quest.1C6B3CFEF5D5F4EB.quest_subtitle: "How they battle"

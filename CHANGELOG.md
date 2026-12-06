@@ -2,6 +2,16 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.75
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Run & Bun quests no longer wait for a tick.** The quest at the start of the Run & Bun chapter now completes itself
+  once you're Champion. It used to need ticking, and until it was, the Space and Apocalypse fight quests stayed locked
+  and didn't count your wins.
+- **No spawn alert for fights you've already beaten.** Trainers you've beaten can still turn up for a rematch, but the
+  chat alert is now only for your next fight.
+
 ## v0.1.74
 
 Already playing? Just press Play: the pack updates itself.

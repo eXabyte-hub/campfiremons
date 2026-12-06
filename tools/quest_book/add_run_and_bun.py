@@ -51,7 +51,7 @@ HUB = ('Run \\& Bun', 'Post-game: two new journeys', [
     'carry on where you left them. &e/series&r on its own shows where you are.',
     '',
     'The fights turn up in the wild like key fights: one at a time, in order, each once you\'ve beaten the one before. '
-    'Each quest below says where.',
+    'Each quest below says where. Ones you\'ve beaten can come back for a rematch, without the chat alert.',
 ])
 AI = ('The Run \\& Bun AI', 'How they battle', [
     'Based on the Pokémon Run \\& Bun romhack\'s battle AI:',
@@ -126,7 +126,11 @@ def main():
     if ch.path.exists():
         print('The Run & Bun chapter is already in the book')
         return
-    hub = ch.quest(0, 0, 'rctmod:trainer_card', [bb.t_check()], [bb.r_xp(3)], *HUB, shape='gear', size=2.5,
+    # The hub completes itself with Radical Red's last stage (the advancement the "Champion!" quest uses): as a tick box,
+    # a player who never ticked it had every fight quest locked, and a fight won meanwhile never completed its quest
+    # [fixed 2026-12-06]. In the live book its task kept the tick box's id, so players who ticked it keep it.
+    hub = ch.quest(0, 0, 'rctmod:trainer_card', [{'advancement': 'campfiremons:stage/9', 'criterion': '', 'id': bb.new_id(),
+                                                  'type': 'advancement'}], [bb.r_xp(3)], *HUB, shape='gear', size=2.5,
                    deps=[CHAMPION_QUEST])
     ch.quest(-3.2, -1.4, bb.poke_icon('porygon2'), [bb.t_check()], [bb.r_xp(1)], *AI, shape='rsquare', deps=[hub],
              hide_lines=True, optional=True)

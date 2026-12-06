@@ -55,8 +55,10 @@
 			shape: "gear"
 			size: 2.5d
 			tasks: [{
+				advancement: "campfiremons:stage/9"
+				criterion: ""
 				id: "19085A3735A81294"
-				type: "checkmark"
+				type: "advancement"
 			}]
 			x: 0.0d
 			y: 0.0d

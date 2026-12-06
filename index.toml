@@ -570,7 +570,7 @@ hash = "23f7899f58d0293ed8de09c75ae6fd40f08b1bee9c15b531815d557ecd7734d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/run_and_bun.snbt"
-hash = "61259cc90670cfe7b742d726135b9d7515827a3c0ad1e416fffe53127723167a"
+hash = "0318dfe033cceaa1c2307520690dd3111706656a9b74bed51c7f73a76a35f3f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stage_0.snbt"
@@ -634,7 +634,7 @@ hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0f01a9204fe31b5f692124a603e857b3947ab975e0dfdb88770a9f9a22e92c3e"
+hash = "2a790fe5d2bcf448f582e03902735cef125c622f7c71f333d76f3aa8a3caaf25"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -5287,7 +5287,7 @@ hash = "13c8df6de122fd82fc7294e1e88393b51793f65a2f2481c131c1eac499be6461"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/key_fight_alerts.js"
-hash = "b0831d4f6b6eac84e7871af9fda2648d632fee18989dc4d29e8626ec185ac2aa"
+hash = "13e848c418f549dfa2cd23598c19999a120def4a5bdb9b724dfe2d098b8c10be"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/key_fights.js"
