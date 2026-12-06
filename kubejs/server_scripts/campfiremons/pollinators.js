@@ -1,10 +1,12 @@
 // Bug types in a pasture pollinate (asked for on 2026-11-27): crops, berries and apricorns within POLLINATE_RADIUS blocks
-// of a Pasture Block holding a Bug-type Pokémon grow about twice as fast. Cobbleworkers jobs can only set a block property
+// of a Pasture Block holding a Bug-type Pokémon grow about one and a half times as fast (twice as fast until 2026-12-06,
+// when it was asked to be toned down: POLLINATE_BOOST). Cobbleworkers jobs can only set a block property
 // to a fixed value (no "one growth step", no bone meal), so this is a script rather than a job file; Bug types keep their
 // Cobbleworkers job (Apricorn Pickers) as well.
 // Every POLLINATE_TICKS, each such pasture gives every plant in range a chance of one extra random tick. Vanilla random-ticks
 // a block randomTickSpeed / 4096 times a game tick (about once a minute at the default 3), so a chance of
-// POLLINATE_TICKS * randomTickSpeed / 4096 doubles that; wet farmland and light still matter as usual. More Bug types, or
+// POLLINATE_BOOST * POLLINATE_TICKS * randomTickSpeed / 4096 adds POLLINATE_BOOST times vanilla's rate (0.5: half again);
+// wet farmland and light still matter as usual. More Bug types, or
 // overlapping pastures, don't add more. Like vanilla random ticks, it only happens with a player within 128 blocks.
 
 const $PolTagKey = Java.loadClass('net.minecraft.tags.TagKey')
@@ -16,6 +18,7 @@ const $PolParticles = Java.loadClass('net.minecraft.core.particles.ParticleTypes
 const $PolElementalTypes = Java.loadClass('com.cobblemon.mod.common.api.types.ElementalTypes')
 
 const POLLINATE_TICKS = 400 // 20 s
+const POLLINATE_BOOST = 0.5 // extra growth as a share of vanilla's: 0.5 = 1.5x as fast (was 1, twice as fast)
 const POLLINATE_RADIUS = 8 // blocks around the pasture, as Cobbleworkers' own jobs search (areaScanRadius)
 const POLLINATE_HEIGHT = 2 // blocks above and below the pasture
 const POLLINATE_TAGS = ['cobbleworkers:crops', 'cobblemon:crops', 'cobblemon:berries', 'cobblemon:apricorns']
@@ -48,7 +51,7 @@ function pollinate(level) {
   })
   let keys = Object.keys(pastures)
   if (keys.length == 0) return { pastures: 0, grew: 0 }
-  let chance = Math.min(1, POLLINATE_TICKS * level.getGameRules().getInt($PolGameRules.RULE_RANDOMTICKING) / 4096)
+  let chance = Math.min(1, POLLINATE_BOOST * POLLINATE_TICKS * level.getGameRules().getInt($PolGameRules.RULE_RANDOMTICKING) / 4096)
   let random = level.getRandom()
   let done = {}, grew = 0
   keys.forEach(key => {

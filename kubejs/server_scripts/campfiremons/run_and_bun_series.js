@@ -2,9 +2,16 @@
 // Space and Apocalypse (startup data from tools/import_astro_trainers.py) are post-game: only a player whose RCT
 // completed-series record has Radical Red can switch (freeroam's cap is 100, so before that it would skip the level
 // caps). RCT's own switch (`/rctmod player set series`, ops only) clears the player's beaten-trainer list unless it
-// goes into or back out of freeroam; this one calls TrainerPlayerData.setCurrentSeries(series, true), which keeps it,
-// so every series' progress survives any number of switches. Each series' level cap still comes from its own fights
-// (RCT: the next unbeaten key trainer of the current series), so Space starts at 15 however far Radical Red got.
+// goes into or back out of freeroam; this one calls TrainerPlayerData.setCurrentSeries(series, true), which keeps it.
+// Each series' level cap still comes from its own fights (RCT: the next unbeaten key trainer of the current series),
+// so Space starts at 15 however far Radical Red got.
+//
+// Keeping the list isn't enough on its own [fixed 2026-12-06: a player doing Space and Apocalypse side by side lost
+// both]: when RCT loads a player's data (login, server start) it re-adds each saved defeat through addProgressDefeat,
+// which only takes trainers of the current series (or, in freeroam, the series before it), so every other series'
+// progress was dropped at the next login. So each switch also saves the beaten trainers of the series being left in
+// the player's own data (CAMPFIREMONS_SERIES_PROGRESS) and puts the saved ones back when the player returns to a
+// series, through RCT's addProgressDefeat, which also updates the level cap.
 //
 //   /series                status and help
 //   /series space          start or resume Space          /series apocalypse   start or resume Apocalypse
@@ -15,6 +22,50 @@ const $RunBunPlayerState = Java.loadClass('com.gitlab.srcmc.rctmod.api.data.sync
 
 const RUNBUN_SERIES = {
   space: 'Space', apocalypse: 'Apocalypse', freeroam: 'freeroam', radicalred: 'Radical Red'
+}
+
+// The series with trainers whose progress /series keeps (freeroam has none of its own)
+const RUNBUN_TRAINER_SERIES = ['radicalred', 'space', 'apocalypse']
+const CAMPFIREMONS_SERIES_PROGRESS = 'campfiremonsSeriesProgress'
+
+function runBunInSeries(series, ids) {
+  let graph = $RunBunRCT.getInstance().getSeriesManager().getGraph(series)
+  return ids.filter(id => graph.get(id) != null)
+}
+
+function runBunSaved(saved, series) {
+  return saved.contains(series) ? String(saved.getString(series)).split(',').filter(id => id) : []
+}
+
+// Before leaving a series: save the beaten trainers of the one being left (RCT's list is the truth for it while the
+// player is in it; in freeroam, the series before it), and keep any other series' defeats still in RCT's list.
+function runBunSaveProgress(player, data) {
+  let ids = []
+  data.getDefeatedTrainerIds().forEach(id => ids.push(String(id)))
+  let current = String(data.getCurrentSeries())
+  let leaving = current == 'freeroam' ? String(data.getPreviousSeries()) : current
+  let saved = player.persistentData.getCompound(CAMPFIREMONS_SERIES_PROGRESS)
+  RUNBUN_TRAINER_SERIES.forEach(series => {
+    let inList = runBunInSeries(series, ids)
+    let keep = series == leaving ? inList
+      : runBunSaved(saved, series).concat(inList.filter(id => runBunSaved(saved, series).indexOf(id) < 0))
+    saved.putString(series, keep.join(','))
+  })
+  player.persistentData.put(CAMPFIREMONS_SERIES_PROGRESS, saved)
+}
+
+// After arriving in a series: put its saved beaten trainers back. Back in a series already completed, the last one
+// put back makes RCT record the completion again (and show its title), which would add bonus luck on every return, so
+// the count is set back.
+function runBunRestoreProgress(player, data, series) {
+  if (RUNBUN_TRAINER_SERIES.indexOf(series) < 0) return 0
+  let saved = player.persistentData.getCompound(CAMPFIREMONS_SERIES_PROGRESS)
+  let completions = () => { let n = data.getCompletedSeries().get(series); return n == null ? 0 : Number(n) }
+  let before = completions()
+  let restored = 0
+  runBunSaved(saved, series).forEach(id => { if (data.addProgressDefeat(id)) restored++ })
+  if (completions() > before) data.setSeriesCompletion(series, before)
+  return restored
 }
 
 function runBunState(player) {
@@ -48,7 +99,9 @@ function runBunSwitch(player, series) {
     player.tell(Text.gray(`You're already in ${RUNBUN_SERIES[series]}.`))
     return 0
   }
+  runBunSaveProgress(player, s.data)
   s.data.setCurrentSeries(series, true)
+  runBunRestoreProgress(player, s.data, series)
   // Keeping progress also keeps RCT's "current series completed" flag, and RCT only records a completion while that
   // flag is off, so a player arriving from finished Radical Red would never complete Space. removeProgressDefeat
   // clears the flag when the current series isn't complete, and removes nothing for an id that isn't in it.

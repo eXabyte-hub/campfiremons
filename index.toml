@@ -634,7 +634,7 @@ hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c125b6d8aef7ebd12d955a317cf7828575ef70d1641c135662f01db5361d5777"
+hash = "0f01a9204fe31b5f692124a603e857b3947ab975e0dfdb88770a9f9a22e92c3e"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -1608,6 +1608,10 @@ hash = "65028c3f47ea808ca32cd1a025e53a70fdb1267dd6b7392c8b40fdced7bfbaa8"
 [[files]]
 file = "kubejs/client_scripts/campfiremons/disconnect_screen.js"
 hash = "5dc708ae6c60c752a2f4216a36540cdf9431553f506de8a414ce6e9c3d3dc25a"
+
+[[files]]
+file = "kubejs/client_scripts/campfiremons/quick_battle_in_battle.js"
+hash = "2fb3d3e69d161e1736e832432e9a12f27faf3659417bd59ee62a696be6267f79"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -5319,7 +5323,7 @@ hash = "5fad2ef470f61f400d451dab97d08c57d1becc83b88d55feb5bda41ef076ebcc"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/pollinators.js"
-hash = "e96079c0ebb7c5875fc0db81b021db6dc8ec7ffadd474a45281a98963c4ee109"
+hash = "5da6782fe408a7f218967e8aea759bfe05b5ae481169f5198b3a39e915388150"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/removed_mobs.js"
@@ -5335,11 +5339,15 @@ hash = "a91d5a22b51a45b81c4b98e9f5c2f8066e4514475a742567d3c85414509a2b3a"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/run_and_bun_series.js"
-hash = "1abaa1b0ecfdc5d5643556430202a27eb291ffebf740b08374af062a4933968f"
+hash = "a2dcf8fa272c205ab7bde174820cbe0077f24628548b5dd2ae3b74dcd6715cc5"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/spawn_town.js"
 hash = "b46202226ae101014d7a0f465368dac747bc400763ed4732de87f6f565d1b683"
+
+[[files]]
+file = "kubejs/server_scripts/campfiremons/trainer_association.js"
+hash = "ab50686369bbc8ca9a0cf1f545362ea38e3d51035d49ffbaf31e3aa2d69d272d"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/ultra_beast_ivs.js"

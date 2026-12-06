@@ -2,6 +2,21 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.74
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Series progress now survives restarts.** Switching between Space, Apocalypse, Radical Red and freeroam with
+  `/series` kept your progress in each one, but only until the server restarted: after that, only the series you were
+  in still had its beaten trainers. Now each series' progress is saved when you leave it and comes back when you
+  return. If you lost progress this way, tell an admin what you'd beaten and it can be put back.
+- **The Trainer Association is closed.** Starting a series with its trades wiped your beaten trainers in every series,
+  Radical Red included. Use `/series` instead once you've finished Radical Red.
+- **Quick Battle's panel hides during battles.** Its target panel no longer sits on top of the battle screen; it
+  comes back when the battle ends.
+- **Bug-type pollinators toned down.** Crops, berries and apricorns near a pasture with a Bug type now grow about one
+  and a half times as fast, instead of twice as fast.
+
 ## v0.1.73
 
 Already playing? Just press Play: the pack updates itself.

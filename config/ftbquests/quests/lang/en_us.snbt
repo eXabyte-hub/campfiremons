@@ -1112,7 +1112,7 @@
 	quest.7280A5173E85FE63.title: "Pollinators"
 	quest.7280A5173E85FE63.quest_subtitle: "Bug types"
 	quest.7280A5173E85FE63.quest_desc: [
-		"Pollinate: crops, berries and apricorns within 8 blocks of their pasture grow about twice as fast. Watch for green sparkles. One Bug type per pasture is enough; more don't add more."
+		"Pollinate: crops, berries and apricorns within 8 blocks of their pasture grow about one and a half times as fast. Watch for green sparkles. One Bug type per pasture is enough; more don't add more."
 		""
 		"They also pick ripe apricorns and leave the tree to grow more."
 	]
