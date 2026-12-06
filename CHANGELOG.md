@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.76
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Colorful Hearts.** Extra health no longer stacks rows of hearts up the screen. Past ten hearts, your health
+  shows as one row of coloured hearts, with a new colour for each extra ten. AppleSkin's healing preview still
+  shows on top.
+
 ## v0.1.75
 
 Already playing? Just press Play: the pack updates itself.

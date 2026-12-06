@@ -95,11 +95,11 @@ Ask whoever runs the server for the address and to be added to the whitelist, th
 
 <!-- modlist:start -->
 <details>
-<summary>All 250 mods, plus resource packs and shaders (click to open)</summary>
+<summary>All 251 mods, plus resource packs and shaders (click to open)</summary>
 
 Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are only on players' computers, "server only" ones only on the server.
 
-### Mods (250)
+### Mods (251)
 
 | Name | Notes | From |
 | --- | --- | --- |
@@ -180,6 +180,7 @@ Generated from the pack files by `tools/gen_modlist.py`. "Client only" mods are 
 | [CobbleSafari](https://modrinth.com/project/zj3GsKts) |  | Modrinth |
 | [Cobbleworkers](https://modrinth.com/project/i3XVG2gn) |  | Modrinth |
 | [Cobbreeding](https://modrinth.com/project/ItmVb4zY) |  | Modrinth |
+| [Colorful Hearts](https://modrinth.com/project/wQfMUdZT) | client only | Modrinth |
 | [Complete Cobblemon Collection](https://modrinth.com/project/qoL4kNxC) |  | Modrinth |
 | [Configurable](https://modrinth.com/project/lGffrQ3O) |  | Modrinth |
 | [Connected Glass](https://modrinth.com/project/DghO0R02) |  | Modrinth |
