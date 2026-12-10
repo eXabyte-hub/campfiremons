@@ -2,6 +2,14 @@
 
 Each `## vX.Y.Z` section becomes that version's GitHub Release notes (`tools/release/build.py`).
 
+## v0.1.78
+
+Already playing? Just press Play: the pack updates itself.
+
+- **Released Pokémon give back their items.** Releasing a Pokémon from your party or PC used to throw away whatever
+  it was holding. Now its held item (and any cosmetic item) goes back into your inventory, or drops at your feet if
+  your inventory is full.
+
 ## v0.1.77
 
 Already playing? Just press Play: the pack updates itself.

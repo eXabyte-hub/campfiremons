@@ -5383,7 +5383,7 @@ hash = "d60e9e39d36d2cc4e064536108e1d762f0b06bc813a06d1ed4da72206734861b"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/cobblemon_hooks.js"
-hash = "387366e9403ab0f44e61448a07c15e954c83f8d10da7245ec8e1f5b1b3a2532a"
+hash = "b08bc96dec84b09b279d5b515d1626264ec72de8cf24cb03a453d0fbd66b4908"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/config.js"
@@ -5396,6 +5396,10 @@ hash = "d53a4740215a0ca8fdebc5a1a8f3ceb0867b1595e267cc29e87dc6b304986ce1"
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/legendary_items.js"
 hash = "faaecffce3979302b9e747a84db2ab81d04abb92877d8aab5f59f2a46d6968f0"
+
+[[files]]
+file = "kubejs/startup_scripts/campfiremons/release_held_items.js"
+hash = "4672dc531896a159bed04d421c50d62574a8ea36d690990aec92b03a5fa2ebe9"
 
 [[files]]
 file = "kubejs/startup_scripts/campfiremons/storm_calling.js"
