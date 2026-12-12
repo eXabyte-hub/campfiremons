@@ -29,10 +29,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "geodude",
@@ -58,10 +55,7 @@
                 "hp": 252,
                 "atk": 252
             },
-            "heldItem": "bright_powder",
-            "gimmicks": {
-                "tera": "rock"
-            }
+            "heldItem": "bright_powder"
         },
         {
             "species": "onix",
@@ -87,10 +81,7 @@
                 "atk": 252,
                 "spd": 252
             },
-            "heldItem": "assault_vest",
-            "gimmicks": {
-                "tera": "rock"
-            }
+            "heldItem": "assault_vest"
         },
         {
             "species": "sudowoodo",
@@ -116,10 +107,7 @@
                 "hp": 252,
                 "atk": 252
             },
-            "heldItem": "sitrus_berry",
-            "gimmicks": {
-                "tera": "rock"
-            }
+            "heldItem": "sitrus_berry"
         }
     ],
     "battleRules": {

@@ -27,6 +27,9 @@ The builder still reads the original book's per-chapter `lang/en_us/` files and 
   Started's welcome and Beat Brock quests around a Road to Brock quest. Does nothing once the chapter exists.
 - `add_erika_road.py`: "The Road to Erika" in Stage 3 (v0.1.47), since RCT has no key fights before Erika, and the missing
   link from the Thunder Badge hub to Beat Lt. Surge.
+- `add_unbound.py`: the Unbound chapter (Season 2, v0.1.79), last in Gym Challenge: a hub, a team-building quest and one
+  quest per fight of RCT's Unbound series in order, completed by the `campfiremons:unbound/<fight>` advancements
+  `tools/gen_unbound.py` writes. In place; does nothing once the chapter exists (`--replace` only before a release).
 - `renumber_chapters.py`: numbers chapters 0..n within each group (`order_index`), the numbers FTB Quests writes when it
   re-saves the book. packwiz only replaces changed files, so with other numbers a changed chapter lands in the wrong place
   on the server. Run it after adding, removing or moving a chapter; `validate.py` fails otherwise.

@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Valerie",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "leftovers"
         },
         {
             "species": "magearna",
@@ -61,10 +55,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "weakness_policy",
-            "gimmicks": {
-                "tera": "dragon"
-            }
+            "heldItem": "weakness_policy"
         },
         {
             "species": "fluttermane",
@@ -90,10 +81,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:booster_energy",
-            "gimmicks": {
-                "tera": "rock"
-            }
+            "heldItem": "mega_showdown:booster_energy"
         },
         {
             "species": "meganium",
@@ -119,10 +107,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "sitrus_berry",
-            "gimmicks": {
-                "tera": "grass"
-            }
+            "heldItem": "sitrus_berry"
         },
         {
             "species": "altaria",
@@ -148,10 +133,7 @@
                 "atk": 4,
                 "spd": 252
             },
-            "heldItem": "mega_showdown:altarianite",
-            "gimmicks": {
-                "tera": "dragon"
-            }
+            "heldItem": "mega_showdown:altarianite"
         },
         {
             "species": "azelf",
@@ -177,10 +159,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "choice_specs",
-            "gimmicks": {
-                "tera": "fire"
-            }
+            "heldItem": "choice_specs"
         }
     ],
     "battleRules": {

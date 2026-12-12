@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Sabrina",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -34,9 +31,6 @@
                 "spe": 252
             },
             "heldItem": "terrain_extender",
-            "gimmicks": {
-                "tera": "fairy"
-            },
             "aspects": [
                 "female"
             ]
@@ -65,10 +59,7 @@
                 "spa": 4,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "fighting"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "slowbro",
@@ -94,10 +85,7 @@
                 "atk": 252,
                 "def": 4
             },
-            "heldItem": "quick_claw",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "quick_claw"
         },
         {
             "species": "espathra",
@@ -123,10 +111,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "lunatone",
@@ -152,10 +137,7 @@
                 "spa": 252,
                 "spd": 8
             },
-            "heldItem": "weakness_policy",
-            "gimmicks": {
-                "tera": "grass"
-            }
+            "heldItem": "weakness_policy"
         },
         {
             "species": "solrock",
@@ -181,10 +163,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "psychic_seed",
-            "gimmicks": {
-                "tera": "fire"
-            }
+            "heldItem": "psychic_seed"
         }
     ],
     "battleRules": {

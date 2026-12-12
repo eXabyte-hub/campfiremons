@@ -30,10 +30,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "grass"
-            }
+            "heldItem": "leftovers"
         },
         {
             "species": "tangela",
@@ -60,10 +57,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "rocky_helmet",
-            "gimmicks": {
-                "tera": "grass"
-            }
+            "heldItem": "rocky_helmet"
         },
         {
             "species": "lileep",
@@ -90,10 +84,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "eviolite",
-            "gimmicks": {
-                "tera": "rock"
-            }
+            "heldItem": "eviolite"
         },
         {
             "species": "eldegoss",
@@ -119,10 +110,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "eject_pack",
-            "gimmicks": {
-                "tera": "grass"
-            }
+            "heldItem": "eject_pack"
         },
         {
             "species": "trevenant",
@@ -149,10 +137,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "sitrus_berry",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "sitrus_berry"
         }
     ],
     "battleRules": {

@@ -1,0 +1,38 @@
+{
+    "parent": "campfiremons:unbound/leader_mirskle",
+    "display": {
+        "icon": {
+            "id": "cobblemon:pokemon_model",
+            "components": {
+                "cobblemon:pokemon_item": {
+                    "species": "cobblemon:weavile",
+                    "aspects": []
+                }
+            }
+        },
+        "title": {
+            "text": "Unbound Gym 2: Vega"
+        },
+        "description": {
+            "text": "Beat Leader Vega, gym 2 of 8 in the Unbound league."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "leader_vega_05ab"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

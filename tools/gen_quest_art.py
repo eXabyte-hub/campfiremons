@@ -136,6 +136,9 @@ BANNERS = {
     "cuisine_setup": ('Getting Cooking', "#ffe08a", "#c46a12"),
     "cuisine_meals": ('Meals', "#ffe08a", "#c46a12"),
     "cuisine_pokemon": ('For Your Pokémon', "#ffe08a", "#c46a12"),
+    # Season 2, the Unbound league (tools/quest_book/add_unbound.py), 2026-12-12
+    "unbound": ('Unbound', "#d6b3ff", "#5a1fa8"),
+    "unbound_postgame": ('After the Champion', "#d6b3ff", "#5a1fa8"),
     # Cobblemon Expeditions (tools/quest_book/add_expeditions.py), 2026-12-05
     "expeditions": ('Expeditions', "#9af0d8", "#1f8a6e"),
     "exp_basics": ('How It Works', "#9af0d8", "#1f8a6e"),

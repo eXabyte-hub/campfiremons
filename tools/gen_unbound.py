@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""Season 2: RCT's Unbound league as a harder post-game series [asked for on 2026-12-12].
+
+RCT ships three series and the pack only ever used Radical Red. Unbound (62 trainers: rival Wayne, 8 gym leaders, Team
+Shadow, the Light of Ruin, an Elite Four and Champion Jax, then title defenses, the Battleground and Trainer Blue,
+levels 17 to 95) already has what players asked the difficulty to match: every Pokémon has 31 IVs and a full EV spread,
+and 41 of them Mega Evolve. What it lacks is a good pilot, so that is what changes. This writes, from RCT's jar:
+- kubejs/data/rctmod/trainers/<id>.json, all 62: RCT's own team file with
+  - the Run & Bun AI (`"ai": {"type": "rb"}`, as the Space and Apocalypse fights; no Tera or Dynamax, its defaults)
+    in place of RCT's AI, which picks at random among moves within 15% of its best;
+  - 2 bag items per side per fight (`battleRules.maxItemUses`), as Radical Red's gyms: RCT sets it on 19 of them, the
+    rest had no limit;
+  - the fallback held item where the Run & Bun AI can't use the first choice (RCT writes `[first, fallback]`): it
+    never uses Z-Moves (9 Z-Crystals, all post-Champion fights) and doesn't know Pidgeotite;
+  - two names put right (NAMES).
+- kubejs/data/rctmod/mobs/trainers/single/<id>.json, all 62: RCT's spawn file, requiring Radical Red completed (as
+  Space and Apocalypse: tools/import_astro_trainers.py says why), and the 38 key fights' spawnWeightFactor raised from
+  0.25 to KEY_WEIGHT, as Radical Red's road fights (tools/gen_key_trainers.py): every Unbound fight roams the wild.
+  The two Shadow Grunts only have a group file in RCT; they get a single file here so the change reaches them.
+- kubejs/data/rctmod/series/unbound.json: RCT's, requiring Radical Red (RCT's also allows its Sinnoh series, unused).
+- kubejs/data/campfiremons/advancement/unbound/<fight>.json: one per fight (a rival's starter variants together), for
+  the quest book (tools/quest_book/add_unbound.py). The gym leaders, Elite Four, Champion and the last fight are
+  shown and announced in chat, which Simple Discord Link passes on to Discord; they hang off Stage 9 in the
+  Campfiremons League tab. The rest are hidden.
+- kubejs/server_scripts/campfiremons/unbound_fights.js: the fights in order, for key_fight_alerts.js.
+Players start it with /series unbound (run_and_bun_series.js). Run it again after updating RCT:
+    python3 -I tools/gen_unbound.py <rctmod jar>
+Modified copies of RCT's files, so they keep its licence: kubejs/data/rctmod/license-unbound.txt.
+"""
+import json
+import re
+import sys
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RCT_OUT = ROOT / 'kubejs/data/rctmod'
+ADV_OUT = ROOT / 'kubejs/data/campfiremons/advancement/unbound'
+FIGHTS_JS = ROOT / 'kubejs/server_scripts/campfiremons/unbound_fights.js'
+
+SERIES = 'unbound'
+AI = {'type': 'rb'}
+BATTLE_RULES = {'maxItemUses': 2}
+REQUIRED_SERIES = [['radicalred']]
+KEY_WEIGHT = 0.375           # RCT's 0.25, half as much again (gen_key_trainers.py's KEY_WEIGHT)
+FIRST_PARENT = 'campfiremons:stage/9'
+
+# Names as players see them (the ids stay): a typo, and the one Battleground fight RCT names after its gym fight
+NAMES = {'sucessor_maxima_05ae': 'Successor Maxima', 'battleground_mirskle_05f2': 'Battleground Mirskle'}
+# The Mega Stones in Unbound's teams, checked against the Run & Bun AI's own list (rbrctai 0.16.2-beta,
+# RBMoveList.megaStones, 88 stones; it Mega Evolves the holder of one of those and nothing else). Pidgeotite isn't in
+# it, so that Pidgeot would hold a stone it never uses. A stone that's in neither set stops the run: check it first.
+AI_MEGA_STONES = {'absolite', 'aggronite', 'alakazite', 'altarianite', 'ampharosite', 'audinite', 'banettite',
+                  'beedrillite', 'diancite', 'garchompite', 'gardevoirite', 'gengarite', 'gyaradosite',
+                  'houndoominite', 'lopunnite', 'manectite', 'mawilite', 'metagrossite', 'pinsirite', 'salamencite',
+                  'sceptilite', 'scizorite', 'sharpedonite', 'swampertite', 'tyranitarite', 'venusaurite'}
+AI_UNKNOWN_STONES = {'pidgeotite'}
+
+LICENSE = """The Unbound series' files here (trainers/ and mobs/trainers/single/ for its 62 trainers, listed in
+kubejs/server_scripts/campfiremons/unbound_fights.js plus the two shadow_grunt_w_* ones, and series/unbound.json) are
+modified copies of Radical Cobblemon Trainers' trainer data (https://gitlab.com/srcmc/rct/mod), Copyright (c)
+HDainester, used and shared under its licence (the jar we ship declares GNU LGPL 3; the project's current licence is
+the Mod Community License, MCOML).
+Changes: every trainer uses the Run & Bun AI ("ai": {"type": "rb"}) and allows 2 bag items per side
+("battleRules": {"maxItemUses": 2}); every spawn file and the series require the Radical Red series completed
+("requiredSeries": [["radicalred"]]); the non-optional trainers' spawnWeightFactor is raised from 0.25 to %s; and:
+%sEverything else is as RCT ships it. Generated by tools/gen_unbound.py; the change history is in this repository's git log.
+"""
+
+
+def slug(tid):
+    """leader_mirskle_05aa -> leader_mirskle; rival_2_player_chose_gible_0609 -> rival_2 (its three variants together)."""
+    s = re.sub(r'_(?=[a-z]*\d)[0-9a-z]{4}$', '', tid)
+    return re.sub(r'_player_chose_[a-z]+$', '', s)
+
+
+def read_series(trainers_dir, mobs_dir):
+    """{id: (trainer, mob)} for the Unbound trainers under these folders (the files this tool writes)."""
+    found = {}
+    for f in sorted(mobs_dir.glob('*.json')):
+        mob = json.loads(f.read_text())
+        if mob.get('series') == [SERIES]:
+            found[f.stem] = (json.loads((trainers_dir / f.name).read_text()), mob)
+    return found
+
+
+def steps(found=None):
+    """The fights in series order, a rival's variants as one step:
+    [{slug, name, level, ids, optional, type, doubles, after: [slugs], team (the first variant's), teams, mob}].
+    Leaves out the Shadow Grunts (ordinary trainers: no chain, no quest, no alert)."""
+    if found is None:
+        found = read_series(RCT_OUT / 'trainers', RCT_OUT / 'mobs/trainers/single')
+    found = {t: v for t, v in found.items() if not t.startswith('shadow_grunt_')}
+    by_slug = {}
+    for t in sorted(found):
+        by_slug.setdefault(slug(t), []).append(t)
+    out, done = [], set()
+    while len(done) < len(found):
+        # requiredDefeats: every group needs one of its trainers beaten
+        ready = sorted(s for s, ids in by_slug.items() if ids[0] not in done
+                       and all(any(r in done for r in req) for req in found[ids[0]][1]['requiredDefeats']))
+        assert ready, 'requiredDefeats loop'
+        layer = []
+        for s in ready:
+            ids = by_slug[s]
+            trainer, mob = found[ids[0]]
+            after = []
+            for req in mob['requiredDefeats']:
+                for r in req:
+                    if slug(r) not in after:
+                        after.append(slug(r))
+            layer.append({'slug': s, 'name': trainer['name'], 'ids': ids, 'optional': bool(mob.get('optional')),
+                          'type': mob['type'], 'after': after, 'team': trainer['team'], 'mob': mob,
+                          'teams': [found[t][0]['team'] for t in ids],
+                          'doubles': 'DOUBLES' in trainer.get('battleFormat', ''),
+                          'level': max(p['level'] for t in ids for p in found[t][0]['team'])})
+        layer.sort(key=lambda st: (st['optional'], st['level'], st['slug']))
+        out += layer
+        done |= {t for st in layer for t in st['ids']}
+    return out
+
+
+def milestones(all_steps):
+    """{slug: (title, description, frame)} for the fights announced in chat, in order."""
+    out, gym = {}, 0
+    last_key = [st for st in all_steps if not st['optional']][-1]
+    for st in all_steps:
+        if st['optional']:
+            continue
+        if st['type'] == 'leader':
+            gym += 1
+            out[st['slug']] = (f'Unbound Gym {gym}: {st["name"].replace("Leader ", "")}',
+                               f'Beat {st["name"]}, gym {gym} of 8 in the Unbound league.', 'goal')
+        elif st['type'] == 'e4':
+            out[st['slug']] = (f'Unbound {st["name"]}', f'Beat {st["name"]} in the Unbound league.', 'goal')
+        elif st['type'] == 'champ':
+            out[st['slug']] = ('Unbound Champion', f'Beat {st["name"]} and become Champion of the Unbound league.',
+                               'challenge')
+        elif st is last_key:
+            out[st['slug']] = ('The Light of Ruin', f'Beat {st["name"]} one last time and finish the Unbound league.',
+                               'challenge')
+    assert gym == 8, gym
+    return out
+
+
+def ace(team):
+    return max(enumerate(team), key=lambda ip: (ip[1]['level'], ip[0]))[1]   # the last of the highest level
+
+
+def fix_trainer(tid, trainer):
+    """RCT's team file -> ours, in place; returns what changed besides the AI and item rule (every one gets those)."""
+    changes = []
+    trainer['ai'] = dict(AI)
+    trainer['battleRules'] = dict(BATTLE_RULES)
+    if tid in NAMES:
+        changes.append(f'name {trainer["name"]} -> {NAMES[tid]}')
+        trainer['name'] = NAMES[tid]
+    for p in trainer['team']:
+        held = p.get('heldItem')
+        if not isinstance(held, list):
+            held = [held] if held else []
+        first = held[0].split(':')[-1] if held else ''
+        if first.endswith('ite') and held[0].startswith('mega_showdown:'):
+            assert first in AI_MEGA_STONES | AI_UNKNOWN_STONES, f'{tid}: check {first} against the Run & Bun AI'
+        if first.endswith('_z') or first in AI_UNKNOWN_STONES:
+            assert len(held) > 1, (tid, held)
+            p['heldItem'] = held[1:]
+            changes.append(f'{p["species"]} holds {held[1]} (was {held[0]}, which the Run & Bun AI never uses)')
+    return changes
+
+
+def write_json(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=4, ensure_ascii=False) + '\n')
+
+
+def main(jar):
+    z = zipfile.ZipFile(jar)
+    names = set(z.namelist())
+    read = lambda rel: json.loads(z.read('data/rctmod/' + rel))
+    groups = {Path(n).stem: read(n[len('data/rctmod/'):]) for n in names
+              if n.startswith('data/rctmod/mobs/trainers/groups/') and n.endswith('.json')}
+    trainers, fixed = {}, {}
+    for n in sorted(names):
+        if not (n.startswith('data/rctmod/trainers/') and n.endswith('.json')):
+            continue
+        tid = Path(n).stem
+        single = f'data/rctmod/mobs/trainers/single/{tid}.json'
+        if single in names:
+            mob = json.loads(z.read(single))
+        else:   # RCT falls back to the group whose name starts the trainer's id
+            group = max((g for g in groups if tid.startswith(g)), key=len, default=None)
+            mob = dict(groups[group]) if group else {}
+        if SERIES not in mob.get('series', []):
+            continue
+        assert mob['series'] == [SERIES], (tid, mob['series'])   # ours alone: the changes can't reach another series
+        trainers[tid] = (json.loads(z.read(n)), mob)
+
+    for old in list((RCT_OUT / 'trainers').glob('*.json')) + list((RCT_OUT / 'mobs/trainers/single').glob('*.json')):
+        if old.stem in trainers or json.loads(old.read_text()).get('series') == [SERIES]:
+            old.unlink()   # a trainer RCT dropped doesn't linger
+    for tid, (trainer, mob) in trainers.items():
+        changes = fix_trainer(tid, trainer)
+        if changes:
+            fixed[tid] = changes
+        mob['requiredSeries'] = REQUIRED_SERIES
+        if not mob.get('optional'):
+            mob['spawnWeightFactor'] = KEY_WEIGHT
+        write_json(RCT_OUT / 'trainers' / f'{tid}.json', trainer)
+        write_json(RCT_OUT / 'mobs/trainers/single' / f'{tid}.json', mob)
+    series = read(f'series/{SERIES}.json')
+    series['requiredSeries'] = REQUIRED_SERIES
+    write_json(RCT_OUT / 'series' / f'{SERIES}.json', series)
+    (RCT_OUT / 'license-unbound.txt').write_text(LICENSE % (
+        KEY_WEIGHT, ''.join(f'- {t}: {"; ".join(c)}\n' for t, c in sorted(fixed.items()))))
+
+    order = steps(trainers)
+    shown = milestones(order)
+    ADV_OUT.mkdir(parents=True, exist_ok=True)
+    for old in ADV_OUT.glob('*.json'):
+        old.unlink()
+    parent = FIRST_PARENT
+    for st in order:
+        adv = {}
+        if st['slug'] in shown:
+            title, description, frame = shown[st['slug']]
+            adv['parent'] = parent
+            adv['display'] = {
+                'icon': {'id': 'cobblemon:pokemon_model', 'components': {'cobblemon:pokemon_item': {
+                    'species': f'cobblemon:{ace(st["team"])["species"]}', 'aspects': []}}},
+                'title': {'text': title}, 'description': {'text': description}, 'frame': frame,
+                'show_toast': True, 'announce_to_chat': True}
+            parent = f'campfiremons:unbound/{st["slug"]}'
+        adv['criteria'] = {'beat_trainer': {'trigger': 'rctmod:defeat_count', 'conditions': {
+            'count': 1, 'entity': {'type': None}, 'trainer_ids': st['ids'], 'trainer_type': None}}}
+        write_json(ADV_OUT / f'{st["slug"]}.json', adv)
+
+    FIGHTS_JS.write_text(
+        '// Generated by tools/gen_unbound.py from RCT\'s Unbound series; don\'t edit by hand.\n'
+        '// Every Unbound fight in series order, each with its variants (rival teams by starter), for\n'
+        '// key_fight_alerts.js (the same shape as key_fights.js): all of them roam the wild.\n'
+        '// Server scripts share one scope (global can only be set from startup scripts), so this is a plain constant.\n'
+        'const UNBOUND_FIGHTS = [\n' + ',\n'.join(
+            f'  {{ name: {json.dumps(st["name"])}, level: {st["level"]}, ids: {json.dumps(st["ids"])} }}'
+            for st in order) + '\n]\n')
+
+    for t, c in sorted(fixed.items()):
+        print(f'fixed {t}: {"; ".join(c)}')
+    key = [st for st in order if not st['optional']]
+    print(f'{len(trainers)} trainers ({sum(not m.get("optional") for _, m in trainers.values())} key), '
+          f'{len(order)} fights ({len(key)} key, levels {key[0]["level"]} to {key[-1]["level"]}), '
+          f'{len(shown)} announced: {", ".join(shown)}')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])

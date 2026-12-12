@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Glacia",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_DOUBLES",
     "team": [
@@ -32,10 +29,7 @@
                 "atk": 252,
                 "spa": 8
             },
-            "heldItem": "mega_showdown:abomasite",
-            "gimmicks": {
-                "tera": "grass"
-            }
+            "heldItem": "mega_showdown:abomasite"
         },
         {
             "species": "porygon2",
@@ -61,10 +55,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "eviolite",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "eviolite"
         },
         {
             "species": "calyrex",
@@ -93,10 +84,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "never_melt_ice",
-            "gimmicks": {
-                "tera": "ice"
-            }
+            "heldItem": "never_melt_ice"
         },
         {
             "species": "froslass",
@@ -122,10 +110,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "bright_powder",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "bright_powder"
         },
         {
             "species": "kyurem",
@@ -154,10 +139,7 @@
                 "atk": 252,
                 "spa": 4
             },
-            "heldItem": "room_service",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "room_service"
         },
         {
             "species": "rotom",
@@ -186,10 +168,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "leftovers"
         }
     ],
     "battleRules": {

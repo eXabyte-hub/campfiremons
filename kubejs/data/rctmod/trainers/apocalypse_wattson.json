@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Wattson",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "choice_specs",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "choice_specs"
         },
         {
             "species": "raichu",
@@ -61,10 +55,7 @@
                 "spa": 252,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "ironhands",
@@ -90,10 +81,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "sitrus_berry",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "sitrus_berry"
         },
         {
             "species": "genesect",
@@ -119,10 +107,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:chill_drive",
-            "gimmicks": {
-                "tera": "ice"
-            }
+            "heldItem": "mega_showdown:chill_drive"
         },
         {
             "species": "thundurus",
@@ -148,10 +133,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "heavy_duty_boots",
-            "gimmicks": {
-                "tera": "dark"
-            }
+            "heldItem": "heavy_duty_boots"
         },
         {
             "species": "manectric",
@@ -177,10 +159,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:manectite",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "mega_showdown:manectite"
         }
     ],
     "battleRules": {

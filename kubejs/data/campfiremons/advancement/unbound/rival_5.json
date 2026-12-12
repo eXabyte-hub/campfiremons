@@ -1,0 +1,19 @@
+{
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "rival_5_player_chose_beldum_0601",
+                    "rival_5_player_chose_gible_0600",
+                    "rival_5_player_chose_larvitar_0602"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

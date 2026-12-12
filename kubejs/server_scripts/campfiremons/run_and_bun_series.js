@@ -1,4 +1,4 @@
-// /series: switch yourself between the post-game Run & Bun series, freeroam and Radical Red [asked for on 2026-12-04].
+// /series: switch yourself between the post-game series, freeroam and Radical Red [asked for on 2026-12-04].
 // Space and Apocalypse (startup data from tools/import_astro_trainers.py) are post-game: only a player whose RCT
 // completed-series record has Radical Red can switch (freeroam's cap is 100, so before that it would skip the level
 // caps). RCT's own switch (`/rctmod player set series`, ops only) clears the player's beaten-trainer list unless it
@@ -15,18 +15,69 @@
 //
 //   /series                status and help
 //   /series space          start or resume Space          /series apocalypse   start or resume Apocalypse
+//   /series unbound        start or resume Unbound         /series open unbound  admins: open Unbound now
 //   /series freeroam       no level cap steps (100)        /series radicalred   back to Radical Red
+//
+// Season 2 [asked for on 2026-12-12]: Unbound is RCT's own third league (tools/gen_unbound.py), post-game like the
+// other two and kept the same way. It opens for everyone at one time (UNBOUND_OPENS, or an admin's /series open
+// unbound while no date is set), so the players coming back for it start level with each other on fresh teams; until
+// then /series unbound says when and how long is left, or that no date is set. With a date, players
+// get one line about it when they join, and everyone online gets a title when it opens. The opening, and a reminder
+// 24 hours and 1 hour before it, go out with /say, which Simple Discord Link passes on to Discord (its sendSayCommand;
+// it doesn't relay tellraw), so the players who aren't online hear it too. An admin can open it early (to test it,
+// or if the group agrees): /series open unbound.
 
 const $RunBunRCT = Java.loadClass('com.gitlab.srcmc.rctmod.api.RCTMod')
 const $RunBunPlayerState = Java.loadClass('com.gitlab.srcmc.rctmod.api.data.sync.PlayerState')
 
 const RUNBUN_SERIES = {
-  space: 'Space', apocalypse: 'Apocalypse', freeroam: 'freeroam', radicalred: 'Radical Red'
+  space: 'Space', apocalypse: 'Apocalypse', unbound: 'Unbound', freeroam: 'freeroam', radicalred: 'Radical Red'
 }
 
 // The series with trainers whose progress /series keeps (freeroam has none of its own)
-const RUNBUN_TRAINER_SERIES = ['radicalred', 'space', 'apocalypse']
+const RUNBUN_TRAINER_SERIES = ['radicalred', 'space', 'apocalypse', 'unbound']
 const CAMPFIREMONS_SERIES_PROGRESS = 'campfiremonsSeriesProgress'
+
+// No date for now [put on hold 2026-12-12; it was Saturday 19 December]: with null, Unbound stays closed until an
+// admin runs /series open unbound, nothing counts down, and no reminders go out. To set a date again, fill in both,
+// e.g. Date.UTC(2026, 11, 19, 8, 0) (UTC; Brisbane is UTC+10) and 'Saturday 19 December at 6:00 pm Brisbane time'.
+const UNBOUND_OPENS = null
+const UNBOUND_OPENS_TEXT = ''
+const UNBOUND_OPENED_AT = 'campfiremonsUnboundOpenedAt'   // server data: when the opening was announced (ms)
+const UNBOUND_REMINDER_DAYS = 14                          // how long after opening the join line carries on
+const UNBOUND_OPENED_EARLY = 'campfiremonsUnboundOpen'    // server data: an admin opened it
+const UNBOUND_ANNOUNCED = 'campfiremonsUnboundAnnounced'  // server data: the opening has been announced
+const UNBOUND_REMINDERS = [[24 * 60, '24 hours'], [60, '1 hour']] // minutes before opening, and how to say it
+const UNBOUND_REMINDED = 'campfiremonsUnboundReminded'    // server data: + the minutes, one flag per reminder
+const UNBOUND_REMINDER_WINDOW = 10                        // minutes: a reminder missed by more than this is skipped
+
+function unboundIsOpen(server) {
+  if (UNBOUND_OPENS != null && Date.now() >= UNBOUND_OPENS) return true
+  return server.persistentData.getBoolean(UNBOUND_OPENED_EARLY)
+}
+
+// For "Unbound ...": when it opens, or that no date is set yet
+function unboundWhen() {
+  if (UNBOUND_OPENS == null) return "isn't open yet: the date is still to be announced"
+  return `opens ${UNBOUND_OPENS_TEXT} (in ${unboundCountdown()})`
+}
+
+// "3 days 4 hours", "5 hours 20 minutes", "12 minutes"
+function unboundCountdown() {
+  let minutes = Math.max(1, Math.ceil((UNBOUND_OPENS - Date.now()) / 60000))
+  let days = Math.floor(minutes / 1440)
+  let hours = Math.floor((minutes % 1440) / 60)
+  let mins = minutes % 60
+  let part = (n, word) => `${n} ${word}${n == 1 ? '' : 's'}`
+  if (days > 0) return part(days, 'day') + (hours > 0 ? ' ' + part(hours, 'hour') : '')
+  if (hours > 0) return part(hours, 'hour') + (mins > 0 ? ' ' + part(mins, 'minute') : '')
+  return part(mins, 'minute')
+}
+
+// The level cap Unbound starts at: its first key fight's (unbound_fights.js lists that one first)
+function unboundFirstCap() {
+  return UNBOUND_FIGHTS[0].level
+}
 
 function runBunInSeries(series, ids) {
   let graph = $RunBunRCT.getInstance().getSeriesManager().getGraph(series)
@@ -80,11 +131,14 @@ function runBunStatus(player) {
   let name = RUNBUN_SERIES[s.series] || s.series
   player.tell(Text.gold('Trainer series').append(Text.gray(` · you're in ${name}, level cap ${s.state.getLevelCap()}`)))
   if (!s.finishedRadicalRed) {
-    player.tell(Text.gray('Space, Apocalypse and freeroam open once you\'ve finished Radical Red.'))
+    player.tell(Text.gray('Space, Apocalypse, Unbound and freeroam open once you\'ve finished Radical Red.'))
     return
   }
-  player.tell(Text.gray('/series space, /series apocalypse: start or carry on a series (a fresh team: its level cap ' +
-    'starts at its first fight)'))
+  player.tell(Text.gray('/series space, /series apocalypse, /series unbound: start or carry on a series (a fresh ' +
+    'team: its level cap starts at its first fight)'))
+  if (!unboundIsOpen(player.server)) {
+    player.tell(Text.gray(`Unbound ${unboundWhen()}.`))
+  }
   player.tell(Text.gray('/series freeroam: your main team, no level cap steps · /series radicalred: back to Radical Red'))
   player.tell(Text.gray('Switching never loses progress in any of them.'))
 }
@@ -92,7 +146,12 @@ function runBunStatus(player) {
 function runBunSwitch(player, series) {
   let s = runBunState(player)
   if (!s.finishedRadicalRed) {
-    player.tell(Text.red('Space, Apocalypse and freeroam open once you\'ve finished Radical Red.'))
+    player.tell(Text.red('Space, Apocalypse, Unbound and freeroam open once you\'ve finished Radical Red.'))
+    return 0
+  }
+  if (series == 'unbound' && !unboundIsOpen(player.server)) {
+    player.tell(Text.gold(`Unbound ${unboundWhen()}. `).append(Text.gray(
+      `Everyone starts together, so get a fresh team ready: its level cap starts at ${unboundFirstCap()}.`)))
     return 0
   }
   if (s.series == series) {
@@ -131,5 +190,81 @@ ServerEvents.commandRegistry(event => {
       }
     }))
   })
+  cmd = cmd.then(Commands.literal('open').requires(source => source.hasPermission(2))
+    .then(Commands.literal('unbound').executes(ctx => {
+      let server = ctx.source.server
+      if (unboundIsOpen(server)) {
+        ctx.source.sendSystemMessage(Text.gray('Unbound is already open.'))
+        return 0
+      }
+      server.persistentData.putBoolean(UNBOUND_OPENED_EARLY, true)
+      console.info('[campfiremons] Unbound opened early by ' + ctx.source.textName)
+      ctx.source.sendSystemMessage(Text.gray('Unbound is open; everyone online is told in a few seconds.'))
+      return 1
+    })))
   event.register(cmd)
+})
+
+// One line when a player joins: when Unbound opens, or (for a while after) that it has, for a Champion who hasn't
+// started it. A few seconds in, so it lands below the join messages.
+PlayerEvents.loggedIn(event => {
+  let server = event.server
+  let uuid = event.player.uuid
+  server.scheduleInTicks(100, () => {
+    try {
+      let player = server.getPlayerList().getPlayer(uuid)
+      if (player) unboundJoinLine(player)
+    } catch (e) {
+      console.error('[campfiremons] Unbound join line: ' + e)
+    }
+  })
+})
+
+function unboundJoinLine(player) {
+  let s = runBunState(player)
+  if (!unboundIsOpen(player.server)) {
+    if (UNBOUND_OPENS == null) return // no date yet: nothing to say on every join
+    player.tell(Text.gold('Season 2').append(Text.gray(`: the Unbound league opens ${UNBOUND_OPENS_TEXT} ` +
+      `(in ${unboundCountdown()}). ` + (s.finishedRadicalRed
+      ? `Everyone starts together on a fresh team (level cap ${unboundFirstCap()}): /series unbound once it opens.`
+      : 'It opens to Champions: finish Radical Red before then to start with everyone.'))))
+    return
+  }
+  let openedAt = Number(player.server.persistentData.getLong(UNBOUND_OPENED_AT))
+  if (openedAt > 0 && Date.now() > openedAt + UNBOUND_REMINDER_DAYS * 86400000) return
+  if (!s.finishedRadicalRed || s.series == 'unbound') return
+  if (runBunSaved(player.persistentData.getCompound(CAMPFIREMONS_SERIES_PROGRESS), 'unbound').length > 0) return
+  player.tell(Text.gold('Season 2').append(Text.gray(': the Unbound league is open. /series unbound starts it, on a ' +
+    `fresh team (level cap ${unboundFirstCap()}); the quest book's Unbound chapter has every fight.`)))
+}
+
+// The reminders and the opening itself, each once (checked every 10 seconds): a /say line, in game and on Discord,
+// and for the opening a title for everyone online
+let unboundTicks = 0
+ServerEvents.tick(event => {
+  if (++unboundTicks % 200 != 0) return
+  let server = event.server
+  let data = server.persistentData
+  if (data.getBoolean(UNBOUND_ANNOUNCED)) return
+  if (unboundIsOpen(server)) {
+    data.putBoolean(UNBOUND_ANNOUNCED, true)
+    data.putLong(UNBOUND_OPENED_AT, Date.now())
+    console.info('[campfiremons] Unbound is open: announced')
+    server.runCommandSilent('title @a subtitle {"text":"/series unbound to begin","color":"gray"}')
+    server.runCommandSilent('title @a title {"text":"Unbound is open","color":"gold"}')
+    server.runCommandSilent('say Season 2: the Unbound league is open! Champions: /series unbound starts it, on a ' +
+      `fresh team (level cap ${unboundFirstCap()}). The quest book's Unbound chapter has every fight.`)
+    return
+  }
+  if (UNBOUND_OPENS == null) return
+  let now = Date.now()
+  UNBOUND_REMINDERS.forEach(reminder => {
+    let due = UNBOUND_OPENS - reminder[0] * 60000
+    if (now < due || data.getBoolean(UNBOUND_REMINDED + reminder[0])) return
+    data.putBoolean(UNBOUND_REMINDED + reminder[0], true)
+    if (now - due > UNBOUND_REMINDER_WINDOW * 60000) return // the server was off at the time: too late to say it
+    console.info('[campfiremons] Unbound reminder: ' + reminder[1])
+    server.runCommandSilent(`say Season 2: the Unbound league opens in ${reminder[1]}, ${UNBOUND_OPENS_TEXT}. ` +
+      'Champions start together with /series unbound, on fresh teams.')
+  })
 })

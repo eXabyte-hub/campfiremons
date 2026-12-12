@@ -1,10 +1,7 @@
 {
     "name": "Olympia",
     "ai": {
-        "type": "rct",
-        "data": {
-            "canTera": true
-        }
+        "type": "rct"
     },
     "battleFormat": "GEN_9_DOUBLES",
     "team": [
@@ -33,10 +30,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "terrain_extender",
-            "gimmicks": {
-                "tera": "psychic"
-            }
+            "heldItem": "terrain_extender"
         },
         {
             "species": "sneasler",
@@ -62,10 +56,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "psychic_seed",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "psychic_seed"
         },
         {
             "species": "armarouge",
@@ -92,10 +83,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "ground"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "metagross",
@@ -121,10 +109,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "assault_vest",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "assault_vest"
         },
         {
             "species": "latios",
@@ -150,10 +135,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:soul_dew",
-            "gimmicks": {
-                "tera": "steel"
-            }
+            "heldItem": "mega_showdown:soul_dew"
         },
         {
             "species": "gardevoir",
@@ -179,10 +161,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:gardevoirite",
-            "gimmicks": {
-                "tera": "psychic"
-            }
+            "heldItem": "mega_showdown:gardevoirite"
         }
     ],
     "battleRules": {

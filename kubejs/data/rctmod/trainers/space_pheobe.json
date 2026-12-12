@@ -1,10 +1,7 @@
 {
     "name": "Elite 4 Phoebe",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "throat_spray",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "throat_spray"
         },
         {
             "species": "marshadow",
@@ -61,10 +55,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "steel"
-            }
+            "heldItem": "leftovers"
         },
         {
             "species": "fluttermane",
@@ -90,10 +81,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:booster_energy",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "mega_showdown:booster_energy"
         },
         {
             "species": "darkrai",
@@ -119,10 +107,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "dark"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "basculegion",
@@ -148,10 +133,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "choice_scarf",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "choice_scarf"
         },
         {
             "species": "gengar",
@@ -177,10 +159,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:gengarite",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "mega_showdown:gengarite"
         }
     ],
     "battleRules": {

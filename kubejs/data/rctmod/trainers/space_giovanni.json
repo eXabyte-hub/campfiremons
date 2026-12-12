@@ -1,10 +1,7 @@
 {
     "name": "Elite 4 Giovanni",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_DOUBLES",
     "team": [
@@ -32,10 +29,7 @@
                 "atk": 252,
                 "def": 4
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "excadrill",
@@ -61,10 +55,7 @@
                 "atk": 252,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "torterra",
@@ -90,10 +81,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "white_herb",
-            "gimmicks": {
-                "tera": "rock"
-            }
+            "heldItem": "white_herb"
         },
         {
             "species": "landorus",
@@ -120,9 +108,6 @@
                 "spe": 252
             },
             "heldItem": "choice_scarf",
-            "gimmicks": {
-                "tera": "water"
-            },
             "aspects": [
                 "therian-forme"
             ]
@@ -151,10 +136,7 @@
                 "spa": 4,
                 "spe": 252
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "steel"
-            }
+            "heldItem": "leftovers"
         },
         {
             "species": "mawile",
@@ -180,10 +162,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "mega_showdown:mawilite",
-            "gimmicks": {
-                "tera": "steel"
-            }
+            "heldItem": "mega_showdown:mawilite"
         }
     ],
     "battleRules": {

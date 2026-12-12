@@ -1,0 +1,38 @@
+{
+    "parent": "campfiremons:unbound/elite_four_penny",
+    "display": {
+        "icon": {
+            "id": "cobblemon:pokemon_model",
+            "components": {
+                "cobblemon:pokemon_item": {
+                    "species": "cobblemon:naganadel",
+                    "aspects": []
+                }
+            }
+        },
+        "title": {
+            "text": "Unbound Champion"
+        },
+        "description": {
+            "text": "Beat Champion Jax and become Champion of the Unbound league."
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "champion_jax_05b7"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

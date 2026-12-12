@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Champion Greta",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "ice"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "urshifu",
@@ -64,10 +58,7 @@
                 "atk": 252,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "xerneas",
@@ -93,10 +84,7 @@
                 "spa": 252,
                 "spd": 8
             },
-            "heldItem": "power_herb",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "power_herb"
         },
         {
             "species": "ragingbolt",
@@ -122,10 +110,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "mega_showdown:booster_energy",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "mega_showdown:booster_energy"
         },
         {
             "species": "hooh",
@@ -151,10 +136,7 @@
                 "atk": 252,
                 "spd": 8
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "leftovers"
         },
         {
             "species": "mewtwo",
@@ -180,10 +162,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:mewtwonite_y",
-            "gimmicks": {
-                "tera": "psychic"
-            }
+            "heldItem": "mega_showdown:mewtwonite_y"
         }
     ],
     "battleRules": {

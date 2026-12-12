@@ -1,0 +1,38 @@
+{
+    "parent": "campfiremons:unbound/leader_vega",
+    "display": {
+        "icon": {
+            "id": "cobblemon:pokemon_model",
+            "components": {
+                "cobblemon:pokemon_item": {
+                    "species": "cobblemon:pinsir",
+                    "aspects": []
+                }
+            }
+        },
+        "title": {
+            "text": "Unbound Gym 3: Alice"
+        },
+        "description": {
+            "text": "Beat Leader Alice, gym 3 of 8 in the Unbound league."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "leader_alice_05ac"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}
