@@ -29,10 +29,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "eviolite",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "eviolite"
         },
         {
             "species": "cinccino",
@@ -59,10 +56,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "kings_rock",
-            "gimmicks": {
-                "tera": "normal"
-            }
+            "heldItem": "kings_rock"
         },
         {
             "species": "ditto",
@@ -87,10 +81,7 @@
                 "hp": 252,
                 "spe": 252
             },
-            "heldItem": "choice_scarf",
-            "gimmicks": {
-                "tera": "stellar"
-            }
+            "heldItem": "choice_scarf"
         },
         {
             "species": "zoroark",
@@ -117,9 +108,6 @@
                 "spe": 252
             },
             "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "ghost"
-            },
             "aspects": [
                 "hisuian"
             ]
@@ -148,10 +136,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "choice_band",
-            "gimmicks": {
-                "tera": "normal"
-            }
+            "heldItem": "choice_band"
         },
         {
             "species": "kangaskhan",
@@ -177,10 +162,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:kangaskhanite",
-            "gimmicks": {
-                "tera": "normal"
-            }
+            "heldItem": "mega_showdown:kangaskhanite"
         }
     ],
     "battleRules": {

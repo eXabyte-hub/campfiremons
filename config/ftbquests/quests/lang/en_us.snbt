@@ -1,4 +1,5 @@
 {
+	chapter.1FA9E6B4C072344B.title: "Unbound"
 	chapter.409A145FCAD2B6CA.title: "Expeditions"
 	chapter.15C2386C52A98C70.title: "Run \\& Bun"
 	chapter.2765C42656B69A3A.title: "CobbleCuisine"
@@ -464,6 +465,489 @@
 	image.765D79096A4A8813.title: "&d&lStellar&r &7(Terastal only)\\nA Stellar Tera Pokémon keeps its own types when hit.\\nThe first move of each type it uses gets a one-time power boost.\\nIts Tera Blast is super effective on Terastallized Pokémon.\\n&8Click for its Bulbapedia page"
 	image.7BE214D5C683803B.title: "&9&lDragon type\\n&7Attacking:\\n&a  Strong against:&r Dragon\\n&c  Weak against:&r Steel &8(no effect on Fairy)&r\\n&7Defending:\\n&c  Weak to:&r Ice, Dragon, Fairy\\n&a  Resists:&r Fire, Water, Electric, Grass\\n&8Click for its Bulbapedia page"
 	image.7F7C480F438A415F.title: "&4&lFighting type\\n&7Attacking:\\n&a  Strong against:&r Normal, Ice, Rock, Dark, Steel\\n&c  Weak against:&r Poison, Flying, Psychic, Bug, Fairy &8(no effect on Ghost)&r\\n&7Defending:\\n&c  Weak to:&r Flying, Psychic, Fairy\\n&a  Resists:&r Bug, Rock, Dark\\n&8Click for its Bulbapedia page"
+	quest.165CA103233A4848.title: "Unbound"
+	quest.165CA103233A4848.quest_subtitle: "Season 2: a harder league"
+	quest.165CA103233A4848.quest_desc: [
+		"A third journey for Champions: the &eUnbound&r league. Rival Wayne, 8 gym leaders, Team Shadow and the Light of Ruin, an Elite Four and Champion Jax: 30 fights from level 19 to 84, and 18 more for anyone who wants them."
+		""
+		"It is the hardest league here. Every Pokémon you face has perfect IVs and a full EV spread, most teams Mega Evolve, and every trainer uses the &eRun \\& Bun AI&r: they play like a strong human player (the Run \\& Bun chapter says how). You can use 2 items from your bag in each fight."
+		""
+		"&eStarting:&r type &e/series unbound&r. It opens for everyone at the same moment, so you all start together; &e/series&r says when. It's a fresh run: your level cap starts at 19 and rises with each fight you win, so raise a new team for it. Trainers won't battle a team above your cap, and Pokémon above it gain no EXP."
+		""
+		"Switching never loses progress: your stage and everything it unlocked, your quests, Radical Red and every other series carry on where you left them. &e/series freeroam&r brings your main team back for a while."
+		""
+		"The fights turn up in the wild, one at a time and in order, with a chat message when yours arrives. Each quest below says where. Gym, Elite Four and Champion wins are announced in chat and on Discord."
+	]
+	quest.69DBC77660F01DEB.title: "A Team for Unbound"
+	quest.69DBC77660F01DEB.quest_subtitle: "Start again at level 19"
+	quest.69DBC77660F01DEB.quest_desc: [
+		"Your Radical Red team is far above Unbound's level cap, so this run needs new Pokémon: the cap starts at 19, and trainers won't battle a team above it."
+		""
+		"The trainers bring perfect IVs, full EVs, the right natures and good held items. Meet them on level terms:"
+		""
+		"- Breed or catch Pokémon you haven't used yet. Eggs hatch at level 1, well under the cap."
+		"- Train their EVs and fix their IVs and natures before the first fight: the &eTraining&r chapter covers candy, vitamins, mints and Bottle Caps."
+		"- Give every Pokémon a held item, and plan for double battles: 7 of the 30 fights are."
+		"- Expect hazards, setup moves, Focus Sashes and smart switching. Scout the team in each quest and bring answers."
+	]
+	quest.7E7C0A42881DD3C0.title: "Rival Wayne"
+	quest.7E7C0A42881DD3C0.quest_subtitle: "Unbound · Lv 19"
+	quest.7E7C0A42881DD3C0.quest_desc: [
+		"2 Pokémon, Lv 18 to 19, a single battle. Ace: Gible, Larvitar or Beldum."
+		""
+		"There are 3 versions of this team, and you meet one of them."
+		""
+		"While this is your next fight, your level cap is 19."
+		""
+		"Turns up in plains, sparse grassland, rare biomes or the End's outer islands."
+	]
+	quest.4790B0C747670D32.title: "Rival Wayne"
+	quest.4790B0C747670D32.quest_subtitle: "Optional · Lv 17"
+	quest.4790B0C747670D32.quest_desc: [
+		"1 Pokémon, Lv 17, a single battle. Ace: Gible, Larvitar or Beldum."
+		""
+		"There are 3 versions of this team, and you meet one of them."
+		""
+		"Turns up in plains, sparse grassland, rare biomes or the End's outer islands."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	reward.573CD1DB0E00687F.title: "1,000 CobbleDollars"
+	quest.34F788BEE43197C8.title: "Leader Mirskle"
+	quest.34F788BEE43197C8.quest_subtitle: "Unbound · Lv 21"
+	quest.34F788BEE43197C8.quest_desc: [
+		"4 Pokémon, Lv 17 to 21, a double battle. Ace: Gloom."
+		""
+		"While this is your next fight, your level cap is 21."
+		""
+		"Turns up in forests, dense forest or swamps, once you've beaten Rival Wayne (Lv 19)."
+	]
+	quest.52427866BBCDE031.title: "Shadow Admin Marlon \\& Grunt"
+	quest.52427866BBCDE031.quest_subtitle: "Unbound · Lv 28"
+	quest.52427866BBCDE031.quest_desc: [
+		"5 Pokémon, Lv 25 to 28, a double battle. Ace: Swoobat."
+		""
+		"While this is your next fight, your level cap is 28."
+		""
+		"Turns up in the Nether, badlands, wastelands or savannas, once you've beaten Leader Mirskle."
+	]
+	reward.416BFFEF68883D97.title: "1,000 CobbleDollars"
+	quest.3B5104903E8C6848.title: "Leader Vega"
+	quest.3B5104903E8C6848.quest_subtitle: "Unbound · Lv 27"
+	quest.3B5104903E8C6848.quest_desc: [
+		"4 Pokémon, Lv 26 to 27, a single battle. Ace: Weavile."
+		""
+		"While this is your next fight, your level cap is 27."
+		""
+		"Turns up in the Nether, badlands, wastelands, savannas or the Deep Dark, once you've beaten Shadow Admin Marlon \\& Grunt."
+	]
+	quest.630B469A895CFF19.title: "Shadow Admin Marlon"
+	quest.630B469A895CFF19.quest_subtitle: "Optional · Lv 28"
+	quest.630B469A895CFF19.quest_desc: [
+		"3 Pokémon, Lv 26 to 28, a single battle. Ace: Swoobat."
+		""
+		"Turns up in the Nether, badlands, wastelands or savannas, once you've beaten Shadow Admin Marlon \\& Grunt."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.162BC98AE2A2F27B.title: "Shadow Admin Ivory"
+	quest.162BC98AE2A2F27B.quest_subtitle: "Unbound · Lv 34"
+	quest.162BC98AE2A2F27B.quest_desc: [
+		"3 Pokémon, Lv 32 to 34, a single battle. Ace: Persian."
+		""
+		"While this is your next fight, your level cap is 34."
+		""
+		"Turns up in the Nether, badlands, wastelands or savannas, once you've beaten Leader Vega."
+	]
+	quest.474599E214F3336B.title: "Boss Zeph"
+	quest.474599E214F3336B.quest_subtitle: "Unbound · Lv 33"
+	quest.474599E214F3336B.quest_desc: [
+		"1 Pokémon, Lv 33, a single battle. Ace: Houndoom."
+		""
+		"While this is your next fight, your level cap is 33."
+		""
+		"Turns up in the Nether, badlands, wastelands, savannas or the Deep Dark, once you've beaten Shadow Admin Ivory (Lv 34)."
+	]
+	quest.7965F24116C234DC.title: "Rival Wayne"
+	quest.7965F24116C234DC.quest_subtitle: "Unbound · Lv 33"
+	quest.7965F24116C234DC.quest_desc: [
+		"3 Pokémon, Lv 32 to 33, a single battle. Ace: Gabite, Pupitar or Metang."
+		""
+		"There are 3 versions of this team, and you meet one of them."
+		""
+		"While this is your next fight, your level cap is 33."
+		""
+		"Turns up in plains, sparse grassland, rare biomes or the End's outer islands, once you've beaten Boss Zeph (Lv 33)."
+	]
+	reward.7C9A1DBF215811F4.title: "1,000 CobbleDollars"
+	quest.6743242BCE792D23.title: "Leader Alice"
+	quest.6743242BCE792D23.quest_subtitle: "Unbound · Lv 33"
+	quest.6743242BCE792D23.quest_desc: [
+		"5 Pokémon, Lv 31 to 33, a single battle. Ace: Pinsir."
+		""
+		"While this is your next fight, your level cap is 33."
+		""
+		"Turns up in hills, mountains or peaks, once you've beaten Rival Wayne (Lv 33)."
+	]
+	reward.4CA387DD68850CAB.title: "1,000 CobbleDollars"
+	quest.66AEDC69542A3A0B.title: "Leader Mel"
+	quest.66AEDC69542A3A0B.quest_subtitle: "Unbound · Lv 37"
+	quest.66AEDC69542A3A0B.quest_desc: [
+		"5 Pokémon, Lv 35 to 37, a single battle. Ace: Lopunny."
+		""
+		"While this is your next fight, your level cap is 37."
+		""
+		"Turns up in plains or sparse grassland, once you've beaten Leader Alice."
+	]
+	quest.5C6A18B51016BD49.title: "Shadow Admin Ivory \\& Grunt"
+	quest.5C6A18B51016BD49.quest_subtitle: "Unbound · Lv 38"
+	quest.5C6A18B51016BD49.quest_desc: [
+		"5 Pokémon, Lv 36 to 38, a double battle. Ace: Oranguru."
+		""
+		"While this is your next fight, your level cap is 38."
+		""
+		"Turns up in the Nether, badlands, wastelands or savannas, once you've beaten Leader Mel."
+	]
+	quest.5A1E2CAD9D9A0D78.title: "Successor Maxima"
+	quest.5A1E2CAD9D9A0D78.quest_subtitle: "Unbound · Lv 41"
+	quest.5A1E2CAD9D9A0D78.quest_desc: [
+		"5 Pokémon, Lv 39 to 41, a single battle. Ace: Altaria."
+		""
+		"While this is your next fight, your level cap is 41."
+		""
+		"Turns up in plains, sparse grassland or rare biomes, once you've beaten Shadow Admin Ivory \\& Grunt."
+	]
+	quest.16C5EC971A9C22F5.title: "Shadow Admin Ivory"
+	quest.16C5EC971A9C22F5.quest_subtitle: "Optional · Lv 38"
+	quest.16C5EC971A9C22F5.quest_desc: [
+		"3 Pokémon, Lv 36 to 38, a single battle. Ace: Incineroar."
+		""
+		"Turns up in the Nether, badlands, wastelands or savannas, once you've beaten Shadow Admin Ivory \\& Grunt."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.71232A3E1A869CAE.title: "Shadow Admin Marlon"
+	quest.71232A3E1A869CAE.quest_subtitle: "Unbound · Lv 41"
+	quest.71232A3E1A869CAE.quest_desc: [
+		"5 Pokémon, Lv 39 to 41, a single battle. Ace: Krookodile."
+		""
+		"While this is your next fight, your level cap is 41."
+		""
+		"Turns up in the Nether, badlands, wastelands, savannas or the Deep Dark, once you've beaten Successor Maxima."
+	]
+	quest.4E5A2B8893A4353A.title: "Rival Wayne"
+	quest.4E5A2B8893A4353A.quest_subtitle: "Unbound · Lv 47"
+	quest.4E5A2B8893A4353A.quest_desc: [
+		"5 Pokémon, Lv 45 to 47, a single battle. Ace: Gabite, Pupitar or Metagross."
+		""
+		"There are 3 versions of this team, and you meet one of them."
+		""
+		"While this is your next fight, your level cap is 47."
+		""
+		"Turns up in plains, sparse grassland, rare biomes or the End's outer islands, once you've beaten Shadow Admin Marlon (Lv 41)."
+	]
+	reward.1ED63C2AB419DA72.title: "1,000 CobbleDollars"
+	quest.16C14FEE6FF189ED.title: "Leader Galavan"
+	quest.16C14FEE6FF189ED.quest_subtitle: "Unbound · Lv 46"
+	quest.16C14FEE6FF189ED.quest_desc: [
+		"5 Pokémon, Lv 44 to 46, a double battle. Ace: Ampharos."
+		""
+		"While this is your next fight, your level cap is 46."
+		""
+		"Turns up in plains or sparse grassland, once you've beaten Rival Wayne (Lv 47)."
+	]
+	quest.144C8B1C23F00B99.title: "Light of Ruin Vega"
+	quest.144C8B1C23F00B99.quest_subtitle: "Unbound · Lv 47"
+	quest.144C8B1C23F00B99.quest_desc: [
+		"6 Pokémon, Lv 45 to 47, a single battle. Ace: Bisharp."
+		""
+		"While this is your next fight, your level cap is 47."
+		""
+		"Turns up in the Deep Dark, deserts, the End's outer islands, jungles or the Nether, once you've beaten Leader Galavan."
+	]
+	quest.28D525FD3D1E00E2.title: "Boss Zeph"
+	quest.28D525FD3D1E00E2.quest_subtitle: "Unbound · Lv 46"
+	quest.28D525FD3D1E00E2.quest_desc: [
+		"5 Pokémon, Lv 44 to 46, a single battle. Ace: Decidueye."
+		""
+		"While this is your next fight, your level cap is 46."
+		""
+		"Turns up in the Nether, badlands, wastelands or savannas, once you've beaten Light of Ruin Vega."
+	]
+	quest.2394072469BC2600.title: "Ruin Leader Aklove"
+	quest.2394072469BC2600.quest_subtitle: "Unbound · Lv 53"
+	quest.2394072469BC2600.quest_desc: [
+		"6 Pokémon, Lv 51 to 53, a single battle. Ace: Gardevoir."
+		""
+		"While this is your next fight, your level cap is 53."
+		""
+		"Turns up in the Deep Dark, deserts, the End's outer islands, jungles or the Nether, once you've beaten Boss Zeph (Lv 46)."
+	]
+	reward.1F63348F06533A6A.title: "1,000 CobbleDollars"
+	quest.66546467FE3DFBF5.title: "Leader Big Mo"
+	quest.66546467FE3DFBF5.quest_subtitle: "Unbound · Lv 53"
+	quest.66546467FE3DFBF5.quest_desc: [
+		"5 Pokémon, Lv 52 to 53, a single battle. Ace: Wailord."
+		""
+		"While this is your next fight, your level cap is 53."
+		""
+		"Turns up in peaks, hills or mountains, once you've beaten Ruin Leader Aklove (Lv 53)."
+	]
+	reward.4056916720A97112.title: "1,000 CobbleDollars"
+	quest.4FEF0850E005DDD2.title: "Leader Tessy"
+	quest.4FEF0850E005DDD2.quest_subtitle: "Unbound · Lv 58"
+	quest.4FEF0850E005DDD2.quest_desc: [
+		"6 Pokémon, Lv 56 to 58, a single battle. Ace: Gyarados."
+		""
+		"While this is your next fight, your level cap is 58."
+		""
+		"Turns up in wet biomes, water, rivers or beaches, once you've beaten Leader Big Mo."
+	]
+	quest.6D5307EDD63EB49F.title: "Rival Wayne"
+	quest.6D5307EDD63EB49F.quest_subtitle: "Unbound · Lv 65"
+	quest.6D5307EDD63EB49F.quest_desc: [
+		"6 Pokémon, Lv 61 to 65, a single battle. Ace: Garchomp, Tyranitar or Metagross."
+		""
+		"There are 3 versions of this team, and you meet one of them."
+		""
+		"While this is your next fight, your level cap is 65."
+		""
+		"Turns up in plains, sparse grassland, rare biomes or the End's outer islands, once you've beaten Leader Tessy."
+	]
+	quest.43CC4387798034B1.title: "Ruin Admin Ivory"
+	quest.43CC4387798034B1.quest_subtitle: "Unbound · Lv 62"
+	quest.43CC4387798034B1.quest_desc: [
+		"6 Pokémon, Lv 61 to 62, a single battle. Ace: Mandibuzz."
+		""
+		"While this is your next fight, your level cap is 62."
+		""
+		"Turns up in the Deep Dark, deserts, the End's outer islands, jungles or the Nether, once you've beaten Rival Wayne (Lv 65)."
+	]
+	quest.3E2402591428AFEE.title: "Ruin Leader Aklove"
+	quest.3E2402591428AFEE.quest_subtitle: "Unbound · Lv 62"
+	quest.3E2402591428AFEE.quest_desc: [
+		"6 Pokémon, Lv 61 to 62, a single battle. Ace: Dragonite."
+		""
+		"While this is your next fight, your level cap is 62."
+		""
+		"Turns up in the Deep Dark, deserts, the End's outer islands, jungles or the Nether, once you've beaten Ruin Admin Ivory."
+	]
+	quest.2009184474ABE4B9.title: "Ex-Shadow Admin Marlon"
+	quest.2009184474ABE4B9.quest_subtitle: "Unbound · Lv 62"
+	quest.2009184474ABE4B9.quest_desc: [
+		"6 Pokémon, Lv 61 to 62, a single battle. Ace: Dusknoir."
+		""
+		"While this is your next fight, your level cap is 62."
+		""
+		"Turns up in the Deep Dark, deserts, the End's outer islands, jungles or the Nether, once you've beaten Ruin Leader Aklove (Lv 62)."
+	]
+	reward.4E7EDE7D26E2CB2B.title: "1,000 CobbleDollars"
+	quest.717380C6380E0098.title: "Leader Benjamin"
+	quest.717380C6380E0098.quest_subtitle: "Unbound · Lv 62"
+	quest.717380C6380E0098.quest_desc: [
+		"6 Pokémon, Lv 61 to 62, a single battle. Ace: Flygon."
+		""
+		"While this is your next fight, your level cap is 62."
+		""
+		"Turns up in forests, jungles or dense forest, once you've beaten Ex-Shadow Admin Marlon."
+	]
+	reward.53E7F75424E2C6FE.title: "1,500 CobbleDollars"
+	quest.2F35C6E6F0987C47.title: "Elite Four Arabella"
+	quest.2F35C6E6F0987C47.quest_subtitle: "Unbound · Lv 76"
+	quest.2F35C6E6F0987C47.quest_desc: [
+		"6 Pokémon, Lv 74 to 76, a single battle. Ace: Tapu Fini."
+		""
+		"While this is your next fight, your level cap is 76."
+		""
+		"Turns up in plains, sparse grassland or rivers, once you've beaten Leader Benjamin."
+	]
+	reward.3AEDA8A06982DF61.title: "1,500 CobbleDollars"
+	quest.3760D00DE1C53ABA.title: "Elite Four Elias"
+	quest.3760D00DE1C53ABA.quest_subtitle: "Unbound · Lv 76"
+	quest.3760D00DE1C53ABA.quest_desc: [
+		"6 Pokémon, Lv 74 to 76, a single battle. Ace: Blacephalon."
+		""
+		"While this is your next fight, your level cap is 76."
+		""
+		"Turns up in swamps, spooky biomes or the Deep Dark, once you've beaten Leader Benjamin."
+	]
+	reward.34E18BC777E4E085.title: "1,500 CobbleDollars"
+	quest.36D2B85AE9AB1B06.title: "Elite Four Moleman"
+	quest.36D2B85AE9AB1B06.quest_subtitle: "Unbound · Lv 76"
+	quest.36D2B85AE9AB1B06.quest_desc: [
+		"6 Pokémon, Lv 74 to 76, a double battle. Ace: Landorus."
+		""
+		"While this is your next fight, your level cap is 76."
+		""
+		"Turns up in mountains, peaks or cave biomes underground, once you've beaten Leader Benjamin."
+	]
+	reward.49356C80F356AEE5.title: "1,500 CobbleDollars"
+	quest.75D4BD97F1714B8E.title: "Elite Four Penny"
+	quest.75D4BD97F1714B8E.quest_subtitle: "Unbound · Lv 76"
+	quest.75D4BD97F1714B8E.quest_desc: [
+		"6 Pokémon, Lv 74 to 76, a double battle. Ace: Latias."
+		""
+		"While this is your next fight, your level cap is 76."
+		""
+		"Turns up in peaks, the End's outer islands or mountains, once you've beaten Leader Benjamin."
+	]
+	reward.3C3E441D1354932C.title: "5,000 CobbleDollars"
+	quest.5154936F9A19362D.title: "Champion Jax"
+	quest.5154936F9A19362D.quest_subtitle: "Unbound · Lv 76"
+	quest.5154936F9A19362D.quest_desc: [
+		"6 Pokémon, Lv 74 to 76, a double battle. Ace: Naganadel."
+		""
+		"While this is your next fight, your level cap is 76."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten the whole Elite Four."
+	]
+	reward.3A3FF4CA97725E79.title: "5,000 CobbleDollars"
+	quest.1B3548C428641FC2.title: "Ruin Leader Aklove"
+	quest.1B3548C428641FC2.quest_subtitle: "Unbound · Lv 84"
+	quest.1B3548C428641FC2.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Diancie."
+		""
+		"While this is your next fight, your level cap is 84."
+		""
+		"Turns up in the Deep Dark or the End's outer islands, once you've beaten Champion Jax."
+	]
+	quest.14423D79BB59D043.title: "Title Defense Jax"
+	quest.14423D79BB59D043.quest_subtitle: "Optional · Lv 80"
+	quest.14423D79BB59D043.quest_desc: [
+		"6 Pokémon, Lv 78 to 80, a single battle. Ace: Salamence."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten Champion Jax."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.349FAA829667BF24.title: "Title Defense Marlon"
+	quest.349FAA829667BF24.quest_subtitle: "Optional · Lv 80"
+	quest.349FAA829667BF24.quest_desc: [
+		"6 Pokémon, Lv 78 to 80, a single battle. Ace: Zapdos."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten Champion Jax."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.4E07D0063FEC30D8.title: "Title Defense Milo"
+	quest.4E07D0063FEC30D8.quest_subtitle: "Optional · Lv 80"
+	quest.4E07D0063FEC30D8.quest_desc: [
+		"6 Pokémon, Lv 78 to 80, a single battle. Ace: Raichu."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten Champion Jax."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.376C9B564777BB4D.title: "Title Defense Rival Wayne"
+	quest.376C9B564777BB4D.quest_subtitle: "Optional · Lv 80"
+	quest.376C9B564777BB4D.quest_desc: [
+		"6 Pokémon, Lv 78 to 80, a single battle. Ace: Garchomp, Tyranitar or Metagross."
+		""
+		"There are 3 versions of this team, and you meet one of them."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten Champion Jax."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.78F7B069AD1E3AA6.title: "Title Defense Solenk"
+	quest.78F7B069AD1E3AA6.quest_subtitle: "Optional · Lv 80"
+	quest.78F7B069AD1E3AA6.quest_desc: [
+		"6 Pokémon, Lv 77 to 80, a single battle. Ace: Scizor."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten Champion Jax."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.759E08EAA4B483A8.title: "Title Defense Zeph"
+	quest.759E08EAA4B483A8.quest_subtitle: "Optional · Lv 81"
+	quest.759E08EAA4B483A8.quest_desc: [
+		"6 Pokémon, Lv 79 to 81, a single battle. Ace: Houndoom."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten Champion Jax."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.6C1ACD1DBC1D917E.title: "Battleground Alice"
+	quest.6C1ACD1DBC1D917E.quest_subtitle: "Optional · Lv 84"
+	quest.6C1ACD1DBC1D917E.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Pidgeot."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 6 title defenses."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.24AB3A73B77905BA.title: "Battleground Benjamin"
+	quest.24AB3A73B77905BA.quest_subtitle: "Optional · Lv 84"
+	quest.24AB3A73B77905BA.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Scizor."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 6 title defenses."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.58DC4E3D44796D29.title: "Battleground Big Mo"
+	quest.58DC4E3D44796D29.quest_subtitle: "Optional · Lv 84"
+	quest.58DC4E3D44796D29.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Snorlax."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 6 title defenses."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.7F79DDAFA0603249.title: "Battleground Mel"
+	quest.7F79DDAFA0603249.quest_subtitle: "Optional · Lv 84"
+	quest.7F79DDAFA0603249.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Porygon-Z."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 6 title defenses."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.5722CF72DC85B800.title: "Battleground Mirskle"
+	quest.5722CF72DC85B800.quest_subtitle: "Optional · Lv 84"
+	quest.5722CF72DC85B800.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Venusaur."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 6 title defenses."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.5243942AC35273F6.title: "Battleground Tessy"
+	quest.5243942AC35273F6.quest_subtitle: "Optional · Lv 84"
+	quest.5243942AC35273F6.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Swampert."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 6 title defenses."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.2929AC629AC5E395.title: "Battleground Vega"
+	quest.2929AC629AC5E395.quest_subtitle: "Optional · Lv 84"
+	quest.2929AC629AC5E395.quest_desc: [
+		"6 Pokémon, Lv 81 to 84, a single battle. Ace: Absol."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 6 title defenses."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.37BBE6EDBCB3AA49.title: "Trainer Blue"
+	quest.37BBE6EDBCB3AA49.quest_subtitle: "Optional · Lv 95"
+	quest.37BBE6EDBCB3AA49.quest_desc: [
+		"6 Pokémon, Lv 92 to 95, a single battle. Ace: Manectric."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 7 Battleground fights."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
+	quest.3D949A9170AEEFFE.title: "Trainer Blue"
+	quest.3D949A9170AEEFFE.quest_subtitle: "Optional · Lv 95"
+	quest.3D949A9170AEEFFE.quest_desc: [
+		"5 Pokémon, Lv 92 to 95, a single battle. Ace: Manectric."
+		""
+		"Turns up in the End's outer islands or rare biomes, once you've beaten all 7 Battleground fights."
+		""
+		"Optional: it doesn't raise your level cap, and the fights after it don't wait for it."
+	]
 	quest.5FD80A8B427D54DC.title: "Quick Battles"
 	quest.5FD80A8B427D54DC.quest_subtitle: "Press X at a wild Pokémon"
 	quest.5FD80A8B427D54DC.quest_desc: [

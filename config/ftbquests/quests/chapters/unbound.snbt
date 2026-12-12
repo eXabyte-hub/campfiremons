@@ -1,0 +1,1787 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "unbound"
+	group: "33ACE78A3A205CA0"
+	icon: {
+		components: {
+			"cobblemon:pokemon_item": {
+				aspects: [ ]
+				species: "cobblemon:naganadel"
+			}
+		}
+		id: "cobblemon:pokemon_model"
+	}
+	id: "1FA9E6B4C072344B"
+	images: [
+		{
+			height: 1.2d
+			id: "6F184A4B5C32C79B"
+			image: "campfiremons:textures/quests/unbound.png"
+			rotation: 0.0d
+			width: 5.23d
+			x: -1.4d
+			y: -2.5d
+		}
+		{
+			height: 0.6d
+			id: "73395C813F247927"
+			image: "campfiremons:textures/quests/unbound_postgame.png"
+			rotation: 0.0d
+			width: 4.7d
+			x: 6.95d
+			y: 3.4d
+		}
+	]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"534ACB982620E7AD"
+			]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "165CA103233A4848"
+			rewards: [{
+				id: "300F7A719B885781"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				advancement: "campfiremons:stage/9"
+				criterion: ""
+				id: "3CAF589D7A3F75E9"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"165CA103233A4848"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:destiny_knot"
+			}
+			id: "69DBC77660F01DEB"
+			optional: true
+			rewards: [{
+				id: "190451301BBF325E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "5F2FDF313628E0E4"
+				type: "checkmark"
+			}]
+			x: -3.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"165CA103233A4848"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gible"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7E7C0A42881DD3C0"
+			rewards: [{
+				id: "672C6F599BBB85D3"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/rival_2"
+				criterion: ""
+				id: "118D43AEF0AB43CC"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"165CA103233A4848"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gible"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4790B0C747670D32"
+			optional: true
+			rewards: [{
+				id: "4D3A97AB87456DF5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/rival_1"
+				criterion: ""
+				id: "51ED9242F6FD284A"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: -5.7d
+		}
+		{
+			dependencies: [
+				"7E7C0A42881DD3C0"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gloom"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "34F788BEE43197C8"
+			rewards: [
+				{
+					id: "1AACEDCE72A720AF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "573CD1DB0E00687F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_mirskle"
+				criterion: ""
+				id: "157E93A73A0DE953"
+				type: "advancement"
+			}]
+			x: 4.7d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"34F788BEE43197C8"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:swoobat"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "52427866BBCDE031"
+			rewards: [{
+				id: "5241E72FB72E6AEF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/shadow_admin_marlon_grunt"
+				criterion: ""
+				id: "54132A4C9D1356F1"
+				type: "advancement"
+			}]
+			x: 6.2d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"52427866BBCDE031"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:weavile"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3B5104903E8C6848"
+			rewards: [
+				{
+					id: "2998023954ECF688"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "416BFFEF68883D97"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_vega"
+				criterion: ""
+				id: "59E04B2EBB82A90F"
+				type: "advancement"
+			}]
+			x: 7.7d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"52427866BBCDE031"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:swoobat"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "630B469A895CFF19"
+			optional: true
+			rewards: [{
+				id: "57D8FE076845C057"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/shadow_admin_marlon_1"
+				criterion: ""
+				id: "738EE044F7010373"
+				type: "advancement"
+			}]
+			x: 6.2d
+			y: -5.7d
+		}
+		{
+			dependencies: [
+				"3B5104903E8C6848"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:persian"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "162BC98AE2A2F27B"
+			rewards: [{
+				id: "37874DAA3A9B0036"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/shadow_admin_ivory_1"
+				criterion: ""
+				id: "7BD707A372021495"
+				type: "advancement"
+			}]
+			x: 9.2d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"162BC98AE2A2F27B"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:houndoom"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "474599E214F3336B"
+			rewards: [{
+				id: "5D16AB3868D21399"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/boss_zeph_1"
+				criterion: ""
+				id: "1B4C40E781619EFC"
+				type: "advancement"
+			}]
+			x: 10.7d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"474599E214F3336B"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gabite"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7965F24116C234DC"
+			rewards: [{
+				id: "5399949921C98A43"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/rival_3"
+				criterion: ""
+				id: "4FA88F2A202D38E2"
+				type: "advancement"
+			}]
+			x: 12.2d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"7965F24116C234DC"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:pinsir"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6743242BCE792D23"
+			rewards: [
+				{
+					id: "2C0C258B7CD9C2C2"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "7C9A1DBF215811F4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_alice"
+				criterion: ""
+				id: "25FFFF18357BBA90"
+				type: "advancement"
+			}]
+			x: 13.7d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"6743242BCE792D23"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:lopunny"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "66AEDC69542A3A0B"
+			rewards: [
+				{
+					id: "19C457225757EB42"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "4CA387DD68850CAB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_mel"
+				criterion: ""
+				id: "2D72952055EA5311"
+				type: "advancement"
+			}]
+			x: 15.2d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"66AEDC69542A3A0B"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:oranguru"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5C6A18B51016BD49"
+			rewards: [{
+				id: "147BFC1105DC1CB6"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/shadow_admin_ivory_grunt"
+				criterion: ""
+				id: "5870C19F8975349B"
+				type: "advancement"
+			}]
+			x: 16.7d
+			y: -4.4d
+		}
+		{
+			dependencies: [
+				"5C6A18B51016BD49"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:altaria"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5A1E2CAD9D9A0D78"
+			rewards: [{
+				id: "61A31028B78991CA"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/sucessor_maxima"
+				criterion: ""
+				id: "624A6740F78210E9"
+				type: "advancement"
+			}]
+			x: 16.7d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"5C6A18B51016BD49"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:incineroar"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "16C5EC971A9C22F5"
+			optional: true
+			rewards: [{
+				id: "43C71CA67B88F518"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/shadow_admin_ivory_2"
+				criterion: ""
+				id: "11D898D3E21CD84C"
+				type: "advancement"
+			}]
+			x: 16.7d
+			y: -5.7d
+		}
+		{
+			dependencies: [
+				"5A1E2CAD9D9A0D78"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:krookodile"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "71232A3E1A869CAE"
+			rewards: [{
+				id: "33264C7A2174D784"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/shadow_admin_marlon_2"
+				criterion: ""
+				id: "45E35B5F6CD7BE24"
+				type: "advancement"
+			}]
+			x: 15.2d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"71232A3E1A869CAE"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gabite"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4E5A2B8893A4353A"
+			rewards: [{
+				id: "5D9A30DE75B8D093"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/rival_4"
+				criterion: ""
+				id: "100A1C374E6B38E1"
+				type: "advancement"
+			}]
+			x: 13.7d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"4E5A2B8893A4353A"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:ampharos"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "16C14FEE6FF189ED"
+			rewards: [
+				{
+					id: "198FBAA7E78556CF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "1ED63C2AB419DA72"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_galavan"
+				criterion: ""
+				id: "1C2B74ABD3DD84A8"
+				type: "advancement"
+			}]
+			x: 12.2d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"16C14FEE6FF189ED"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:bisharp"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "144C8B1C23F00B99"
+			rewards: [{
+				id: "6664B3FCFF5733B3"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/light_of_ruin_vega"
+				criterion: ""
+				id: "4EF86DFF1386AD85"
+				type: "advancement"
+			}]
+			x: 10.7d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"144C8B1C23F00B99"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:decidueye"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "28D525FD3D1E00E2"
+			rewards: [{
+				id: "7B8E750302346BA1"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/boss_zeph_2"
+				criterion: ""
+				id: "17D4B7D68F0605D6"
+				type: "advancement"
+			}]
+			x: 9.2d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"28D525FD3D1E00E2"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gardevoir"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2394072469BC2600"
+			rewards: [{
+				id: "1502966AA21C122F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/light_of_ruin_aklove_1"
+				criterion: ""
+				id: "6C1336F3216686C5"
+				type: "advancement"
+			}]
+			x: 7.7d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"2394072469BC2600"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:wailord"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "66546467FE3DFBF5"
+			rewards: [
+				{
+					id: "77B8F1043E912B6E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "1F63348F06533A6A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_big_mo"
+				criterion: ""
+				id: "7B172523782EC536"
+				type: "advancement"
+			}]
+			x: 6.2d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"66546467FE3DFBF5"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gyarados"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4FEF0850E005DDD2"
+			rewards: [
+				{
+					id: "1C2BF2A6D2F09343"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "4056916720A97112"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_tessy"
+				criterion: ""
+				id: "71EA62496B812833"
+				type: "advancement"
+			}]
+			x: 4.7d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"4FEF0850E005DDD2"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:garchomp"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6D5307EDD63EB49F"
+			rewards: [{
+				id: "3C3C5203E1E4953F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/rival_5"
+				criterion: ""
+				id: "3B2134E0156CEE55"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: -1.6d
+		}
+		{
+			dependencies: [
+				"6D5307EDD63EB49F"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mandibuzz"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "43CC4387798034B1"
+			rewards: [{
+				id: "3965C9A6CC16A342"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/light_of_ruin_admin_ivory_3"
+				criterion: ""
+				id: "1FBAE9AC492CFCEB"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"43CC4387798034B1"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:dragonite"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3E2402591428AFEE"
+			rewards: [{
+				id: "577B94070A320B1E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/light_of_ruin_aklove_2"
+				criterion: ""
+				id: "6833AFB07DF8C8D3"
+				type: "advancement"
+			}]
+			x: 4.7d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"3E2402591428AFEE"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:dusknoir"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2009184474ABE4B9"
+			rewards: [{
+				id: "1DC2EADFC76F5821"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/shadow_admin_marlon_3"
+				criterion: ""
+				id: "68798EBA3BECC44B"
+				type: "advancement"
+			}]
+			x: 6.2d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"2009184474ABE4B9"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:flygon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "717380C6380E0098"
+			rewards: [
+				{
+					id: "2B0D05D5F62BDF55"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					command: "/cobbledollars give @s 1000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "4E7EDE7D26E2CB2B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/leader_benjamin"
+				criterion: ""
+				id: "4BCA6221F6309B0C"
+				type: "advancement"
+			}]
+			x: 7.7d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"717380C6380E0098"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:tapufini"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2F35C6E6F0987C47"
+			rewards: [
+				{
+					id: "3888A06CE5636F87"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "53E7F75424E2C6FE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				advancement: "campfiremons:unbound/elite_four_arabella"
+				criterion: ""
+				id: "58D275CC4BF5E875"
+				type: "advancement"
+			}]
+			x: 9.2d
+			y: 0.85d
+		}
+		{
+			dependencies: [
+				"717380C6380E0098"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:blacephalon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3760D00DE1C53ABA"
+			rewards: [
+				{
+					id: "2B36CB2BCE474CD1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "3AEDA8A06982DF61"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				advancement: "campfiremons:unbound/elite_four_elias"
+				criterion: ""
+				id: "6B13FD9723B79CD9"
+				type: "advancement"
+			}]
+			x: 9.2d
+			y: 2.35d
+		}
+		{
+			dependencies: [
+				"717380C6380E0098"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:landorus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "36D2B85AE9AB1B06"
+			rewards: [
+				{
+					id: "511BF65C00019356"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "34E18BC777E4E085"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				advancement: "campfiremons:unbound/elite_four_moleman"
+				criterion: ""
+				id: "56590CBB5A45CF47"
+				type: "advancement"
+			}]
+			x: 10.7d
+			y: 0.85d
+		}
+		{
+			dependencies: [
+				"717380C6380E0098"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:latias"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "75D4BD97F1714B8E"
+			rewards: [
+				{
+					id: "5F6E757F92AF01F9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					command: "/cobbledollars give @s 1500"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "49356C80F356AEE5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				advancement: "campfiremons:unbound/elite_four_penny"
+				criterion: ""
+				id: "17A5DDAC1D75F6F6"
+				type: "advancement"
+			}]
+			x: 10.7d
+			y: 2.35d
+		}
+		{
+			dependencies: [
+				"36D2B85AE9AB1B06"
+				"3760D00DE1C53ABA"
+				"2F35C6E6F0987C47"
+				"75D4BD97F1714B8E"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:naganadel"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5154936F9A19362D"
+			rewards: [
+				{
+					id: "6FDD96399BEC6596"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					command: "/cobbledollars give @s 5000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "3C3E441D1354932C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [{
+				advancement: "campfiremons:unbound/champion_jax"
+				criterion: ""
+				id: "7A192B9DAFE86136"
+				type: "advancement"
+			}]
+			x: 12.8d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"5154936F9A19362D"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:diancie"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1B3548C428641FC2"
+			rewards: [
+				{
+					id: "119EC5DE4CBF57CB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					command: "/cobbledollars give @s 5000"
+					feedback_message: ""
+					icon: {
+						id: "cobblemon:relic_coin"
+					}
+					id: "3A3FF4CA97725E79"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [{
+				advancement: "campfiremons:unbound/light_of_ruin_aklove_3"
+				criterion: ""
+				id: "3838C1A8CEBD4435"
+				type: "advancement"
+			}]
+			x: 15.05d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"5154936F9A19362D"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:salamence"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "14423D79BB59D043"
+			optional: true
+			rewards: [{
+				id: "4FA330B05A873065"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/title_defense_jax"
+				criterion: ""
+				id: "56A98E39534EEB57"
+				type: "advancement"
+			}]
+			x: 15.2d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"5154936F9A19362D"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zapdos"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "349FAA829667BF24"
+			optional: true
+			rewards: [{
+				id: "395D315A98889475"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/title_defense_marlon"
+				criterion: ""
+				id: "1903015459DA0D34"
+				type: "advancement"
+			}]
+			x: 15.2d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"5154936F9A19362D"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:raichu"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4E07D0063FEC30D8"
+			optional: true
+			rewards: [{
+				id: "413514C92DD8336D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/title_defense_milo"
+				criterion: ""
+				id: "579FACD31B08E665"
+				type: "advancement"
+			}]
+			x: 13.7d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"5154936F9A19362D"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:garchomp"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "376C9B564777BB4D"
+			optional: true
+			rewards: [{
+				id: "11F0A424D5CB2A56"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/title_defense_rival"
+				criterion: ""
+				id: "4F0D5C01BE1CA725"
+				type: "advancement"
+			}]
+			x: 13.7d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"5154936F9A19362D"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:scizor"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "78F7B069AD1E3AA6"
+			optional: true
+			rewards: [{
+				id: "1B22C2C51C1D098A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/title_defense_solenk"
+				criterion: ""
+				id: "3047AA8CB123274F"
+				type: "advancement"
+			}]
+			x: 12.2d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"5154936F9A19362D"
+			]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:houndoom"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "759E08EAA4B483A8"
+			optional: true
+			rewards: [{
+				id: "13D664E0D8F75EA2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/title_defense_zeph"
+				criterion: ""
+				id: "50242D6D2A6C3ED1"
+				type: "advancement"
+			}]
+			x: 12.2d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"14423D79BB59D043"
+				"349FAA829667BF24"
+				"4E07D0063FEC30D8"
+				"376C9B564777BB4D"
+				"78F7B069AD1E3AA6"
+				"759E08EAA4B483A8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:pidgeot"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6C1ACD1DBC1D917E"
+			optional: true
+			rewards: [{
+				id: "596D20AF99A5C770"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/battleground_alice"
+				criterion: ""
+				id: "2E66EC5E7EDEE392"
+				type: "advancement"
+			}]
+			x: 9.95d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"14423D79BB59D043"
+				"349FAA829667BF24"
+				"4E07D0063FEC30D8"
+				"376C9B564777BB4D"
+				"78F7B069AD1E3AA6"
+				"759E08EAA4B483A8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:scizor"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "24AB3A73B77905BA"
+			optional: true
+			rewards: [{
+				id: "2529EBFA59B1BF63"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/battleground_benjamin"
+				criterion: ""
+				id: "56F471196CDF661C"
+				type: "advancement"
+			}]
+			x: 9.95d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"14423D79BB59D043"
+				"349FAA829667BF24"
+				"4E07D0063FEC30D8"
+				"376C9B564777BB4D"
+				"78F7B069AD1E3AA6"
+				"759E08EAA4B483A8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:snorlax"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "58DC4E3D44796D29"
+			optional: true
+			rewards: [{
+				id: "7BCDC0CFC7BBB93A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/battleground_big_mo"
+				criterion: ""
+				id: "5B9C2D0167224A07"
+				type: "advancement"
+			}]
+			x: 8.45d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"14423D79BB59D043"
+				"349FAA829667BF24"
+				"4E07D0063FEC30D8"
+				"376C9B564777BB4D"
+				"78F7B069AD1E3AA6"
+				"759E08EAA4B483A8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:porygonz"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7F79DDAFA0603249"
+			optional: true
+			rewards: [{
+				id: "4415C452CF0F1C29"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/battleground_mel"
+				criterion: ""
+				id: "520D58537C4971D7"
+				type: "advancement"
+			}]
+			x: 8.45d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"14423D79BB59D043"
+				"349FAA829667BF24"
+				"4E07D0063FEC30D8"
+				"376C9B564777BB4D"
+				"78F7B069AD1E3AA6"
+				"759E08EAA4B483A8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:venusaur"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5722CF72DC85B800"
+			optional: true
+			rewards: [{
+				id: "3FD107B574401D31"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/battleground_mirskle"
+				criterion: ""
+				id: "58B8C44E707C899C"
+				type: "advancement"
+			}]
+			x: 6.95d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"14423D79BB59D043"
+				"349FAA829667BF24"
+				"4E07D0063FEC30D8"
+				"376C9B564777BB4D"
+				"78F7B069AD1E3AA6"
+				"759E08EAA4B483A8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:swampert"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5243942AC35273F6"
+			optional: true
+			rewards: [{
+				id: "4E12A596765D0E0D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/battleground_tessy"
+				criterion: ""
+				id: "1D09C1BB17598C24"
+				type: "advancement"
+			}]
+			x: 6.95d
+			y: 5.95d
+		}
+		{
+			dependencies: [
+				"14423D79BB59D043"
+				"349FAA829667BF24"
+				"4E07D0063FEC30D8"
+				"376C9B564777BB4D"
+				"78F7B069AD1E3AA6"
+				"759E08EAA4B483A8"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:absol"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2929AC629AC5E395"
+			optional: true
+			rewards: [{
+				id: "6F98AD26C2B81939"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				advancement: "campfiremons:unbound/battleground_vega"
+				criterion: ""
+				id: "1E9BBA02A8F0C4E7"
+				type: "advancement"
+			}]
+			x: 5.45d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"5722CF72DC85B800"
+				"2929AC629AC5E395"
+				"6C1ACD1DBC1D917E"
+				"7F79DDAFA0603249"
+				"58DC4E3D44796D29"
+				"5243942AC35273F6"
+				"24AB3A73B77905BA"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:manectric"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "37BBE6EDBCB3AA49"
+			optional: true
+			rewards: [{
+				id: "33E4AC0CCCAC5799"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/trainer_77"
+				criterion: ""
+				id: "16CC312D28562878"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: 4.45d
+		}
+		{
+			dependencies: [
+				"5722CF72DC85B800"
+				"2929AC629AC5E395"
+				"6C1ACD1DBC1D917E"
+				"7F79DDAFA0603249"
+				"58DC4E3D44796D29"
+				"5243942AC35273F6"
+				"24AB3A73B77905BA"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:manectric"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3D949A9170AEEFFE"
+			optional: true
+			rewards: [{
+				id: "48E219C958740A91"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				advancement: "campfiremons:unbound/trainer_92"
+				criterion: ""
+				id: "6BE5442F2F09EA10"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: 5.95d
+		}
+	]
+}

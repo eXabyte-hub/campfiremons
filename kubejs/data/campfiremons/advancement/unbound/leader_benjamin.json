@@ -1,0 +1,38 @@
+{
+    "parent": "campfiremons:unbound/leader_tessy",
+    "display": {
+        "icon": {
+            "id": "cobblemon:pokemon_model",
+            "components": {
+                "cobblemon:pokemon_item": {
+                    "species": "cobblemon:flygon",
+                    "aspects": []
+                }
+            }
+        },
+        "title": {
+            "text": "Unbound Gym 8: Benjamin"
+        },
+        "description": {
+            "text": "Beat Leader Benjamin, gym 8 of 8 in the Unbound league."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "leader_benjamin_05b2"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

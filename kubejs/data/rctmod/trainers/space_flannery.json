@@ -1,10 +1,7 @@
 {
     "name": "Flannery",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_DOUBLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spa": 252,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:charizardite_y",
-            "gimmicks": {
-                "tera": "fire"
-            }
+            "heldItem": "mega_showdown:charizardite_y"
         },
         {
             "species": "lilligant",
@@ -62,9 +56,6 @@
                 "spe": 252
             },
             "heldItem": "wide_lens",
-            "gimmicks": {
-                "tera": "fighting"
-            },
             "aspects": [
                 "hisuian"
             ]
@@ -93,10 +84,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "cinderace",
@@ -122,10 +110,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "flying_gem",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "flying_gem"
         },
         {
             "species": "typhlosion",
@@ -152,10 +137,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "choice_scarf",
-            "gimmicks": {
-                "tera": "fire"
-            }
+            "heldItem": "choice_scarf"
         },
         {
             "species": "incineroar",
@@ -181,10 +163,7 @@
                 "hp": 252,
                 "atk": 252
             },
-            "heldItem": "assault_vest",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "assault_vest"
         }
     ],
     "battleRules": {

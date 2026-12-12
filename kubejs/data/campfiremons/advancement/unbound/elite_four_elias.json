@@ -1,0 +1,38 @@
+{
+    "parent": "campfiremons:unbound/elite_four_arabella",
+    "display": {
+        "icon": {
+            "id": "cobblemon:pokemon_model",
+            "components": {
+                "cobblemon:pokemon_item": {
+                    "species": "cobblemon:blacephalon",
+                    "aspects": []
+                }
+            }
+        },
+        "title": {
+            "text": "Unbound Elite Four Elias"
+        },
+        "description": {
+            "text": "Beat Elite Four Elias in the Unbound league."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "elite_four_elias_05b4"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

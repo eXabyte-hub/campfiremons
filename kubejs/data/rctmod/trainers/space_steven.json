@@ -1,10 +1,7 @@
 {
     "name": "Elite 4 Steven",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_DOUBLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spa": 252,
                 "spe": 252
             },
-            "heldItem": "choice_specs",
-            "gimmicks": {
-                "tera": "steel"
-            }
+            "heldItem": "choice_specs"
         },
         {
             "species": "tornadus",
@@ -61,10 +55,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "dark"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "archaludon",
@@ -90,10 +81,7 @@
                 "spa": 252,
                 "spe": 4
             },
-            "heldItem": "assault_vest",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "assault_vest"
         },
         {
             "species": "magearna",
@@ -119,10 +107,7 @@
                 "spa": 252,
                 "spe": 4
             },
-            "heldItem": "weakness_policy",
-            "gimmicks": {
-                "tera": "psychic"
-            }
+            "heldItem": "weakness_policy"
         },
         {
             "species": "kingambit",
@@ -148,10 +133,7 @@
                 "hp": 252,
                 "spd": 4
             },
-            "heldItem": "black_glasses",
-            "gimmicks": {
-                "tera": "dark"
-            }
+            "heldItem": "black_glasses"
         },
         {
             "species": "metagross",
@@ -177,10 +159,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:metagrossite",
-            "gimmicks": {
-                "tera": "steel"
-            }
+            "heldItem": "mega_showdown:metagrossite"
         }
     ],
     "battleRules": {

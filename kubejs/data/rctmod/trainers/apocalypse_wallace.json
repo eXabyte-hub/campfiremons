@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Wallace",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:blue_orb",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "mega_showdown:blue_orb"
         },
         {
             "species": "barraskewda",
@@ -59,10 +53,7 @@
                 "atk": 252,
                 "spe": 252
             },
-            "heldItem": "choice_band",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "choice_band"
         },
         {
             "species": "kingdra",
@@ -88,10 +79,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "choice_specs",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "choice_specs"
         },
         {
             "species": "swampert",
@@ -118,10 +106,7 @@
                 "spd": 4,
                 "spe": 4
             },
-            "heldItem": "mega_showdown:swampertite",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "mega_showdown:swampertite"
         },
         {
             "species": "ironbundle",
@@ -147,10 +132,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:booster_energy",
-            "gimmicks": {
-                "tera": "ice"
-            }
+            "heldItem": "mega_showdown:booster_energy"
         },
         {
             "species": "manaphy",
@@ -176,10 +158,7 @@
                 "spa": 248,
                 "spd": 16
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "grass"
-            }
+            "heldItem": "leftovers"
         }
     ],
     "battleRules": {

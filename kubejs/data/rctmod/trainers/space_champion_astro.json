@@ -1,11 +1,7 @@
 {
     "name": "Astro-Champion",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true,
-            "teraTarget": "solgaleo"
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -34,9 +30,6 @@
                 "spe": 252
             },
             "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "fighting"
-            },
             "aspects": [
                 "attack-forme"
             ]
@@ -65,10 +58,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "flame_orb",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "flame_orb"
         },
         {
             "species": "palkia",
@@ -94,10 +84,7 @@
                 "spa": 252,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:lustrous_orb",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "mega_showdown:lustrous_orb"
         },
         {
             "species": "arceus",
@@ -123,10 +110,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "mega_showdown:zap_plate",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "mega_showdown:zap_plate"
         },
         {
             "species": "solgaleo",
@@ -152,10 +136,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "weakness_policy",
-            "gimmicks": {
-                "tera": "fighting"
-            }
+            "heldItem": "weakness_policy"
         },
         {
             "species": "rayquaza",
@@ -181,10 +162,7 @@
                 "spa": 4,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "life_orb"
         }
     ],
     "battleRules": {

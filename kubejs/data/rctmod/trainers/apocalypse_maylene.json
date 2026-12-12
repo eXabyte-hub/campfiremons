@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Maylene",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "mega_showdown:booster_energy",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "mega_showdown:booster_energy"
         },
         {
             "species": "electivire",
@@ -61,10 +55,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "choice_scarf",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "choice_scarf"
         },
         {
             "species": "blaziken",
@@ -90,10 +81,7 @@
                 "spa": 4,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "annihilape",
@@ -119,10 +107,7 @@
                 "atk": 252,
                 "spd": 8
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "leftovers"
         },
         {
             "species": "urshifu",
@@ -148,10 +133,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "black_glasses",
-            "gimmicks": {
-                "tera": "dark"
-            }
+            "heldItem": "black_glasses"
         },
         {
             "species": "lucario",
@@ -177,10 +159,7 @@
                 "spa": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:lucarionite",
-            "gimmicks": {
-                "tera": "fighting"
-            }
+            "heldItem": "mega_showdown:lucarionite"
         }
     ],
     "battleRules": {

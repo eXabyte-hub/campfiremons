@@ -1,0 +1,38 @@
+{
+    "parent": "campfiremons:unbound/leader_big_mo",
+    "display": {
+        "icon": {
+            "id": "cobblemon:pokemon_model",
+            "components": {
+                "cobblemon:pokemon_item": {
+                    "species": "cobblemon:gyarados",
+                    "aspects": []
+                }
+            }
+        },
+        "title": {
+            "text": "Unbound Gym 7: Tessy"
+        },
+        "description": {
+            "text": "Beat Leader Tessy, gym 7 of 8 in the Unbound league."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "leader_tessy_05b1"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

@@ -20,7 +20,7 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 The files the data pack also carries that aren't here, and why, are listed in tools/import_astro_trainers.py, which
 writes these. Everything else is as the packs ship it, apart from the fixes below.
 
-Changed in these copies: every fight's spawn file and both series require the Radical Red series completed ("requiredSeries": [["radicalred"]]); every fight allows 2 bag items per side, as Radical Red's gyms do ("battleRules": {"maxItemUses": 2}); and in these teams, forms, held items and moves the data pack gives in a form RCT or Cobblemon don't read, and EVs it leaves out (the usual spread for the Pokémon's nature and moves):
+Changed in these copies: every fight's spawn file and both series require the Radical Red series completed ("requiredSeries": [["radicalred"]]); every fight allows 2 bag items per side, as Radical Red's gyms do ("battleRules": {"maxItemUses": 2}); no fight Terastallizes ("canTera" and "teraTarget" taken out of "ai", "tera" out of each Pokémon's "gimmicks"); and in these teams, forms, held items and moves the data pack gives in a form RCT or Cobblemon don't read, and EVs it leaves out (the usual spread for the Pokémon's nature and moves):
 - apocalypse_champion_red: arcanine form hisuian -> aspects hisuian; latios item mega_showdown:souldew -> mega_showdown:soul_dew
 - apocalypse_drake: goodra aspect hisuian -> aspects hisuian
 - apocalypse_greta: ragingbolt item booster_energy -> mega_showdown:booster_energy

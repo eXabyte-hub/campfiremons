@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Grimsley",
     "ai": {
-        "type": "rct",
-        "data": {
-            "canTera": true
-        }
+        "type": "rct"
     },
     "battleFormat": "GEN_9_DOUBLES",
     "team": [
@@ -32,10 +29,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "light_clay",
-            "gimmicks": {
-                "tera": "fairy"
-            }
+            "heldItem": "light_clay"
         },
         {
             "species": "krookodile",
@@ -61,10 +55,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "weakness_policy",
-            "gimmicks": {
-                "tera": "ground"
-            }
+            "heldItem": "weakness_policy"
         },
         {
             "species": "zoroark",
@@ -90,10 +81,7 @@
                 "spa": 252,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "fire"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "luxray",
@@ -119,10 +107,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "flame_orb",
-            "gimmicks": {
-                "tera": "normal"
-            }
+            "heldItem": "flame_orb"
         },
         {
             "species": "weavile",
@@ -148,10 +133,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "ice"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "gyarados",
@@ -177,10 +159,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:gyaradosite",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "mega_showdown:gyaradosite"
         }
     ],
     "battleRules": {

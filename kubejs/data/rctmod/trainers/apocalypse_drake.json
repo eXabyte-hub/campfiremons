@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Drake",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "spa": 252,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "dragon"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "charizard",
@@ -61,10 +55,7 @@
                 "atk": 252,
                 "spe": 252
             },
-            "heldItem": "sitrus_berry",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "sitrus_berry"
         },
         {
             "species": "goodra",
@@ -91,9 +82,6 @@
                 "spa": 252
             },
             "heldItem": "assault_vest",
-            "gimmicks": {
-                "tera": "water"
-            },
             "aspects": [
                 "hisuian"
             ]
@@ -122,10 +110,7 @@
                 "spa": 252,
                 "spd": 4
             },
-            "heldItem": "leftovers",
-            "gimmicks": {
-                "tera": "water"
-            }
+            "heldItem": "leftovers"
         },
         {
             "species": "zygarde",
@@ -151,10 +136,7 @@
                 "atk": 148,
                 "spa": 88
             },
-            "heldItem": "yache_berry",
-            "gimmicks": {
-                "tera": "dragon"
-            }
+            "heldItem": "yache_berry"
         },
         {
             "species": "latios",
@@ -180,10 +162,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "mega_showdown:latiosite",
-            "gimmicks": {
-                "tera": "dragon"
-            }
+            "heldItem": "mega_showdown:latiosite"
         }
     ],
     "battleRules": {

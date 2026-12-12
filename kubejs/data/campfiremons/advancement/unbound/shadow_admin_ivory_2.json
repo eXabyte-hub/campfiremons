@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "shadow_admin_ivory_2_05bc"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

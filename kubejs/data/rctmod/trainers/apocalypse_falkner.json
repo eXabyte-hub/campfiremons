@@ -29,10 +29,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "silk_scarf",
-            "gimmicks": {
-                "tera": "normal"
-            }
+            "heldItem": "silk_scarf"
         },
         {
             "species": "wattrel",
@@ -58,10 +55,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "magnet",
-            "gimmicks": {
-                "tera": "electric"
-            }
+            "heldItem": "magnet"
         },
         {
             "species": "delibird",
@@ -87,10 +81,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "wide_lens",
-            "gimmicks": {
-                "tera": "ice"
-            }
+            "heldItem": "wide_lens"
         },
         {
             "species": "cramorant",
@@ -116,10 +107,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "sitrus_berry",
-            "gimmicks": {
-                "tera": "flying"
-            }
+            "heldItem": "sitrus_berry"
         }
     ],
     "battleRules": {

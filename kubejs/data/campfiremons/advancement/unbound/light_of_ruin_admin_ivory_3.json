@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "light_of_ruin_admin_ivory_3_05c3"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

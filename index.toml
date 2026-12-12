@@ -629,12 +629,16 @@ file = "config/ftbquests/quests/chapters/ultra_beasts.snbt"
 hash = "167fca381dda6eea548f295b604de0e9c876db88501867bf0647d073049442fa"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/unbound.snbt"
+hash = "3270cd5ad4cd83e84738fad97494754e6fcabcff84f09af7fb3b7360b76c85e6"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "520c41cea36c45c2c1eb854ed8d3b1c17a4c48fef620942245a88150890b0ec5"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "618daac49ae6bce4a0a36ec14bba681e5af0cc02e364d0beffcf62427b4f4b00"
+hash = "811e0c8ace20fc62ad3db875473ac15c07bfe543d4b3a3feb0baf4db93f337b6"
 
 [[files]]
 file = "config/magnumtorch-server.toml"
@@ -1250,6 +1254,14 @@ file = "kubejs/assets/campfiremons/textures/quests/ultra_beasts.png"
 hash = "d19275436f1fe0c12eec8bfeb6c91da3bfb243bc076bc9c45975bf7285e68bc2"
 
 [[files]]
+file = "kubejs/assets/campfiremons/textures/quests/unbound.png"
+hash = "0353b7dc4dba789ccbe7922e8f3e69c336cabf35915dc1c4950b60ac44af6e98"
+
+[[files]]
+file = "kubejs/assets/campfiremons/textures/quests/unbound_postgame.png"
+hash = "b0d360518cbe3bf31e29175dac863170946b0991b5c6455abbf356c040a2333c"
+
+[[files]]
 file = "kubejs/assets/campfiremons/textures/quests/wormhole.png"
 hash = "02b64ea134397513937fac3e11e5d9c47d78f03f6586b29b7cadc0504f54db12"
 
@@ -1844,6 +1856,198 @@ hash = "d392e26fb1858decd87c05d34200a5d0568e4a680412b2e8a5dde568d1484d31"
 [[files]]
 file = "kubejs/data/campfiremons/advancement/stage/root.json"
 hash = "2c19a47656b2d228974b735df5debf191d512af00b360d1b0e932598eb134446"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/battleground_alice.json"
+hash = "64b00efc0c750ad806d51e1abae342ac73e3d0194f203772a5da204ae09a130b"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/battleground_benjamin.json"
+hash = "f565b0a37c2856c3ab14cc2bab7991180dcd471387f908a229fff3c1351b8667"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/battleground_big_mo.json"
+hash = "c5bf8812bdd2e0ce0203a6a39f5cb6a46ad3bed12389e76781e6de9783994f59"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/battleground_mel.json"
+hash = "9e4f0cebc492bb0709ea7d1e329c7fb3f21595ad8e3b122a4f7da22962a9c788"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/battleground_mirskle.json"
+hash = "7165521f9829b528acaea55ba8f124e4ae0646242594bfa004e8702ea71bd4ae"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/battleground_tessy.json"
+hash = "3409b0901115bb0ce8b11bcbca3fe8475c012c290949fc3a61349b8f2835619d"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/battleground_vega.json"
+hash = "a475cf073cb071e9fbd76054ba90579036fd1cf2c5ff8dfbfc197bf78a320ec2"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/boss_zeph_1.json"
+hash = "4c7c5dc7a8b29b9b4a5e5d3136009a3fe70fc55c1a3897d095ce8cba7f5c6231"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/boss_zeph_2.json"
+hash = "60bcc0724a2ecde5c949dd34a5057fe7b1fe05f81e07eb08a55a2ea6e46e6b67"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/champion_jax.json"
+hash = "692086671c611debd8a9adff0d93f65e3dbed1a1863b3ad63937fac1c7c1d235"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/elite_four_arabella.json"
+hash = "c6eb195aa8947ab39f4086b2b19cd36406f9e1fb75bd6cda206f5be1accee7bc"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/elite_four_elias.json"
+hash = "02fb681717d030d710823c7431616631a44173e38604d10528447ae71b74acdd"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/elite_four_moleman.json"
+hash = "fcb0ac027e709900fcf0c803d042a74c742ed89c97ab73348984deeeb4503339"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/elite_four_penny.json"
+hash = "1058a551bf86fae8e9c6f0c15b899f490c8b06feb85cb239039ce2e05a3a3787"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_alice.json"
+hash = "7f365d4313fb83f5fda43f9905c1e84362f2d56861e0b6b7d943eecc1fae2b3c"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_benjamin.json"
+hash = "3ac4ebd7cff7b7c47809e35fdaac75556061760f33351cdcbe029b2eb22c1b34"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_big_mo.json"
+hash = "ba4fac941ddb9fe78a62f7d7cd6ac6fde54d4db853c02911ab790badc7bb7479"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_galavan.json"
+hash = "eaad44f66319632a0120c61948900edab97dda2d505f0cdc0142177863fcbc4f"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_mel.json"
+hash = "e17ddd9e7da4e6a8217b676e21fff602bb1232cabee3d56c569558c14152b3e3"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_mirskle.json"
+hash = "4795a38a69e437fa870abe287e8ffc8585e4696de47103b6259fee11e3b19d90"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_tessy.json"
+hash = "25751f4a6e223a4dd5f07c26cb4c8df728ac90eb587af9e40a75c918a1bec625"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/leader_vega.json"
+hash = "0d6788115b182620b9d4e232b1904935e02614efa950dd0f91815801f1d80326"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/light_of_ruin_admin_ivory_3.json"
+hash = "f4e74370d2845a7586a0371069a9b540cd210ed2dc7c26be5ae38cb3a9c9d96e"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/light_of_ruin_aklove_1.json"
+hash = "261c947f7f2ca13d467b9849551cad0077a941c03dcb212aa020cad01a439dab"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/light_of_ruin_aklove_2.json"
+hash = "a8ad3e2327f80d68c2b87d46681e276fe3c99de2191be22f908f11ce54e501a4"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/light_of_ruin_aklove_3.json"
+hash = "666e8b491e8a2c4d7aeac20eeeb3176c2af4a9809bc40220c8bb7448b9f1e5b1"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/light_of_ruin_vega.json"
+hash = "5c7b29067fe40a95f5bc853f9658c7e366c34e79b757d3a6fc9876a556a4715c"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/rival_1.json"
+hash = "12dfaeae43884ede88a1d1d1fc0287345cbe5c804bbff0009f22e9a22a5f2cd6"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/rival_2.json"
+hash = "1d8d89f72712c26098a06c871a3ff52fc44a0069b2978446d13011950f150059"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/rival_3.json"
+hash = "b842d96fef2560abe967a746d4e65548ec09dbae82ea5639a106b3bda7125eb7"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/rival_4.json"
+hash = "1d5a14e3bd502e11f6720f1857a60e482b7bda24ac1a2a09a0d81b34a7e40a62"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/rival_5.json"
+hash = "62abd6b700d13e4dc6bc57335c5182df50b45d87e2f550db1a5b090f90f82ff4"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/shadow_admin_ivory_1.json"
+hash = "7a71cb8810188e46eb8c62ddf4cceb27a869304cc1d3180436526a8f30feab28"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/shadow_admin_ivory_2.json"
+hash = "365ba369dc16137c6d532ecf4510ba31587411c915e686421f88538c607b085f"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/shadow_admin_ivory_grunt.json"
+hash = "90cf8b5b53bb8caf530bfd51e9938181bfcac254d85863d9e3baacb55a8f116b"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/shadow_admin_marlon_1.json"
+hash = "0af499871ac3a92a0ea08948b92c017f7c5fbeb24805630776d40883d02ac4cf"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/shadow_admin_marlon_2.json"
+hash = "8b7e3fe9a82fbaf466a509ddbea72f4e2ba0abb8bfec08ae2f874e9c0ba3620b"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/shadow_admin_marlon_3.json"
+hash = "61eb8f383bcbe3c4e4aadcd8913ac482628243b0676cff5d3ce87b891010e0bf"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/shadow_admin_marlon_grunt.json"
+hash = "779115563a13961c68a807bbb03db32606327e03bc12c7c42c5e6f077490ea63"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/sucessor_maxima.json"
+hash = "77783aabac64b16b22f090de2df1cb47651b96beaa3a2c4d0e5dd9d7a2723e44"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/title_defense_jax.json"
+hash = "0851fb7a88ce181c297efc7fe073ba2b5d746362feeb1e8c97bc5263b7d85216"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/title_defense_marlon.json"
+hash = "b67bc533b911bad0a92d6bad026355029d3843f232e172baf50b95a3434ca7eb"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/title_defense_milo.json"
+hash = "a31b2e1273ef305bbbeacfd02bbb9f313ec9a61f879df581c69a639f418bc47c"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/title_defense_rival.json"
+hash = "4d6c62eef3754879b749053c2adc6febedd9771e694e52e7ed99c1f6a03806a7"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/title_defense_solenk.json"
+hash = "7bf6efc904776d796d12cf546310c6b69effb7a10039e8a093e04543627d1892"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/title_defense_zeph.json"
+hash = "502c4fdf2a707961f0bfc112afbb4302af752c13c3b9a4e183b03a5d0793ad62"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/trainer_77.json"
+hash = "ace8487ecc104c57d2f61dd35fb6035f4446ebe8a7a83e575108705b3c54038e"
+
+[[files]]
+file = "kubejs/data/campfiremons/advancement/unbound/trainer_92.json"
+hash = "a2fe9d61f33cb382bcb5017ba61dd9925cfbb9e4eb1013d06cde471d38a70e04"
 
 [[files]]
 file = "kubejs/data/campfiremons/curios/slots/back.json"
@@ -4863,11 +5067,15 @@ hash = "9f19258f56f81fd34466cb19d82c0f3ff59eeed2661876da91bfd1e6f7ec9172"
 
 [[files]]
 file = "kubejs/data/rctmod/license-astro-mons.txt"
-hash = "a3465c3c11105150f58eb433ae8f977c18c3fed0d1e979cad1366f7880dceb76"
+hash = "58347f5d14ae1825411d6bf3e329a7a9cdf9c3f4a5e75f2c7a35f60fb5497065"
+
+[[files]]
+file = "kubejs/data/rctmod/license-unbound.txt"
+hash = "82672eed279f83ce4c87890ebd46fc94b4c5ffa13ea6246009ff2390b0f2782e"
 
 [[files]]
 file = "kubejs/data/rctmod/license.txt"
-hash = "b02831f15e935fcdb1646a5db5c51a3b1d90ce8b33eaf9d7c50b94f0fb12f49a"
+hash = "5ce77cd082d31f4903bcd0a63d4d885ee2d5814d148671832fe3b9fff87942e5"
 
 [[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_champion_red.json"
@@ -4926,6 +5134,34 @@ file = "kubejs/data/rctmod/mobs/trainers/single/apocalypse_wattson.json"
 hash = "cbb32d9300d9a61f7e08ddc0908710d63de90adce242433009a13d028da11994"
 
 [[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/battleground_alice_05f4.json"
+hash = "f9ed6f63724009bc648c31472f33027c050d5b6f165ad0b9d5b4dc9fa306a07d"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/battleground_benjamin_05f9.json"
+hash = "f9ed6f63724009bc648c31472f33027c050d5b6f165ad0b9d5b4dc9fa306a07d"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/battleground_big_mo_05f7.json"
+hash = "f9ed6f63724009bc648c31472f33027c050d5b6f165ad0b9d5b4dc9fa306a07d"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/battleground_mel_05f5.json"
+hash = "f9ed6f63724009bc648c31472f33027c050d5b6f165ad0b9d5b4dc9fa306a07d"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/battleground_mirskle_05f2.json"
+hash = "f9ed6f63724009bc648c31472f33027c050d5b6f165ad0b9d5b4dc9fa306a07d"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/battleground_tessy_05f8.json"
+hash = "f9ed6f63724009bc648c31472f33027c050d5b6f165ad0b9d5b4dc9fa306a07d"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/battleground_vega_05f3.json"
+hash = "f9ed6f63724009bc648c31472f33027c050d5b6f165ad0b9d5b4dc9fa306a07d"
+
+[[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/boss_giovanni_0045.json"
 hash = "077cc7630244b7eacdbbf29786d2d908fd94a88a318d96f3ec9561b72dbb519c"
 
@@ -4936,6 +5172,146 @@ hash = "303fcade940eb10a1afee90d040aabfae63907a5e6f674dfee45910d57015360"
 [[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/boss_giovanni_015d.json"
 hash = "8a194f4d438eb220f355624ccaee65caced2ddd06f9f550c566bae101648552b"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/boss_zeph_1_05bb.json"
+hash = "9583bfb8568dd4719e38db7cae9fb227e76054ad57197c1026ec8c9da8ac4182"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/boss_zeph_2_05bf.json"
+hash = "b88f3bf0f6e9fde542a937303e207a97e7e09303f0588c49a1a5f76529ecfaba"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/champion_jax_05b7.json"
+hash = "af32d98f764981da2677c633bd15b5289b09e269223baea1c1ab845024b27fe7"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/elite_four_arabella_05b5.json"
+hash = "ad667e313553faf86a53b1f501dfef761a0e9742565d7d2f76d4634cba14e396"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/elite_four_elias_05b4.json"
+hash = "2b908d4388fc9b12030716aa53b80e31788e53869cd471582025d8a49c7965c6"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/elite_four_moleman_05b3.json"
+hash = "8d59b158e2cba941deefa50cf2c68038b0caa87a950b0ab2b9f133d770268989"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/elite_four_penny_05b6.json"
+hash = "46c7dd22ea373df51edb59577a80444d56e369d60e3d1f63eca7f3b2e2a5b5e8"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_alice_05ac.json"
+hash = "c00237890bfb0824c840a5fb3e568996abe638f8f6a790d5d4af9f24967435db"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_benjamin_05b2.json"
+hash = "90352d883b69a150455134ebd1f95888b79438cce873c906c6e0f58152360bef"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_big_mo_05b0.json"
+hash = "86b1c164804f55cd4da81b1e9ca89da7968595d8e73c9e0372e2f272e1b05713"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_galavan_05af.json"
+hash = "a56743f0249d0b03e9368d0289cce155f6470b9ee6f63f1250c439805c12fef1"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_mel_05ad.json"
+hash = "ee30a7567a792e3ca46e973119dd6ba5ec070b38ceb013b436ea3a09d4151cc8"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_mirskle_05aa.json"
+hash = "141a172058a8ad5c9db9b3860d27d864a114d9f3d2a67dfe046bad17285ed0c2"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_tessy_05b1.json"
+hash = "b05dd2e94687f1fae23a839d522dd15efcb7537025703d0a50459f0c7d28eb36"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/leader_vega_05ab.json"
+hash = "dce6da018f483af0b5579069507392855313d81ada7b9b13e171d6034e0d6791"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/light_of_ruin_admin_ivory_3_05c3.json"
+hash = "92a2ca2ba4943f36f0f037f985d06e812eb595d419a08d1576d98131822d4fd9"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/light_of_ruin_aklove_1_05c2.json"
+hash = "8eeba23cc379d88a70dd31151772ac0824afd01445369efb6340fe5673b12491"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/light_of_ruin_aklove_2_05c4.json"
+hash = "3aef152104b6aed7d848b015f3aab5f43211b551ebc4558a06e3353c8cf2cf62"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/light_of_ruin_aklove_3_05c5.json"
+hash = "72cc158895fbab198f8a27699b74f6b0ea82a1fbe2317841a9544d1f6da2a412"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/light_of_ruin_vega_05c1.json"
+hash = "cf3e44414b0d30437169ecf0604b74f7a852726d62a175c34670e546d2237cf0"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_1_player_chose_beldum_0607.json"
+hash = "f14de17d81cdd5767a7dd6b342ab386b54f040d47b8f403ef54eac8bb283b191"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_1_player_chose_gible_0606.json"
+hash = "f14de17d81cdd5767a7dd6b342ab386b54f040d47b8f403ef54eac8bb283b191"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_1_player_chose_larvitar_0608.json"
+hash = "f14de17d81cdd5767a7dd6b342ab386b54f040d47b8f403ef54eac8bb283b191"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_2_player_chose_beldum_060a.json"
+hash = "120d0e1fb3b43deae357761bcc81ad515b648771aaeba11df971dcff1141b413"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_2_player_chose_gible_0609.json"
+hash = "120d0e1fb3b43deae357761bcc81ad515b648771aaeba11df971dcff1141b413"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_2_player_chose_larvitar_060b.json"
+hash = "120d0e1fb3b43deae357761bcc81ad515b648771aaeba11df971dcff1141b413"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_3_player_chose_beldum_05fb.json"
+hash = "7a1343296a23934bd2f7263d3f0302c6a82bc355f2f5d89678c2a86272a48206"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_3_player_chose_gible_05fa.json"
+hash = "7a1343296a23934bd2f7263d3f0302c6a82bc355f2f5d89678c2a86272a48206"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_3_player_chose_larvitar_05fc.json"
+hash = "7a1343296a23934bd2f7263d3f0302c6a82bc355f2f5d89678c2a86272a48206"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_4_player_chose_beldum_05fe.json"
+hash = "de436782c1b0f7b8a7fa128918feeb2940dff51edc48028e097c8a5352176974"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_4_player_chose_gible_05fd.json"
+hash = "de436782c1b0f7b8a7fa128918feeb2940dff51edc48028e097c8a5352176974"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_4_player_chose_larvitar_05ff.json"
+hash = "de436782c1b0f7b8a7fa128918feeb2940dff51edc48028e097c8a5352176974"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_5_player_chose_beldum_0601.json"
+hash = "480aba9a89c60bc6272898df438b6c380ef6b364750f2eb1d6f1657475197f88"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_5_player_chose_gible_0600.json"
+hash = "480aba9a89c60bc6272898df438b6c380ef6b364750f2eb1d6f1657475197f88"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/rival_5_player_chose_larvitar_0602.json"
+hash = "480aba9a89c60bc6272898df438b6c380ef6b364750f2eb1d6f1657475197f88"
 
 [[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/rival_terry_014c.json"
@@ -4990,6 +5366,42 @@ file = "kubejs/data/rctmod/mobs/trainers/single/rocket_admin_ariana_0044.json"
 hash = "ca25ba49500fe4daabfa81afde9f32245d19ecced1e33bff23e4a3c95f795187"
 
 [[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_admin_ivory_1_05ba.json"
+hash = "8859465f4175f910939ce99572e2e9b6355df396063eccd9b26d36de3799d215"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_admin_ivory_2_05bc.json"
+hash = "065a2d18749a300595c1c256aaecf665607b113e3f247136beed7d380ca64c42"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_admin_ivory_grunt_m00f.json"
+hash = "619dbde5226b26c96645782e515bad2dac544668ce07b82143c41acfaa6908f5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_admin_marlon_1_05b8.json"
+hash = "81fbad2337a20156e3efffa8c83ccc21df836937848a3cfda974708f29ed6c14"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_admin_marlon_2_05be.json"
+hash = "6cb4dc276eb11877df07ac71ac4a3dd9b97e0b104cb2be0d6f04f8ce2cf03dd9"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_admin_marlon_3_05c0.json"
+hash = "bf3a4f9c4397eb7a3447a24f6a3d72b9f0d6ab843f4591094fdc670f88710c3d"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_admin_marlon_grunt_m00e.json"
+hash = "207546f8d2e49e11e8487fc0e680ed2aef2850ba046d45067c55784bfa99309e"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_grunt_w_ivory_2_05bd.json"
+hash = "ed262829ec9fc9914601289ebef0e7e5a939ca9a61816f44321e213a7297f79a"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/shadow_grunt_w_marlon_1_05b9.json"
+hash = "ed262829ec9fc9914601289ebef0e7e5a939ca9a61816f44321e213a7297f79a"
+
+[[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/space_brock.json"
 hash = "a70acfd2658c279594b927ec65e1dbeb04489e64e6e1e30250a5fbe896e6704c"
 
@@ -5042,6 +5454,50 @@ file = "kubejs/data/rctmod/mobs/trainers/single/space_winona.json"
 hash = "e712065b31f09000b4bec08f1affe457a644c46980df64ccf0bc4cbe56db0ad3"
 
 [[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/sucessor_maxima_05ae.json"
+hash = "cc9b85c91801cac188f1714b94040358ad72e8c189b644e93d28cf1ae2f65b74"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_jax_05ee.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_marlon_05eb.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_milo_05ed.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_rival_player_chose_beldum_05f0.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_rival_player_chose_gible_05ef.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_rival_player_chose_larvitar_05f1.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_solenk_05ec.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/title_defense_zeph_05ea.json"
+hash = "34b035a8e85e0b0ea4dc7c003234bae9b88e4cce02d2447451d2cefd94655ec5"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/trainer_77_05f6.json"
+hash = "7da3ab453b489adac662ab17caf7a90ccf0d4bfb05c6569e2567a731fe8505c2"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/trainer_92_0605.json"
+hash = "7da3ab453b489adac662ab17caf7a90ccf0d4bfb05c6569e2567a731fe8505c2"
+
+[[files]]
 file = "kubejs/data/rctmod/mobs/trainers/single/trainer_brendan_001a.json"
 hash = "214d9d21c13dbc79b59a32ebad69a9ef968fe705e731cbb6bad24b20adcd2029"
 
@@ -5066,116 +5522,368 @@ file = "kubejs/data/rctmod/series/space.json"
 hash = "e6badd4c06f814cea730e0e5fba33a3f014ad8ad82a8c382b41ebeebf79aab5f"
 
 [[files]]
+file = "kubejs/data/rctmod/series/unbound.json"
+hash = "57a9073fa64dcff580ed73d7ac1cb054da5affecf7077200d6c19878c275ff37"
+
+[[files]]
 file = "kubejs/data/rctmod/trainer_types/space.json"
 hash = "9e2ac652931490fece5a963f2ba5e3d5c2426a96fcf7223456a4814f9f80d35e"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_champion_red.json"
-hash = "c28dd9b3df587756177c7070b0461eee49e8f254f1fc84697305e1a0b3914800"
+hash = "df9247f7426179b620e914d8d96eb2210b1b4c48bb4d11c71a4562a68c84075e"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_drake.json"
-hash = "1d8312dd07e3d34277a6fad93557ae5bdbb173d34342342db42084ba7cee0822"
+hash = "eed6eaad611411b11a05dbfdde10f4003aa60f4c3bb5c0d1f3795511d24172b2"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_falkner.json"
-hash = "ad75e1b5bc2178f20139524fc4cbde115b78f808ff28d77d90a9a54b517c1791"
+hash = "d465634d3e0150cdba6fd06af3c87fb7a2279d0dc72d6f961ea734204ede2c4c"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_glacia.json"
-hash = "2a9e5c1d0f67c9e8d78f8820c20943f75e82865a9f08dff12429087a43b3b7c1"
+hash = "1ee48146c66d37a2f45fe610623a2ff8d12cbf54cce1a6d6c9f57d5563742733"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_greta.json"
-hash = "73556e45ccfa2042ad2810f83f52ef80a2b20fea9af289550e3fb00975289ae5"
+hash = "1b98a7829ff25a04f533e53d468f1e66ee20fb6cda2b86f1f318cd4003074973"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_grimsley.json"
-hash = "b59f1c05e070302ae1c7364603d00c70eb53ef58a273bee35eae6b847ca6e241"
+hash = "1a169e9ea6d76490cdd17b8099b0e842aa3efddc4d330dc8082d0d9fe5264118"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_maylene.json"
-hash = "2cd6a4d7d0069113271bdb0817e31cabb574bae02c896f58e328b4eda1cf5fb0"
+hash = "babc8a7159e809d2985ef4a8c9e53b86928a80f226fb56c8acdc82c59abd43bd"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_milo.json"
-hash = "4d0eb1cc395e1661693f472ac213b132d135fed72d8145046effc0080e57d7c0"
+hash = "5662893da1e4061876385a7febdb2a437bd320be73026061c400f004743f5984"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_morty.json"
-hash = "616a84f0bda440170559af204fa866286e64ce8a7bb5796ae135ba35db48b126"
+hash = "ce76e708acbb8411658a96fbc2af16474948da2d03ccc2c5fe7dbcde881603f4"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_sabrina.json"
-hash = "f00dcd0cc1809d77abca67de1167575c88a10e1c51d4d19a01057d7fc01efb07"
+hash = "bbd07a04df615679a703d3d81ede778f9e15116d23d4159ca6541c5ed35e0ccf"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_valerie.json"
-hash = "42ad8564d96547bee71f9063788de32e1f031ece4372a1fedfeb011bc875bc39"
+hash = "b539b4a654477c879bd7e364dfa484db249f5d2e59d8d26e136aa346f4a28ad4"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_viola.json"
-hash = "0fabc3dbc3eaf8a65d83bfa473f116986fcac374824acc06cae1c9b73dd4e8a1"
+hash = "76d0a98790ce638d2774d7cd5fa8b4214af52ef2c775b9f5b6e5259abef3ab21"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_wallace.json"
-hash = "ee7ace2541ee31ab42bda421b41c8c602622b0c673f8986cfbc60c01ac6dfe1f"
+hash = "721ae02d477fa5e731a2862de7724d44686ecf197f46e71c9b63b9ce9bc8882d"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/apocalypse_wattson.json"
-hash = "351bef1810cbe2b7c953f0a04e97dd69c112519250c9e4ecca0242216f00826f"
+hash = "f732cffe2777d8b3ed5e2bca1f8cf5071ea472c2c6cda46a1bad752acfe1c09d"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/battleground_alice_05f4.json"
+hash = "d9b60054c28c6557d68e90862afd1742408674e013d92ba62e6aa4025b12e792"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/battleground_benjamin_05f9.json"
+hash = "9ecdf9fddddc3e83395bd1b72cc9e42ff4ed317ea023ac4e60da80df1d0dcdea"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/battleground_big_mo_05f7.json"
+hash = "4dd0e31759380661e09c134b510e93dbae3322d0782d9fa39556b6ba4194fe87"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/battleground_mel_05f5.json"
+hash = "b27461fb5074f23ddf0dbf5193bc4c5ed4cbfe6b64373d60d3c9e9a702c29d2a"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/battleground_mirskle_05f2.json"
+hash = "50ddada0364cd32698dd12baaea4e04ee7f1ce2864806f8267c6822a4659e599"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/battleground_tessy_05f8.json"
+hash = "003ce9eae981db7213b427b22f4a13fa0cd0245c20ecde563890e6910cbe2178"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/battleground_vega_05f3.json"
+hash = "068b6a24298cdc9895e5a3aa7ce0a811863546c21982356130508d33f588e958"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/boss_zeph_1_05bb.json"
+hash = "ac5e1632cb32f8d3aafff8f6e27250f837e056715864daa116918c68eba44f32"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/boss_zeph_2_05bf.json"
+hash = "f21a049eb625ea1dbc8115103a9612f28721a6b0e55f2e46782481acdd0fadd3"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/champion_jax_05b7.json"
+hash = "f00e72b7b84c62335a27ebe6c9f1b0943f288e0d590038e80cf8210d9d305358"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/elite_four_arabella_05b5.json"
+hash = "120a221f12c788142802e3d815cd4ad09f04e7cfe055892411d9505bd51cc631"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/elite_four_elias_05b4.json"
+hash = "467ecaec0cdb49ba7c2a2e460ff0f30e643e5e0946f19636a529c3e86a712cba"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/elite_four_moleman_05b3.json"
+hash = "8ad7eb44fae2bcebcdda19397b465f476da28ab87d4d516ad2caa24056757b6d"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/elite_four_penny_05b6.json"
+hash = "3780e344ad376e93d4853ae913dbdb179b65c8018f6bdb66a33b700cd4f84b43"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_alice_05ac.json"
+hash = "cf14b9624bd8c732ef2eed17d10157f47c0b9d21b2ad845a6fdf248a55aaffb5"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_benjamin_05b2.json"
+hash = "b004c876fdb7bc82c9402eef396588759fe83ce8ec42181dfd86d2b07d2aa16e"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_big_mo_05b0.json"
+hash = "52f291ff120bb9abae4c0e5c4df5e8cf5ee4d5d77d255ea4f2dc34c5b09b22cc"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_galavan_05af.json"
+hash = "9539d3bc04aee217539cb31ad41e5475c54d6e116fceb58f0aff26faace23d29"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_mel_05ad.json"
+hash = "b7169d2b80a7f897b9219f925e5a982797167d6554397533bd879089fdc9a208"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_mirskle_05aa.json"
+hash = "8af59d32f8e54c8b990654cf92561fbbe61917ef943bed3070be0fdd42e19011"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_tessy_05b1.json"
+hash = "660863c0e2cdb7634d77ab733c7f57a5db13505faa96cc7cf257a909d7a6e334"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/leader_vega_05ab.json"
+hash = "5530a4f60e383c95da37084316781c8d4b89ef35fb20a0bc84c39b9a74854cab"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/light_of_ruin_admin_ivory_3_05c3.json"
+hash = "d53347c16c2f93cad5b892247d49b6889316e35cc46bfdb189745fe86f13fe3b"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/light_of_ruin_aklove_1_05c2.json"
+hash = "e0272d509f7bb693d402eed9e79528466b1b9bfa2e93525e3aa68c5847e2e970"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/light_of_ruin_aklove_2_05c4.json"
+hash = "0e2135cd3e640573caf1283c957796a2c83e7510636d3b0c7bde10d1069b9c2c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/light_of_ruin_aklove_3_05c5.json"
+hash = "eddf66892a39253c4deeaea6e6425620916e7e9e8b31c9954e35314506cd120f"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/light_of_ruin_vega_05c1.json"
+hash = "9375b3412872427da5fae27a14b13e5c78118dd44ddc4fc03d2cfc30147407d3"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_1_player_chose_beldum_0607.json"
+hash = "db10c1d46676adba55d6cda048cb839ce15e65488343192d0f8bbf6c644e6866"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_1_player_chose_gible_0606.json"
+hash = "3d8ffa1e60f1367635616c02b5f11e241c4b3bb08057c84cf796f40227f0b504"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_1_player_chose_larvitar_0608.json"
+hash = "d48b2cf5e3c0814e4e8ab6c8369daae5d77080c795cc65032f8bb6a4a1501b51"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_2_player_chose_beldum_060a.json"
+hash = "af62b3de8ef8a3a42351f1ffe1df6e0cf017578cb5eed06c7308be4e622fa282"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_2_player_chose_gible_0609.json"
+hash = "c2775a16591e4cc6355658f912fde2bdd7e9dcf8d31fdd9a2fa086e88dabdd79"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_2_player_chose_larvitar_060b.json"
+hash = "dc04485cf5fd753140bfbb330da0f77016c52e73aa0f7857f7b502f017462f73"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_3_player_chose_beldum_05fb.json"
+hash = "304202519b6190cbc62a40755352db402c9b5bf218411f505fea8260d7b84c18"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_3_player_chose_gible_05fa.json"
+hash = "106e381bd1a405d491966a9f3d69ee277583e54e6f18f818e205884cf3d6477c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_3_player_chose_larvitar_05fc.json"
+hash = "d200e6956e4c3ae143dca19644118f944055ac1147aab8247a752a5b4d60c910"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_4_player_chose_beldum_05fe.json"
+hash = "bc708a78a80b2aec5355152f6378c908de569f900798cdebf0a12dcac4eea7b9"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_4_player_chose_gible_05fd.json"
+hash = "0ba6d5785b8cb4689e010f9ac8538b8b899e288e7400e176b1e14a97ec198073"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_4_player_chose_larvitar_05ff.json"
+hash = "6b1870920e1f7e43b51c41636fdd3bfd69fe4c4148ed89da2a206005ac171f13"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_5_player_chose_beldum_0601.json"
+hash = "1d691924177da23f8d4ac1206343eb2b68aea30e1a0e2f79ed3a4fffb6d4e8d1"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_5_player_chose_gible_0600.json"
+hash = "c8ade517f16b962bfbdacb038c02b4af800385f2136d2e1291652be32a8306de"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/rival_5_player_chose_larvitar_0602.json"
+hash = "7a4a88402bc5627b4c04d72105786612d3f19dfc468e8cbd394580fa29b02108"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_admin_ivory_1_05ba.json"
+hash = "5f18432cb2c39cc6ff9d3320b50a84f4712d484e4121fc539f8b135c37f7fb87"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_admin_ivory_2_05bc.json"
+hash = "53e5ad1396a0a4a82b3ccb823813d4aae9aa6d051b7aff7ccfc34e7457e87ca4"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_admin_ivory_grunt_m00f.json"
+hash = "06e699a8991d730363acaafceb7647675d0bc1ba125683452cc547903f57f8ab"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_admin_marlon_1_05b8.json"
+hash = "a028c90f66ff3f9c2e0da55d6048139752ef507bf29c81ace55d5eda0672cf50"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_admin_marlon_2_05be.json"
+hash = "d979fa6e37857317f16bc71975d5f3abe95085318dfb8d08bcf9d3ce6c579d6c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_admin_marlon_3_05c0.json"
+hash = "c85c88d57e2ae35227841f5fb091526e3884190d754b3297bded8b7d2539b7b9"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_admin_marlon_grunt_m00e.json"
+hash = "28081bc329e192dec340d8bd9a3474e519d664b4c7b6ce1ca39dd3da4f9f7efa"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_grunt_w_ivory_2_05bd.json"
+hash = "f403939b0d6c08ca3a0b2acb62ee4d88f809c8b2663a883cf4bbbb368de1e6ad"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/shadow_grunt_w_marlon_1_05b9.json"
+hash = "0f2a0cb21bb044efc43643be8ddb688c5b95514ea7a28afcc1adba0d7615ed1b"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_brock.json"
-hash = "7e58a846bac558b600307ab671930f8e16e47f077b8dcfb80698e3f5873ff605"
+hash = "486b1374fbd86220104e8d75f2b10b36a43b77c30797f3addcd795e7c3d9485d"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_bugsy.json"
-hash = "fa6ab529a5e4715fcb0c36b0e0af2b62e21bed1543c6b33040424608e2c02b93"
+hash = "f42c3fa9824b16c4788b1f81dbe25272fa423267d08a9aae8344fafa632b78eb"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_champion_astro.json"
-hash = "347bab92a640d02dd51a98ce392b84ac6acb844f1c0fed9f45674ed6efc7cb76"
+hash = "a68e10029b26660373662c3850271bb76f03d262650bedb233aabda07f678baf"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_cheren.json"
-hash = "65c47dcfc18daf479a510bc8c74e94d3642bf4f120cd48f1fc408465a4762928"
+hash = "d1ac9a8c62225faf1cd81aacf4be0c06f3f04fd1fa38a23df58da98fa1c3f74b"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_erika.json"
-hash = "36b6a559f09aa9e473943a410aa461c948489ef7807e1ccc26987356892d6c60"
+hash = "b276f2a6ff6011685a5f47578c8a585e1f06e6017138060bd8e9a6d3be2a086d"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_flannery.json"
-hash = "fd674b6d54d178f417dbe966200dd57e36d437d0faa4d8b66495a6a387085195"
+hash = "67ebf5f1840beec4eea9f03ba2102e15d9075910e71d8c16ee8af923202f17bc"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_giovanni.json"
-hash = "f9b8b44cf94e6ba1fb72a4338a7b5ef6d1c15ce71ac9d07084fd91092c0af660"
+hash = "9ec5f7262b91961789a6055198244524d48bffe41a0a6b50e2c7c95c221a6ff5"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_janine.json"
-hash = "742bd09d5ab4b17f77722e7bca398de74ffd4eab3683f09ee950d026575f3fd9"
+hash = "b2f0a654d60365ee262e695cac6eee929961df69c81106e242ba7cac328f2d2d"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_misty.json"
-hash = "bd35621d07c08678443b4c21c2baec0e5469096913b9f1076143991820075153"
+hash = "0d0a82f9e7ebce5129f1f51f01143ae857e79d718eb7c4d348cd99cee83eb80b"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_olympia.json"
-hash = "8a0674638cfb5c9e211de19a335b15c2e6d7c2e47370f85d49a06bb340137836"
+hash = "1e5721ff042915fe818a14c3fab666a61365c17f0362fc642be8c9f44f4cd6e9"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_pheobe.json"
-hash = "9e8c06e4dd10a8796d33574f9a5ae919f235e1b2b207184375c623cdb1b56b12"
+hash = "fb2f93662d71a9eab3cb50c9974dc91deae849e971e0e86576f92dbb7b22031e"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_steven.json"
-hash = "4acc45bcc0466db9ea08febfac6e58d396fea0ac919a9ef78950fd6bf054462a"
+hash = "387dbb6498e4e5b890ada006e40c72826b5d79fe8efe44c965a1b5de1d04783f"
 
 [[files]]
 file = "kubejs/data/rctmod/trainers/space_winona.json"
-hash = "72525dedf8e352005e2d4911b4d03a66ed3b2bf85500543f70fe37fed0b90a60"
+hash = "fd25071d213f528013dc68c8cfbc275a8aab9416f0c884265f7de228ec3bf3d5"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/sucessor_maxima_05ae.json"
+hash = "2a461344a990804a3340d539195c4b4b63654baab00138341addb59b82618306"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_jax_05ee.json"
+hash = "9655058b39bf540f45c34d934b6b1ab151f76fe4cd0a711ac3435ed8774a2b0a"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_marlon_05eb.json"
+hash = "9d1b943dd8134558aaeeb7af9ffa760b33f26596c227561d6ce39b993a8829f3"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_milo_05ed.json"
+hash = "3206abcbf1a406b034e77edfdac3846b0d4d7522e40e7fb33b11879a7210e867"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_rival_player_chose_beldum_05f0.json"
+hash = "8ab7b7f42377a9acf90bebb6ad69b6adf992b9857f81ba091768c5f864499563"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_rival_player_chose_gible_05ef.json"
+hash = "ac6aa8db4a0616dad91a3e4dc8c75a7589fb269c9bb098aecf24d0a8c08884a1"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_rival_player_chose_larvitar_05f1.json"
+hash = "2c8d47fbb569d2495c0c7b45fc7984bb912f89ab5de4e1b3f2a60d9d8ca6a146"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_solenk_05ec.json"
+hash = "cb392a354f7c798f109caff84afae7c7015d7cf9cb8333cae951943b67cb113f"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/title_defense_zeph_05ea.json"
+hash = "270078fa4bd6e96f1576d794d85575209ef8aaa1a0523e7a7587edac682f01a1"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/trainer_77_05f6.json"
+hash = "321e2caf7e65ba451802c50a2a9918eb63b2558b52970d56f368dbfff935a733"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/trainer_92_0605.json"
+hash = "a5e478f818d94963a306816978553447b8c14795f28e50441bb55b43f9692061"
 
 [[files]]
 file = "kubejs/data/rgs/tags/worldgen/biome/celadon_gym.json"
@@ -5287,7 +5995,7 @@ hash = "13c8df6de122fd82fc7294e1e88393b51793f65a2f2481c131c1eac499be6461"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/key_fight_alerts.js"
-hash = "13e848c418f549dfa2cd23598c19999a120def4a5bdb9b724dfe2d098b8c10be"
+hash = "1a1b709a00e63b8c4ab42dc1ccb916d0e08f2898b56a7b9475dc6f0f80adf23e"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/key_fights.js"
@@ -5339,7 +6047,7 @@ hash = "a91d5a22b51a45b81c4b98e9f5c2f8066e4514475a742567d3c85414509a2b3a"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/run_and_bun_series.js"
-hash = "a2dcf8fa272c205ab7bde174820cbe0077f24628548b5dd2ae3b74dcd6715cc5"
+hash = "f63478a0a3fc1c5430fdaabbbc4967cee9f57d1d8700274315ee71f61e4de83c"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/sins_ring.js"
@@ -5364,6 +6072,10 @@ hash = "2395ecddbc2710f39b7048ee37a0ae85ce65f7a4a49c87f835edb001377a1d5b"
 [[files]]
 file = "kubejs/server_scripts/campfiremons/ultra_wormholes.js"
 hash = "815ae68897b3823246fc25c873b01894f2e29e2edaf759007a335af449e4c7ab"
+
+[[files]]
+file = "kubejs/server_scripts/campfiremons/unbound_fights.js"
+hash = "5bd71a3020fb02fbeda60d8863cf2c868268af4bd88c13bc80de836c38fa54e7"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/warden_digging.js"

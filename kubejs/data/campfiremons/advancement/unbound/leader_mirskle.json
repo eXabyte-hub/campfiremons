@@ -1,0 +1,38 @@
+{
+    "parent": "campfiremons:stage/9",
+    "display": {
+        "icon": {
+            "id": "cobblemon:pokemon_model",
+            "components": {
+                "cobblemon:pokemon_item": {
+                    "species": "cobblemon:gloom",
+                    "aspects": []
+                }
+            }
+        },
+        "title": {
+            "text": "Unbound Gym 1: Mirskle"
+        },
+        "description": {
+            "text": "Beat Leader Mirskle, gym 1 of 8 in the Unbound league."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "beat_trainer": {
+            "trigger": "rctmod:defeat_count",
+            "conditions": {
+                "count": 1,
+                "entity": {
+                    "type": null
+                },
+                "trainer_ids": [
+                    "leader_mirskle_05aa"
+                ],
+                "trainer_type": null
+            }
+        }
+    }
+}

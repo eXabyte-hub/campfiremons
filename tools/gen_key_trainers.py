@@ -47,8 +47,8 @@ CLOSING = ('Each one you beat raises your level cap. They come one at a time, in
            "haven't beaten can appear, 25 to 70 blocks from you while you are in or near the biomes listed, and "
            'you get a chat message when one turns up.')
 
-LICENSE = """The files under mobs/ (except space_* and apocalypse_*, see license-astro-mons.txt) are modified copies of
-Radical Cobblemon Trainers' trainer data
+LICENSE = """The files under mobs/ (except space_* and apocalypse_*, see license-astro-mons.txt, and the Unbound series' trainers,
+see license-unbound.txt) are modified copies of Radical Cobblemon Trainers' trainer data
 (https://gitlab.com/srcmc/rct/mod), Copyright (c) HDainester, used and shared under its licence
 (the jar we ship declares GNU LGPL 3; the project's current licence is the Mod Community License, MCOML).
 Changes: spawnWeightFactor of the non-optional Radical Red rivals and Team Rocket raised from 0.25 to %s; everything

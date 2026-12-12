@@ -68,6 +68,13 @@ EVS = {
 # rival fights) [decided 2026-12-06: the data pack sets no limit, so a player could heal without end]. RCT API's
 # BattleRules: each side may use 2 bag items (potions, revives) per battle; these trainers carry none.
 BATTLE_RULES = {'maxItemUses': 2}
+# No Terastallizing [decided 2026-12-12, with Season 2]. The data pack turns it on for 20 of the 27 fights
+# (`ai.data.canTera`, some with a `teraTarget`) and gives their Pokémon Tera types (`gimmicks.tera`), and it broke
+# battles: on 2026-12-06 five of six fights where the AI Terastallized stopped (a spread move refused with "You can't
+# choose a target", or no further AI turn), and only a relog ended them. Left on then, off now: the Run & Bun AI's
+# own default is no Tera, and without `gimmicks.tera` RCT's AI (Olympia and Grimsley, the two double battles the data
+# pack leaves on it) has nothing to Terastallize either. Mega Evolution is unaffected.
+TERA_KEYS = ('canTera', 'teraTarget')
 
 
 # Post-game series [decided 2026-12-04: "a post Radical Red series"]. Every fight, and both series, require Radical Red
@@ -79,9 +86,21 @@ REQUIRED_SERIES = [['radicalred']]
 
 
 def fix_team(trainer, fight):
-    """Applies the fixes above in place; returns what it changed (the item rule isn't listed: every fight gets it)."""
+    """Applies the fixes above in place; returns what it changed (the item rule and no Tera aren't listed: every
+    fight gets them)."""
     changes = []
     trainer['battleRules'] = dict(BATTLE_RULES)
+    ai = trainer.get('ai', {})
+    if any(k in ai.get('data', {}) for k in TERA_KEYS):
+        ai['data'] = {k: v for k, v in ai['data'].items() if k not in TERA_KEYS}
+        if not ai['data']:
+            del ai['data']
+    for p in trainer['team']:
+        gimmicks = {k: v for k, v in p.get('gimmicks', {}).items() if k not in ('tera', 'teraType')}
+        if gimmicks:
+            p['gimmicks'] = gimmicks
+        else:
+            p.pop('gimmicks', None)
     for p in trainer['team']:
         evs = EVS.get(fight, {}).get(p['species'])
         if evs and not p.get('evs'):
@@ -231,7 +250,8 @@ def main():
             indent=4) + '\n')
     (DATA_OUT / 'license-astro-mons.txt').write_text(LICENSE + '\nChanged in these copies: every fight\'s spawn file and both '
         'series require the Radical Red series completed ("requiredSeries": [["radicalred"]]); every fight allows 2 bag items '
-        'per side, as Radical Red\'s gyms do ("battleRules": {"maxItemUses": 2}); and in these teams, forms, held items and '
+        'per side, as Radical Red\'s gyms do ("battleRules": {"maxItemUses": 2}); no fight Terastallizes ("canTera" and '
+        '"teraTarget" taken out of "ai", "tera" out of each Pokémon\'s "gimmicks"); and in these teams, forms, held items and '
         'moves the data pack gives in a form RCT or Cobblemon don\'t read, and EVs it leaves out (the usual spread for '
         'the Pokémon\'s nature and moves):\n'
         + ''.join(f'- {t}: {"; ".join(c)}\n' for t, c in sorted(fixed.items())))

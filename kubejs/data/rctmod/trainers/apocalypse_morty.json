@@ -1,10 +1,7 @@
 {
     "name": "Apocalypse Morty",
     "ai": {
-        "type": "rb",
-        "data": {
-            "canTera": true
-        }
+        "type": "rb"
     },
     "battleFormat": "GEN_9_SINGLES",
     "team": [
@@ -32,10 +29,7 @@
                 "atk": 4,
                 "spd": 252
             },
-            "heldItem": "eviolite",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "eviolite"
         },
         {
             "species": "mimikyu",
@@ -61,10 +55,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "life_orb",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "life_orb"
         },
         {
             "species": "polteageist",
@@ -90,10 +81,7 @@
                 "spd": 4,
                 "spe": 252
             },
-            "heldItem": "white_herb",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "white_herb"
         },
         {
             "species": "shedinja",
@@ -119,10 +107,7 @@
                 "def": 4,
                 "spe": 252
             },
-            "heldItem": "focus_sash",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "focus_sash"
         },
         {
             "species": "houndstone",
@@ -148,10 +133,7 @@
                 "atk": 252,
                 "spd": 4
             },
-            "heldItem": "assault_vest",
-            "gimmicks": {
-                "tera": "ghost"
-            }
+            "heldItem": "assault_vest"
         }
     ],
     "battleRules": {
