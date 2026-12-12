@@ -6047,7 +6047,7 @@ hash = "a91d5a22b51a45b81c4b98e9f5c2f8066e4514475a742567d3c85414509a2b3a"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/run_and_bun_series.js"
-hash = "f63478a0a3fc1c5430fdaabbbc4967cee9f57d1d8700274315ee71f61e4de83c"
+hash = "1ae99dd0113560f93a2936bccfa3dbc696aa536de7ed1e69f7b843804c67353e"
 
 [[files]]
 file = "kubejs/server_scripts/campfiremons/sins_ring.js"

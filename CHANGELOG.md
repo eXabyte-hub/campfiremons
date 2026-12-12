@@ -10,9 +10,9 @@ Already playing? Just press Play: the pack updates itself.
   leaders, Team Shadow and the Light of Ruin, an Elite Four and Champion Jax: 30 fights from level 19 to 84, then 18
   optional ones up to level 95. Every Pokémon you face has perfect IVs and full EVs, most teams Mega Evolve, and
   every trainer uses the Run & Bun AI. You can use 2 bag items per fight.
-- **Everyone starts together.** Unbound opens on Saturday 19 December at 6:00 pm Brisbane time. From then,
-  `/series unbound` starts it. It's a fresh run: your level cap starts at 19, so raise a new team for it. Until it
-  opens, `/series` shows the countdown, and you get a reminder when you join.
+- **Everyone starts together.** Unbound opens for everyone at the same moment, on a date still to be announced.
+  From then, `/series unbound` starts it. It's a fresh run: your level cap starts at 19, so raise a new team for it.
+  Until it opens, `/series` says so.
 - **A quest for every fight.** The new Unbound chapter, in Gym Challenge, has all 48 fights in order, each with the
   team's size, levels and ace and where it turns up. You get a chat alert when your next fight arrives.
 - **Wins are announced.** Beating an Unbound gym leader, an Elite Four member or the Champion is announced in chat
